@@ -1,3 +1,5 @@
+import Footer from "@/components/layouts/footer";
+import Navbar from "@/components/layouts/navbar";
 import "../styles/globals.css";
 
 export const metadata = {
@@ -9,7 +11,15 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <header>
+          <Navbar />
+        </header>
+        <main>{children}</main>
+        <footer>
+          <Footer />
+        </footer>
+      </body>
     </html>
   );
 }

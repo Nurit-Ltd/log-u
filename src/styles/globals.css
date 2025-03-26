@@ -1,3 +1,21 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@font-face {
+  font-family: "Seravek Basic";
+  font-style: normal;
+  src: url("/fonts/seravek-basic.ttf") format("truetype");
+}
+
+@layer base {
+  * {
+    @apply box-border p-0 m-0;
+  }
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-normal font-seravek;
+  }
+}
