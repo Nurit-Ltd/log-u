@@ -9,7 +9,9 @@ const HeroSection = () => {
           <div className="  text-white">
             <h1 className="text-4xl md:text-5xl font-semibold">
               From Vision to Reality, <br />
-              <span className="text-pink-500">We Make It Happen</span>
+              <span className="text-pink-500">
+                We Make It Happen
+              </span>
             </h1>
             <p className="mt-4 text-gray-300">
               You have the idea. We have the expertise. At <strong>Log-U</strong>, we build and scale
