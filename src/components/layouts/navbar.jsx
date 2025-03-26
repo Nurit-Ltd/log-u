@@ -1,7 +1,13 @@
+"use client";
+import { navLinks } from "@/data/nav.links";
+import { cn } from "@/lib/utils";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const Navbar = () => {
+  const pathname = usePathname();
+
   return (
     <nav className="py-4">
       <div className="container_fluid flex items-center justify-between">
@@ -18,12 +24,19 @@ const Navbar = () => {
             />
           </Link>
         </div>
-        <ul className="flex items-center gap-4  xl:gap-8 uppercase">
-          <Link className="nav_links" href="/about-us">About us</Link>
-          <Link className="nav_links" href="/services">Services</Link>
-          <Link className="nav_links" href="/projects">Projects</Link>
-          <Link className="nav_links" href="/insights">Insights</Link>
-          <Link className="nav_links" href="/foundation">Foundation</Link>
+        <ul className="flex items-center gap-4 xl:gap-8 uppercase">
+          {navLinks.map(({ href, label }) => (
+            <Link
+              key={href}
+              href={href}
+              className={cn(
+                "nav_links",
+                pathname === href ? "text-primary" : "text-foreground"
+              )}
+            >
+              {label}
+            </Link>
+          ))}
         </ul>
       </div>
     </nav>
