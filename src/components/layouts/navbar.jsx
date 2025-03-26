@@ -9,8 +9,8 @@ const Navbar = () => {
   const pathname = usePathname();
 
   return (
-    <nav className="py-4">
-      <div className="container_fluid flex items-center justify-between">
+    <nav className="py-4  z-50   backdrop-blur-lg transition-transform duration-300">
+      <div className="container_fluid flex items-center justify-between ">
         <div>
           <Link
             href="/"
