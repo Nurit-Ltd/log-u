@@ -2,14 +2,14 @@ import Image from "next/image";
 
 const HeroSection = () => {
   return (
-    <section className="py-30">
+    <section className="py-32">
     <div className="container_fluid">
       <div className=" flex items-center justify-between">
 
         <div className="  text-white">
-          <h1 className="text-2xl lg:text-[80px] font-normal">
+          <h1 className="text-2xl lg:text-[80px] font-normal leading-7">
             From Vision to Reality, <br />
-            <span className="text-pink-500">
+            <span className="text-pink-500 py-1">
               We Make It Happen
             </span>
           </h1>
