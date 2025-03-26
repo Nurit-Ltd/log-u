@@ -5,7 +5,7 @@ const HomePage = () => {
   return (
     <>
       {" "}
-      <h1 className="text-3xl font-bold underline text-center py-5">
+      <h1 className="text-3xl underline text-center py-5">
         Scalable Tech Solutions for Your Business Growth
       </h1>
       <HeroSection />
