@@ -2,6 +2,7 @@
 import { FiArrowLeft, FiArrowRight } from 'react-icons/fi';
 import { useState } from 'react';
 import { motion } from 'framer-motion';
+import Button from '@/components/commoneComponent/Button';
 const steps = [1, 2, 3, 4, 5];
 const techOptions = ['React.js', 'Next.js', 'Tailwind CSS', 'JavaScript','Bootstrap','Node.js','Express'];
 const additionalTech = ['HTML+', 'CSS+','ES6+'];
@@ -28,9 +29,7 @@ export default function Configurator() {
 
   return (
     <div className="flex  flex-col items-center justify-center min-h-screen bg-[#030E21] text-white p-6">
-      <span className="text-sm mb-2 py-1 px-3 bg-gradient-to-r from-blue-600 to-pink-800 bg-clip-text text-transparent">
-        Contact
-      </span>
+      <Button>Contact</Button>
       <h1 className="text-2xl md:text-4xl font-regular text-center mb-6 px-[450px]">
         Hi there! Use our configurator & start building.
       </h1>
