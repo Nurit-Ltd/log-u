@@ -62,7 +62,7 @@
 }
 
 .container_fluid {
-  @apply w-full px-4 lg:px-20 max-w-[1664px] mx-auto;
+  @apply w-full px-4 lg:px-16 max-w-[1664px] mx-auto;
 }
 
 
