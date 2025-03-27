@@ -64,7 +64,7 @@ export default function InnovationSection() {
             <strong className="text-white">technical mastery</strong> with a strong{' '}
             <strong className="text-white">ethical core</strong>, creating a workplace where both our team and our clients thrive.
           </p>
-          <div className="flex items-center  md:justify-start gap-4 mt-4">
+          <div className="flex items-center lg:ml-44 md:justify-start gap-4 mt-4">
             <button onClick={nextSlide} className="p-3 rounded-full bg-gray-950">
             <div className="group relative inline-flex items-center overflow-hidden">
        <FaArrowLeft className="relative text-md mt-2 -right-2 group-hover:right-8 transition-all duration-300 ease-out" />
