@@ -69,3 +69,11 @@
 .nav_links {
   @apply inline-block p-2 cursor-pointer hover:text-primary transition-all duration-300 ease-in-out;
 }
+
+
+.gradient-text {
+  background: linear-gradient(90deg, #ED125F 0%, #8D2063 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}

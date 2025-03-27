@@ -4,7 +4,6 @@ import WhyChooseSection from "@/components/screens/home/why-choose";
 const HomePage = () => {
   return (
     <>
-      {" "}
       <HeroSection />
       <WhyChooseSection />
     </>
