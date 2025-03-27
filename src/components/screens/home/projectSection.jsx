@@ -85,7 +85,7 @@ const ProjectSection = () => {
       <div className="space-y-4">
         <h3 className="text-[16px] font-medium font-seravek text-blue-50 bg-blue-900 inline-block py-2 px-3 rounded-full">Past Projects</h3>
         <h1 className="text-[48px] font-regular font-seravek text-blue-50">Proven Expertise, Real Impact</h1>
-        <p className="text-blue-50 font-regular font-seravek max-w-2xl text-[21px">
+        <p className="text-blue-50 font-regular font-seravek max-w-2xl text-[px]">
         At Log-U, we have a track record of delivering high-quality software solutions for businesses across industries. From fintech to healthcare, our expertise spans a variety of domains, helping companies innovate, scale, and stay ahead in a competitive landscape.
         </p>
       </div>
