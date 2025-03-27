@@ -68,7 +68,7 @@ export default function Configurator() {
                 checked={selectedOption === 'product'}
               />
               <div className={`w-5 h-5 mr-3 flex items-center justify-center border rounded-full ${
-                selectedOption === 'product' ? 'bg-gray-950 border-white' : 'border-gray-400'
+                selectedOption === 'product' ? 'bg-gray-200 border-white' : 'border-gray-400'
               }`}></div>
               I want to create a product
             </label>
@@ -85,7 +85,7 @@ export default function Configurator() {
                 checked={selectedOption === 'talent'}
               />
               <div className={`w-5 h-5 mr-3 flex items-center justify-center border rounded-full ${
-                selectedOption === 'talent' ? 'bg-gray-950 border-white' : 'border-gray-400 '
+                selectedOption === 'talent' ? 'bg-gray-200 border-white' : 'border-gray-400 '
               }`}></div>
               I need top-notch talent
             </label>
