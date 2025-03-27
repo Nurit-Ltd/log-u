@@ -83,13 +83,13 @@ const ProjectSection = () => {
   return (
     <section className="bg-gradient-to-r from-blue-900 to-blue-500 text-white p-6 md:p-12 space-y-8 relative">
       <div className="space-y-4">
-        <h3 className="text-lg font-medium  text-gray-300">Past Projects</h3>
-        <h1 className="text-4xl font-bold">Proven Expertise, Real Impact</h1>
-        <p className="text-gray-200 max-w-2xl">
+        <h3 className="text-[16px] font-medium font-seravek text-blue-50">Past Projects</h3>
+        <h1 className="text-[48px] font-regular font-seravek text-blue-50">Proven Expertise, Real Impact</h1>
+        <p className="text-blue-50 font-regular font-seravek max-w-2xl text-[21px">
         At Log-U, we have a track record of delivering high-quality software solutions for businesses across industries. From fintech to healthcare, our expertise spans a variety of domains, helping companies innovate, scale, and stay ahead in a competitive landscape.
         </p>
       </div>
-      <div className="flex items-center justify-center space-x-4 absolute top-44 right-[80px] transform -translate-y-1/2 text-white">
+      <div className="flex items-center justify-center space-x-4 absolute top-44 right-[80px] transform -translate-y-1/2 text-white font-seravek">
   <button
     className="hover:p-2 hover:rounded-full hover:shadow-lg"
     onClick={prevSlide}
