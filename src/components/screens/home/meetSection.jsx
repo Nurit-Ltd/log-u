@@ -38,7 +38,7 @@ export default function meetSection() {
                 />
                 <h4 className="text-lg font-semibold mt-4">{exec.name}</h4>
                 <p className="text-sm text-gray-300">{exec.role}</p>
-                <button className="mt-4 px-4 py-2 bg-white text-blue-700 font-regular rounded-full flex items-center gap-2 hover:bg-slate-400">
+                <button className="mt-4 px-1 py-1 lg:px-4 lg:py-2 bg-white text-blue-700 font-regular rounded-full flex items-center gap-2 hover:bg-slate-400">
                   REQUEST A MEETING →
                 </button>
               </div>
