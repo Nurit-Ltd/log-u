@@ -89,12 +89,13 @@ const ProjectSection = () => {
         At Log-U, we have a track record of delivering high-quality software solutions for businesses across industries. From fintech to healthcare, our expertise spans a variety of domains, helping companies innovate, scale, and stay ahead in a competitive landscape.
         </p>
       </div>
-  <div className="flex items-center justify-center space-x-4 absolute top-48 right-[80px] transform -translate-y-1/2 text-white font-seravek">
+  <div className="flex items-center justify-center space-x-4 absolute top-60 right-[80px] transform -translate-y-1/2 text-white font-seravek">
   <button   
     onClick={prevSlide}
   >
       <div className="group relative inline-flex items-center overflow-hidden">
-      <FaArrowLeft className="relative mt-2 -right-1 group-hover:right-2 transition-all duration-300 ease-out" />
+      <FaArrowLeft className="relative text-md mt-2 -right-1 group-hover:right-5 transition-all duration-300 ease-out" />
+      <FaArrowLeft className="relative text-md mt-2 -right-4 group-hover:right-4 transition-all duration-300 ease-out" />
     </div>
   </button>
   <div className="w-9">
@@ -105,7 +106,8 @@ const ProjectSection = () => {
     onClick={nextSlide}
   >
      <div className="group relative inline-flex items-center overflow-hidden">
-      <FaArrowRight className="mt-2 relative -left-1 group-hover:left-2 transition-all duration-300 ease-out" />
+      <FaArrowRight className="mt-2 relative right-4 group-hover:-right-1 transition-all duration-300 ease-out" />
+      <FaArrowRight className="mt-2 relative right-4 group-hover:-right-4 transition-all duration-300 ease-out" />
     </div>
   </button>
 
