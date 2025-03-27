@@ -11,7 +11,7 @@ const ServiceLists = () => {
           <h1 className="font-normal text-[40px] lg:text-5xl text-[#F0F7FE]  leading-[100%]  mt-4">
             Scalable Tech Solutions for Your Business Growth
           </h1>
-          <p className="text-[21px] font-normal text-[#F0F7FEB8] leading-[150%] mt-4]">
+          <p className="text-[21px] font-normal text-[#F0F7FEB8] leading-[150%] mt-4 max-w-[600px] ">
             At Log-U, we provide expert-driven, flexible tech solutions to help you scale seamlessly. Whether you need a dedicated team, project-based development, or full-cycle software solutions, we’ve got you covered.
           </p>
       </div>
