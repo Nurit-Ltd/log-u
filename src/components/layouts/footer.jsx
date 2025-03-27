@@ -1,3 +1,5 @@
+'use client';
+
 const Footer = () => {
   return (
     <section className="py-5 bg-gradient-to-r from-primary to-secondary">
