@@ -126,14 +126,14 @@ const ProjectSection = () => {
               className="w-full h-[400px] object-cover rounded-xl"
             />
           </div>
-          <div className="space-y-4">
-            <div className="flex items-center space-x-2 text-sm text-gray-300">
-              <span className="font-bold text-white">{slides[currentSlide].title}</span>
-              <span>{slides[currentSlide].location}</span>
+          <div className="space-y-8">
+            <div className="flex items-center space-x-8 text-sm text-gray-300">
+              <span className="font-normal text-[32px] leading-[140%] text-[#F0F7FE]">{slides[currentSlide].title}</span>
+              <span className="font-thin text-[24px] leading-[140%]">{slides[currentSlide].location}</span>
             </div>
-            <h2 className="text-2xl font-bold">{slides[currentSlide].headline}</h2>
-            <p className="text-gray-200">
-              <span className="font-bold">Project Description:</span>{" "}
+            <h2 className="text-[40px] font-normal text-[#F0F7FE] leading-[100%]">{slides[currentSlide].headline}</h2>
+            <p className="font-normal text-[20px] leading-[150%] text-[#F0F7FEB8]">
+              <strong className="font-bold text-[#F0F7FE]">Project Description:</strong><br />
               {slides[currentSlide].description}
             </p>
             <div className="pt-5">
