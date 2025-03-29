@@ -1,5 +1,11 @@
+import PrivacyPolicy from "@/components/screens/privacypolicy/PrivacyPolicy";
+
 const PrivacyPolicyPage = () => {
-  return <div>PrivacyPolicyPage</div>;
+  return (
+    <section>
+      <PrivacyPolicy />
+    </section>
+  )
 };
 
 export default PrivacyPolicyPage;

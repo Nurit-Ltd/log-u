@@ -43,11 +43,11 @@
     @apply no-underline inline-block;
   }
 
-  ul,
+  /* ul,
   li,
   ol {
     @apply list-none;
-  }
+  } */
 
   img {
     @apply align-middle;
@@ -68,9 +68,25 @@
   @apply inline-block p-2 cursor-pointer transition-all duration-300 ease-in-out;
 }
 
+/* privacy component */
+.privacyHtag {
+  @apply text-[#F0F7FE] text-2xl font-normal leading-[140%]
+}
+
+.privacyPtag {
+  @apply text-[#F0F7FEB8] text-[20px] font-normal leading-[140%]
+}
+/* privacy component */
+
 .gradient-text {
   background: linear-gradient(90deg, #ed125f 0%, #8d2063 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
+}
+
+
+.blue__gradient {
+  background: linear-gradient(180deg, rgb(31,58,110) 0%, #7B2058 100%);
+  filter: blur(120px);
 }
