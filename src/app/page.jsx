@@ -12,9 +12,9 @@ const HomePage = () => {
       <WhyChooseSection />
       <ServiceLists />
       <ProjectSection/>
-      <ContactfromSection/>
-      <InnovationSection/>
-      <MeetSection/>
+      {/* <ContactfromSection/> */}
+      {/* <InnovationSection/> */}
+      {/* <MeetSection/> */}
     </>
   );
 };

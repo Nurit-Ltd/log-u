@@ -81,7 +81,7 @@ const ProjectSection = () => {
   };
 
   return (
-    <section className="bg-gradient-to-r from-blue-900 to-blue-500 text-white p-6 md:p-12 space-y-8 relative">
+    <section className="bg-gradient-to-r from-[#1F3A6E] to-[#3276DE] text-white p-6 md:p-12 space-y-8 relative">
       <div className="space-y-4">
         <h3 className="text-[16px] font-medium font-seravek text-blue-50">Past Projects</h3>
         <h1 className="text-[48px] font-regular font-seravek text-blue-50">Proven Expertise, Real Impact</h1>

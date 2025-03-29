@@ -29,7 +29,7 @@ const WhyChooseSection = () => {
           <div className="lg:mt-0 mt-10">
               <div className="flex lg:flex-row flex-col items-center justify-center gap-x-4">
                 <div className="flex flex-col justify-center gap-y-4">
-                    <div className="border border-[#071631] backdrop-blur-2xl  bg-gradient-to-b from-[#05142C] to-[#030F22] p-16 rounded-[32px] w-[380px] h-[231px] shadow-md">
+                    <div className="border border-[#071631] backdrop-blur-2xl  bg-gradient-to-b from-[#05142C] to-[#030F22] p-10 rounded-[32px] w-[380px] h-[231px] shadow-md">
                       <h3 className="text-[32px] font-bold text-[#F0F7FE]">Excellence</h3>
                       <p className="text-[#F0F7FEB8] font-normal text-[22px] leading-[140%] mt-8">Delivering quality solutions with precision.</p>
                     </div>
@@ -41,7 +41,7 @@ const WhyChooseSection = () => {
                 </div>
 
                     <div className="mt-4 lg:mt-0 border border-[#071631] backdrop-blur-2xl  bg-gradient-to-b from-[#05142C] to-[#030F22] p-10 rounded-[32px] w-[380px] h-[231px] shadow-md">
-                      <h3 className="text-[32px] font-bold text-[#F0F7FE]">Excellence</h3>
+                      <h3 className="text-[32px] font-bold text-[#F0F7FE]">Integrity</h3>
                       <p className="text-[#F0F7FEB8] font-normal text-[22px] leading-[140%] mt-8">Honesty is at the heart of our brand.</p>
                     </div>
               </div>

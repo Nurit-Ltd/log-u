@@ -1,6 +1,7 @@
 import Button from "@/components/commoneComponent/Button";
 import ServiceCard from "./service-card";
 import TechnologiesSection from "./TechnologiesSection";
+import { Company } from "./Company";
 
 const ServiceLists = () => {
   return (
@@ -27,6 +28,9 @@ const ServiceLists = () => {
 
         {/*---- service  TechnologiesSection section----- */}
         <TechnologiesSection />
+
+        {/* company name */}
+        <Company />
       </div>
     </div>
   );
