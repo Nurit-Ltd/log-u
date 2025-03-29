@@ -5,12 +5,12 @@ import { HiOutlineArrowRight } from "react-icons/hi2";
 
 const HeroSection = () => {
   return (
-    <section className="py-16 lg:py-32 relative">
+    <section className="py-12 lg:py-24 relative">
       <div className="container_fluid">
         <div className=" flex lg:flex-row flex-col items-center justify-start gap-x-16">
           <div className="text-white">
-            <h1 className="text-[56px] sm:text-[56px] 2xl:text-[80px] font-normal leading-[100%] w-full lg:max-w-[822px]">
-              From Vision to Reality,
+            <h1 className="text-[46px] sm:text-[56px] 2xl:text-[80px] font-normal leading-[100%] w-full lg:max-w-[822px]">
+              From Vision to Reality,{" "}
               <span className="gradient-text">We Make It Happen</span>
             </h1>
             <p className="mt-6 text-[#F0F7FEB8] md:text-[21px] leading-[150%] w-full text-lg lg:max-w-[700px]">
