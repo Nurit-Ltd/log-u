@@ -5,3 +5,6 @@ export const navLinks = [
   { href: "/insights", label: "Insights" },
   { href: "/foundation", label: "Foundation" },
 ];
+
+
+
