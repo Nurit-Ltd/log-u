@@ -6,29 +6,29 @@ import Image from 'next/image';
 
 const testimonials = [
   {
-    name: 'Susana',
-    role: 'Executive',
-    image: '/Rectangle 2.png',
+    name: "Susana",
+    role: "Executive",
+    image: "/testimonial-1.png",
     text: `As a Business Analyst at Log-U, I am assigned to a highly significant project for a prestigious client in Portugal. The project itself is particularly challenging, given the complexity of both the tasks and the client’s requirements.
 
 From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses.`,
   },
   {
-    name: 'Leonardo',
-    role: 'Executive',
-    image: '/Rectangle 2 (1).png',
+    name: "Leonardo",
+    role: "Executive",
+    image: "/testimonial-2.png",
     text: `As a Business Analyst at Log-U, I am assigned to a highly significant project for a prestigious client in Portugal. The project itself is particularly challenging, given the complexity of both the tasks and the client’s requirements.`,
   },
   {
-    name: 'Andryev',
-    role: 'Executive',
-    image: '/man3.png',
+    name: "Andryev",
+    role: "Executive",
+    image: "/man3.png",
     text: `Throughout my journey at Log-U, I have been dedicated to developing innovative solutions, actively contributing to the company’s growth. This process has been crucial for my professional development, and it is incredibly rewarding to see my own progress aligned with Log-U’s success.`,
   },
   {
-    name: 'Susana',
-    role: 'Executive',
-    image: '/Rectangle 2.png',
+    name: "Susana",
+    role: "Executive",
+    image: "/testimonial-1.png",
     text: `As a Business Analyst at Log-U, I am assigned to a highly significant project for a prestigious client in Portugal. The project itself is particularly challenging, given the complexity of both the tasks and the client’s requirements.
 
 From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses.`,
