@@ -7,7 +7,7 @@ const ServiceHero = () => {
   return (
     <div className='py-[200px] overflow-x-hidden'>
         {/* Left decorative swirl */}
-      {/* <div className="-z-10 absolute top-1 lg:top-16 -left-[220px] lg:-left-24   lg:rotate-0 rotate-[14deg]">
+      <div className="-z-10 absolute top-1 lg:top-16 -left-[220px] lg:-left-24   lg:rotate-0 rotate-[14deg]">
         <Image 
             src={Vectortop} 
             alt="" 
@@ -15,10 +15,10 @@ const ServiceHero = () => {
             height={580}
             className='lg:w-[580px] lg:h-[580px] w-[490px] h-[430px]'
         />
-      </div> */}
+      </div>
       
       {/* Right decorative swirl */}
-      {/* <div className="-z-10 absolute lg:-bottom-3 -bottom-[340px] lg:-right-[180px] right-[px]   lg:rotate-0 rotate-[5deg]">
+      <div className="-z-10 absolute lg:-bottom-3 -bottom-[340px] lg:-right-[180px] right-[px]   lg:rotate-0 rotate-[5deg]">
       <Image 
             src={Vectorbottom} 
             alt="" 
@@ -26,7 +26,7 @@ const ServiceHero = () => {
             height={430}
              className='lg:w-[430px] lg:h-[430px] w-[340px] h-[380px]'
         />
-      </div> */}
+      </div>
 
         <div className="mt-20 flex flex-col items-center justify-center z-50">
             <Button>

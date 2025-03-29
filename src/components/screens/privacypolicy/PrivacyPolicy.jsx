@@ -15,7 +15,7 @@ const PrivacyPolicy = () => {
         </p>
       </div>
 
-      <div className="">
+      <div className="pb-10">
         {/* Introduction Section */}
         <h2 className="privacyHtag">
           Introduction
@@ -81,6 +81,94 @@ const PrivacyPolicy = () => {
             emails to monitor usage and engagement.
           </li>
         </ul>
+
+        <hr className="border-[#1F3A6E] my-8" />
+
+        {/* How We Use Your Information */}
+        <h2 className="privacyHtag">
+         How We Use Your Information
+        </h2>
+        <p className='privacyPtag mt-8'>We use the information we collect in the following ways:</p>
+        <ul className="privacyPtag space-y-2 list-disc list-inside">
+          <li>
+            To provide and maintain our services, including monitoring usage.
+          </li>
+          <li>
+            To manage user accounts and provide customer support.
+          </li>
+          <li>
+           To analyze website performance using tools like Google Analytics.
+          </li>
+          <li>
+           To improve our marketing strategies by delivering relevant advertisements.
+          </li>
+          <li>
+           To comply with legal obligations.
+          </li>
+        </ul>
+
+        <hr className="border-[#1F3A6E] my-8" />
+
+        {/* Sharing Your Information */}
+        <h2 className="privacyHtag">
+           Sharing Your Information
+        </h2>
+        <p className='privacyPtag mt-8'>We may share your information with third parties only as described in this Privacy Policy, including:</p>
+        <ul className="privacyPtag space-y-2 list-disc list-inside">
+          <li>
+            Service Providers: Third-party providers that assist in analytics, advertising, and hosting services.
+          </li>
+          <li>
+            Compliance with Laws: When required by law or in response to legal requests.
+          </li>
+        </ul>
+
+        <hr className="border-[#1F3A6E] my-8" />
+
+        {/* Third-Party Services */}
+        <h2 className="privacyHtag">
+          Third-Party Services
+        </h2>
+        <p className='privacyPtag mt-8'>We use third-party services to enhance our website's functionality, including:</p>
+        <ul className="privacyPtag space-y-2 list-disc list-inside">
+          <li>
+          Google Analytics: For website traffic analysis.
+          </li>
+          <li>
+           Facebook Pixel: For tracking conversions and user interactions.s.
+          </li>
+          <li>
+          AWS, Azure, and GCP: For cloud hosting and infrastructure support.
+          </li>
+          <li>
+            Calendly: For appointment scheduling.
+          </li>
+        </ul>
+
+      
+        <hr className="border-[#1F3A6E] my-8" />
+
+           {/* Your Data Protection Rights */}
+          <h2 className="privacyHtag">
+            Your Data Protection Rights
+          </h2>
+          <p className='privacyPtag mt-8'>Depending on your location, you may have the following rights regarding your personal information:</p>
+          <ul className="privacyPtag space-y-2 list-disc list-inside">
+          <li>
+            Right to Access: You have the right to request copies of your personal data.
+          </li>
+          <li>
+           Right to Rectification: You have the right to request corrections to any inaccurate or incomplete information.
+          </li>
+          <li>
+            Right to Erasure: You have the right to request that we delete your personal data, under certain conditions.
+          </li>
+          <li>
+            Right to Object: You can object to our processing of your personal data for marketing purposes.
+          </li>
+        </ul>
+
+
       </div>
     </div>
   )
