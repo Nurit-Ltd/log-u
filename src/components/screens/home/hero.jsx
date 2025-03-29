@@ -5,7 +5,7 @@ import { HiOutlineArrowRight } from "react-icons/hi2";
 
 const HeroSection = () => {
   return (
-    <section className="py-12 lg:py-24 relative">
+    <section className="py-24 relative">
       <div className="container_fluid">
         <div className=" flex lg:flex-row flex-col items-center justify-start gap-x-16">
           <div className="text-white">
@@ -55,8 +55,8 @@ const HeroSection = () => {
                 height={683}
               />
             </div>
-            <div className="bg-primary w-44 h-44 absolute top-0 left-0 lg:animate-moveBlurCircle1 rounded-full blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
-            <div className="bg-secondary w-44 h-44 absolute bottom-0 right-0 lg:animate-moveBlurCircle2 rounded-full blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
+            <div className="bg-primary w-44 h-44 absolute top-0 left-0 lg:animate-moveBlurCircle1 rounded-full blur-[150px]  lg:blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
+            <div className="bg-secondary w-44 h-44 absolute bottom-0 right-0 lg:animate-moveBlurCircle2 lg:rounded-full blur-[64px]  lg:blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
           </div>
         </div>
       </div>
