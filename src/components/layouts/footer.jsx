@@ -1,12 +1,53 @@
-'use client';
+import Image from "next/image";
 
-const Footer = () => {
+
+export default function Footer() {
+  const currentYear = new Date().getFullYear();
   return (
-    <section className="py-5 bg-gradient-to-r from-primary to-secondary">
-      <div className="container_fluid">Footer</div>
-      <div className="container_fluid">Footer</div>
-      <div className="container_fluid">Footer</div>
-    </section>
+    <>
+    <footer className="bg-[#0B1120] text-white py-6 px-4 md:px-12 lg:px-24">
+     
+      <div className="max-w-[1320px] mx-auto flex flex-col md:flex-row justify-between items-center">
+        <div >
+          <Image src="/logo.svg" alt="Log" width={50} height={30} />
+          
+        </div>
+
+        <div className="flex flex-col md:flex-row  md:items-end gap-x-44 mt-6 md:mt-0">
+         
+          <div>
+            <h4 className="text-gray-300 font-semibold text-sm">OUR OFFICES:</h4>
+            <div className="flex  gap-2 mt-2">
+              <Image src="/flag1.png" alt="Lisbon" width={50} height={44} />
+              <span className="text-gray-400 text-sm">LISBON</span>
+            </div>
+            <div className="flex  gap-2 mt-1">
+              <Image src="/flag2.png" alt="Tallinn" width={50} height={44} />
+              <span className="text-gray-400 text-sm">TALLINN</span>
+            </div>
+          </div>
+
+          
+          <div className="flex flex-col gap-2 ">
+            <a href="https://linkedin.com/company/log-u" className=" items-center gap-2 text-gray-400 hover:text-white">
+              <span className="text-sm">LinkedIn</span>
+              <p>/company.log-u</p>
+            </a>
+            <a href="https://instagram.com/log-u" className=" items-center gap-2 text-gray-400 hover:text-white">
+             
+              <span className="text-sm">Instagram</span>
+              <p>/log-u</p>
+            </a>
+          </div>
+        </div>
+      </div>
+     
+        
+    </footer>
+    <div className=" max-w-[1320px] mx-auto ">
+    <p className="text-gray-400 text-sm my-3">© Log-U {currentYear}. All rights reserved.</p>
+    </div>
+    </>
+    
   );
-};
-export default Footer;
+}

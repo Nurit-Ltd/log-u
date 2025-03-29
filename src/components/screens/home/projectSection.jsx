@@ -30,19 +30,7 @@ const ProjectSection = () => {
       ],
       technologies: ["Python", "SamModbus", "Pycharm ", "Plotly"],
     },
-    {
-      image: "/sowrdhelth 1.png",
-      title: "Sword Health",
-      location: "United States, Portugal",
-      headline: "Revolutionizing digital healthcare",
-      description:
-        "We helped develop a support ticket management platform aimed at improving communication between clients and healthcare professionals. The system allows healthcare providers to efficiently manage support requests, optimizing their workflow and response times",
-      impact: [
-        "Faster ticket management, allowing professionals to focus on patient care.",
-        "Organized and structured communication, reducing delays in responses.",
-      ],
-      technologies: ["Golang", "gRPC", "Google Cloud", "Kubernetes", "MySQL", "Vue.js"],
-    },
+    
   ];
 
   const [currentSlide, setCurrentSlide] = useState(0);
