@@ -1,4 +1,4 @@
-const GradientBadge = ({ children }) => {
+const Button = ({ children }) => {
   return (
     <>
       <div className="inline-flex justify-center items-center bg-[#071630] px-6 py-2   rounded-full border border-[#111627] ">
@@ -10,4 +10,4 @@ const GradientBadge = ({ children }) => {
   );
 };
 
-export default GradientBadge;
+export default Button;

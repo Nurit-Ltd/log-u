@@ -4,7 +4,7 @@ import { features } from "@/data/features";
 
 const WhyChooseSection = () => {
   return (
-    <section className="py-5">
+    <section className="py-24">
       <div className="container_fluid">
         <div className="flex lg:flex-row flex-col justify-between items-center gap-3">
           <div>
