@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useState, useEffect } from "react";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 
 const ProjectSection = () => {
@@ -15,14 +15,7 @@ const ProjectSection = () => {
         "Faster ticket management, allowing professionals to focus on patient care.",
         "Organized and structured communication, reducing delays in responses.",
       ],
-      technologies: [
-        "Golang",
-        "gRPC",
-        "Google Cloud",
-        "Kubernetes",
-        "MySQL",
-        "Vue.js",
-      ],
+      technologies: ["Golang", "gRPC", "Google Cloud", "Kubernetes", "MySQL", "Vue.js"],
     },
     {
       image: "/projects-2.png",
@@ -73,7 +66,7 @@ const ProjectSection = () => {
   };
 
   return (
-    <section className="bg-gradient-to-r from-blue-900 to-blue-500 text-white px-6 md:px-12 space-y-8 py-[80px] relative">
+    <section className="bg-gradient-to-r from-[#1F3A6E] to-[#3276DE] text-white p-6 md:p-12 space-y-8 relative">
       <div className="space-y-4">
         <h3 className="text-[16px] font-medium font-seravek text-blue-50 bg-blue-900 inline-block py-2 px-3 rounded-full">
           Past Projects
@@ -82,10 +75,7 @@ const ProjectSection = () => {
           Proven Expertise, Real Impact
         </h1>
         <p className="text-blue-50 font-regular font-seravek max-w-2xl">
-          At Log-U, we have a track record of delivering high-quality software
-          solutions for businesses across industries. From fintech to
-          healthcare, our expertise spans a variety of domains, helping
-          companies innovate, scale, and stay ahead in a competitive landscape.
+          At Log-U, we have a track record of delivering high-quality software solutions for businesses across industries. From fintech to healthcare, our expertise spans a variety of domains, helping companies innovate, scale, and stay ahead in a competitive landscape.
         </p>
       </div>
 
@@ -97,9 +87,7 @@ const ProjectSection = () => {
           </div>
         </button>
         <div className="w-9">
-          <span className="text-sm font-regular">
-            {currentSlide + 1} / {slides.length}
-          </span>
+          <span className="text-sm font-regular">{currentSlide + 1} / {slides.length}</span>
         </div>
         <button onClick={nextSlide}>
           <div className="group relative inline-flex items-center overflow-hidden">
@@ -137,10 +125,7 @@ const ProjectSection = () => {
               {slides[currentSlide].headline}
             </h2>
             <p className="font-normal text-[20px] leading-[150%] text-[#F0F7FEB8]">
-              <strong className="font-bold text-[#F0F7FE]">
-                Project Description:
-              </strong>
-              <br />
+              <strong className="font-bold text-[#F0F7FE]">Project Description:</strong><br />
               {slides[currentSlide].description}
             </p>
             <div className="pt-5">

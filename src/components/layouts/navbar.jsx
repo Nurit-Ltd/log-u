@@ -13,7 +13,7 @@ export default function Navbar() {
   const pathname = "/"; 
 
   return (
-    <nav className="py-3 z-50 w-full fixed top-0 left-0 backdrop-blur-lg transition-transform duration-300 border-b border-[#081834]">
+    <nav className="py-3 z-50 w-full fixed top-0 left-0 backdrop-blur-2xl transition-transform duration-300 border-b border-[#081834]">
       <div className="container_fluid flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="logo">

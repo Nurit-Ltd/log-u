@@ -1,7 +1,14 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { cn } from '@/lib/utils';
+import Nodejs from '../../../../public/Nodejs.png'
+import python from '../../../../public/python.png'
+import java from '../../../../public/java.png'
+import golang from '../../../../public/golang.png'
+import dotnet from '../../../../public/asp.net.png'
+
 
 // Technology category tabs
 const categories = [
@@ -16,53 +23,63 @@ const TechnologiesSection = () => {
   const [activeCategory, setActiveCategory] = useState('backend');
 
   return (
-    <section className="w-full py-28">
-      <div className="flex flex-col lg:flex-row items-center  gap-x-96">
-        <h2 className="text-3xl md:text-4xl font-bold text-white mb-10">
+    <section className="w-full py-32">
+      <div className="flex flex-col lg:flex-row items-center lg:gap-x-56 gap-x-0">
+        <h2 className="text-5xl font-normal text-white mb-10">
           Technologies We Work With
         </h2>
 
         {/* Category tabs */}
-        <div>
-          
-          <div className="flex flex-wrap gap-2 md:gap-6 mb-8 border- border-[#0B1F3F]">
-            {categories.map((category) => (
-              <button
-                key={category.id}
-                onClick={() => setActiveCategory(category.id)}
-                className={cn(
-                  "pb-1 text-sm md:text-base text-gray-300 hover:text-white transition-colors relative  duration-500 ease-in-out",
-                  activeCategory === category.id ? "border-b-2 border-blue-500 text-white font-medium transition-transform duration-500 ease-in-out" : ""
-                )}
-              >
-                <div className='mt-2'>
+        <div className='flex flex-col'>
+          <div className="relative w-fit ">
+            <div className="flex lg:flex-row gap-2 md:gap-6 mb-8 border-b border-[#0B1F3F] w-full relative ">
+              {categories.map((category) => (
+                <button
+                  key={category.id}
+                  onClick={() => setActiveCategory(category.id)}
+                  className={cn(`mb-2 px-4 text-sm md:text-base text-[#F0F7FEB8] transition-colors relative `,{
+                    'text-[#F0F7FE] font-semibold': activeCategory === category.id,
+                    'text-[#F0F7FEB8]': activeCategory !== category.id,
+                  })}
+                >
+                  {category.label}
+                </button>
+              ))}
 
-                   {category.label}
-                </div>
-
-              </button>
-            ))}
-            <hr />
+              {/* Moving Animated Border */}
+              <div
+                className="absolute bottom-0 h-[4px] bg-blue-500 transition-all duration-500 ease-in-out mt-2"
+                style={{
+                  width: `${100 / categories.length}%`,
+                  transform: `translateX(${categories.findIndex(cat => cat.id === activeCategory) * 100}%)`,
+                }}
+              />
+            </div>
           </div>
-          {/* <hr className='mb-16' /> */}
-          
+
           {/* Technologies logos */}
-          <div className="ml-24 flex flex-wrap items-center gap-x-8 md:gap-12">
-            <div className="h-10 w-20 relative flex items-center justify-center">
-              <img src="/lovable-uploads/d63b0f2f-ced0-49ea-82ef-aada6b43e990.png" alt="Technology Logos" className="opacity-0 w-full" />
+          <div className="ml-4 flex flex-row items-center gap-x-8 md:gap-12">
+            <div className=" h-14 relative flex items-center justify-center">
+              
               {activeCategory === 'backend' && (
-                <>
-                  <img src="/node.svg" alt="Node.js" className="h-8 md:h-10" />
-                  <img src="/python.svg" alt="Python" className="h-8 md:h-10 ml-12" />
-                  <img src="/java.svg" alt="Java" className="h-8 md:h-10 ml-12" />
-                  <img src="/dotnet.svg" alt=".NET" className="h-8 md:h-10 ml-12" />
-                  <img src="/go.svg" alt="Go" className="h-8 md:h-10 ml-12" />
-                </>
+                <div className='space-x-8 space-y-6 flex flex-wrap'>
+                  <Image src={Nodejs} alt="Node.js" width={90} height={70}  />
+                  <Image src={python} alt="Node.js" width={90} height={70}  />
+                  <Image src={java} alt="Node.js" width={70} height={70}  />
+                  <Image src={dotnet} alt="Node.js" width={70} height={70}  />
+                  <Image src={golang} alt="Node.js" width={70} height={70}  />
+                </div>
+              )}
+              
+              {activeCategory === 'frontend' && (
+                <div className='space-x-8 flex'>
+                  <Image src={Nodejs} alt="Node.js" width={70} height={70}  />
+                  <Image src={python} alt="Node.js" width={70} height={70}  />
+                </div>
               )}
             </div>
           </div>
         </div>
-
       </div>
     </section>
   );
