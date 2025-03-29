@@ -1,37 +1,9 @@
 "use client";
+import { slides } from "@/data/home";
 import { useState, useEffect } from "react";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 
 const ProjectSection = () => {
-  const slides = [
-    {
-      image: "/projects-1.png",
-      title: "Sword Health",
-      location: "United States, Portugal",
-      headline: "Revolutionizing digital healthcare",
-      description:
-        "We helped develop a support ticket management platform aimed at improving communication between clients and healthcare professionals. The system allows healthcare providers to efficiently manage support requests, optimizing their workflow and response times",
-      impact: [
-        "Faster ticket management, allowing professionals to focus on patient care.",
-        "Organized and structured communication, reducing delays in responses.",
-      ],
-      technologies: ["Golang", "gRPC", "Google Cloud", "Kubernetes", "MySQL", "Vue.js"],
-    },
-    {
-      image: "/projects-2.png",
-      title: "Emerson",
-      location: "United States, United Kingdom",
-      headline: "Global Automation Solutions",
-      description:
-        "We were engaged in critical infrastructure projects for the European Commission, focusing on cloud automation, scalability, and DevOps best practices. This played a key role in optimizing container orchestration, deployment automation, and infrastructure management to ensure efficient and reliable operations.",
-      impact: [
-        "Increased Automation & Efficiency – Reduced manual intervention & improved system reliability",
-        "Scalable Infrastructure – Enabled flexible and secure cloud environments aligned with EU regulatory standards.",
-      ],
-      technologies: ["Python", "SamModbus", "Pycharm", "Plotly"],
-    },
-  ];
-
   const [currentSlide, setCurrentSlide] = useState(0);
   const [progress, setProgress] = useState(0);
   const transitionTime = 8000;
@@ -75,7 +47,10 @@ const ProjectSection = () => {
           Proven Expertise, Real Impact
         </h1>
         <p className="text-blue-50 font-regular font-seravek max-w-2xl">
-          At Log-U, we have a track record of delivering high-quality software solutions for businesses across industries. From fintech to healthcare, our expertise spans a variety of domains, helping companies innovate, scale, and stay ahead in a competitive landscape.
+          At Log-U, we have a track record of delivering high-quality software
+          solutions for businesses across industries. From fintech to
+          healthcare, our expertise spans a variety of domains, helping
+          companies innovate, scale, and stay ahead in a competitive landscape.
         </p>
       </div>
 
@@ -87,7 +62,9 @@ const ProjectSection = () => {
           </div>
         </button>
         <div className="w-9">
-          <span className="text-sm font-regular">{currentSlide + 1} / {slides.length}</span>
+          <span className="text-sm font-regular">
+            {currentSlide + 1} / {slides.length}
+          </span>
         </div>
         <button onClick={nextSlide}>
           <div className="group relative inline-flex items-center overflow-hidden">
@@ -104,28 +81,31 @@ const ProjectSection = () => {
             style={{ width: `${progress}%` }}
           ></div>
         </div>
-        <div className="grid md:grid-cols-2 gap-8 pt-8">
+        <div className="grid lg:grid-cols-2 gap-8 pt-8">
           <div className="relative">
             <img
               src={slides[currentSlide].image}
               alt="Project Image"
-              className="w-full h-[400px] object-cover rounded-xl"
+              className="w-full max-h-[600px] h-full object-cover rounded-xl"
             />
           </div>
           <div className="space-y-8">
-            <div className="flex items-center space-x-8 text-sm text-gray-300">
+            <div className="flex items-center lg:justify-between gap-2 text-sm text-gray-300">
               <span className="font-normal text-[32px] leading-[140%] text-[#F0F7FE]">
                 {slides[currentSlide].title}
               </span>
-              <span className="font-thin text-[24px] leading-[140%]">
+              <span className="font-extralight text-[24px] leading-[140%] text-[#F0F7FE]">
                 {slides[currentSlide].location}
               </span>
             </div>
-            <h2 className="text-[40px] font-normal text-[#F0F7FE] leading-[100%]">
+            <h2 className="text-[40px] font-normal text-[#F0F7FE]">
               {slides[currentSlide].headline}
             </h2>
-            <p className="font-normal text-[20px] leading-[150%] text-[#F0F7FEB8]">
-              <strong className="font-bold text-[#F0F7FE]">Project Description:</strong><br />
+            <p className="font-normal text-[20px] text-[#F0F7FEB8]">
+              <strong className="font-bold text-[#F0F7FE]">
+                Project Description:
+              </strong>
+              <br />
               {slides[currentSlide].description}
             </p>
             <div className="pt-5">

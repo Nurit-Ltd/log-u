@@ -1,6 +1,6 @@
-import Footer from "@/components/layouts/Footer";
-import Navbar from "@/components/layouts/Navbar";
+import Navbar from "@/components/layouts/navbar";
 import "../styles/globals.css";
+import Footer from "@/components/layouts/footer";
 export const metadata = {
   title: "Log-U - Home",
   description:
@@ -14,7 +14,7 @@ export default function RootLayout({ children }) {
         <header>
           <Navbar />
         </header>
-        <main>{children}</main> 
+        <main>{children}</main>
         <footer>
           <Footer />
         </footer>

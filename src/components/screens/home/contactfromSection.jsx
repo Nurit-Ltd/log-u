@@ -1,27 +1,9 @@
 "use client";
 import Button from "@/components/commoneComponent/Button";
+import { additionalTech, steps, techOptions } from "@/data/home";
 import { motion } from "framer-motion";
 import { useState } from "react";
 import { FiArrowLeft, FiArrowRight } from "react-icons/fi";
-
-const steps = [1, 2, 3, 4, 5];
-const techOptions = [
-  "HTML",
-  "CSS",
-  "JavaScript",
-  "Angular",
-  "Vue.js",
-  "React",
-  "IOS",
-  "Android",
-  "Ionic",
-  "React Native",
-  "Flutter",
-  "JAVA",
-  "Node.js",
-  "Python",
-];
-const additionalTech = ["HTML", "CSS", "JavaScript"];
 
 export default function Configurator() {
   const [currentStep, setCurrentStep] = useState(1);
@@ -62,10 +44,7 @@ export default function Configurator() {
 
       <div className="flex items-center space-x-2 mb-6 max-w-full mx-auto">
         {steps.map((step) => (
-          <div
-            key={step}
-            className="flex items-center"
-          >
+          <div key={step} className="flex items-center">
             <motion.div
               className={`w-10 h-10 flex items-center justify-center rounded-full border-2 transition-all duration-300 ${
                 step <= currentStep
@@ -314,10 +293,7 @@ export default function Configurator() {
               ></input>
               <p className="font-regular text-[14px]">
                 You agree to our friendly{" "}
-                <a
-                  href="#"
-                  className="text-blue-500 underline text-[18px]"
-                >
+                <a href="#" className="text-blue-500 underline text-[18px]">
                   privacy policy
                 </a>{" "}
               </p>

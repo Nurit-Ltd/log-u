@@ -9,19 +9,18 @@ const HeroSection = () => {
       <div className="container_fluid">
         <div className=" flex lg:flex-row flex-col items-center justify-start gap-x-16">
           <div className="text-white">
-            <h1 className="text-[56px] sm:text-[56px] lg:text-[80px] font-normal leading-[100%] w-full lg:max-w-[822px]">
-              From Vision to Reality,
-              <span className="gradient-text ">We Make It Happen</span>
+            <h1 className="text-[56px] sm:text-[56px] 2xl:text-[80px] font-normal leading-[100%] w-full lg:max-w-[822px]">
+              <b>From Vision to Reality,</b>
+              <b className="gradient-text ">We Make It Happen</b>
             </h1>
-            <p className="mt-6 text-[#F0F7FEB8] text-[21px] leading-[150%] w-full  lg:max-w-[700px]">
+            <p className="mt-6 text-[#F0F7FEB8] md:text-[21px] leading-[150%] w-full text-lg lg:max-w-[700px]">
               You have the idea. We have the expertise. At{" "}
               <strong className="text-white font-bold">Log-U</strong>, we build
               and scale
               <strong className="text-white font-bold">
-                {" "}
-                high-performance tech teams{" "}
-              </strong>{" "}
-              and deliver{" "}
+                high-performance tech teams
+              </strong>
+              and deliver
               <strong className="text-white font-bold">
                 turnkey software solutions
               </strong>

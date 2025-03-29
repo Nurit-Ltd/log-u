@@ -8,17 +8,16 @@ const ServiceLists = () => {
     <div className="mt-[200px]">
       <div className="container_fluid">
         <div className=" flex flex-col items-center justify-center">
-            <Button>
-              Our Services
-            </Button>
-            <div className="flex flex-col items-center justify-center text-center mt-6">
+          <Button>Our Services</Button>
+          <div className="flex flex-col items-center justify-center text-center mt-6">
             <h1 className="text-4xl md:text-5xl lg:text-5xl font-normal text-white leading-[100%] mb-8 w-full max-w-3xl">
               Scalable Tech Solutions for Your Business Growth
             </h1>
             <p className="text-lg lg:text-[21px] font-normal text-[#F0F7FEB8] leading-[150%] max-w-[780px]">
-              At Log-U, we provide expert-driven, flexible tech solutions to help you scale seamlessly. 
-              Whether you need a dedicated team, project-based development, or full-cycle software 
-              solutions, we've got you covered.
+              At Log-U, we provide expert-driven, flexible tech solutions to
+              help you scale seamlessly. Whether you need a dedicated team,
+              project-based development, or full-cycle software solutions, we've
+              got you covered.
             </p>
           </div>
         </div>
@@ -28,10 +27,9 @@ const ServiceLists = () => {
 
         {/*---- service  TechnologiesSection section----- */}
         <TechnologiesSection />
-
-        {/* company name */}
-        <Company />
       </div>
+      {/* company name */}
+      <Company />
     </div>
   );
 };
