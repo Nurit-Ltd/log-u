@@ -18,17 +18,17 @@ const ServiceHero = () => {
       </div>
       
       {/* Right decorative swirl */}
-      <div className="-z-10 absolute lg:-bottom-3 -bottom-[340px] lg:-right-[180px] right-[px]   lg:rotate-0 rotate-[5deg]">
+      <div className="-z-10 absolute lg:-bottom-3 -bottom-[390px] lg:right-[1px] right-[1px]  rotate-">
       <Image 
             src={Vectorbottom} 
             alt="" 
             width={430}
             height={430}
-             className='lg:w-[430px] lg:h-[430px] w-[340px] h-[380px]'
+             className='lg:w-[430px] lg:h-[430px] w-[360px] h-[380px]'
         />
       </div>
 
-        <div className="mt-20 flex flex-col items-center justify-center z-50">
+        <div className="py-28 lg:py-0 flex flex-col items-center justify-center z-50">
             <Button>
             Team Extension
             </Button>

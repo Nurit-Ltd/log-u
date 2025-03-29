@@ -3,11 +3,11 @@ import React from 'react'
 const PrivacyPolicy = () => {
   return (
     <div className='container_fluid'>
-      <div className='py-64'>
+      <div className='lg:py-64 py-48'>
 
-      <div className="absolute z-[-1] w-[50%] h-[50%] right-[86%] rounded-full blue__gradient bottom-[290px] " />
+      <div className="absolute z-[-1] w-[50%] h-[50%] lg:right-[86%] right-[46%] rounded-full blue__gradient lg:bottom-[290px] bottom-[230px] " />
       {/* header */}
-        <h2 className='text-[80px] font-normal text-[#F0F7FE#F0F7FE] leading-[100%]'>
+        <h2 className='text-[40px] lg:text-[80px] font-normal text-[#F0F7FE#F0F7FE] leading-[100%]'>
           Privacy Policy
         </h2>
         <p className='mt-8 text-base font-normal text-[#F0F7FEB8] leading-[140%]'>

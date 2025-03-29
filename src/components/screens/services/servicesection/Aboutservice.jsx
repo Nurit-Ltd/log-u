@@ -2,18 +2,18 @@ import React from 'react'
 
 const Aboutservice = () => {
   return (
-    <div >
+    <div>
         <div className="bg-gradient-to-br from-[#4A023D] to-[#6A0D54] text-white px-6 md:px-16 py-28">
             <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
             {/* Left Side */}
             <div>
-                <span className="bg-[#9C2F72] text-white px-4 py-1 rounded-full text-sm font-medium">
-                About Service
-                </span>
+                <button className="bg-[#8D2063] text-white px-6 py-3 rounded-full text-base font-semibold leading-[140%]">
+                   About Service
+                </button>
                 <h2 className="text-5xl md:text-5xl font-normal leading-[100%] mt-6 w-full xl:max-w-[543px] lg:max-w-[543px] md:max-w-[543px]">
                     Scale Your Tech Team with Ease
                 </h2>
-                <p className="text-[32px] font-normal leading-[150%] text-gray-300 mt-8  w-full xl:max-w-[533px] lg:max-w-[533px] md:max-w-[533px]">
+                <p className="text-2xl lg:text-[32px] font-normal leading-[150%] text-gray-300 mt-8  w-full xl:max-w-[533px] lg:max-w-[533px] md:max-w-[533px]">
                     IT Consulting solutions that align with your business goals
                 </p>
             </div>
