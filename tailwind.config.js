@@ -1,4 +1,3 @@
-/** @type {import('tailwindcss').Config} */
 module.exports = {
   darkMode: ["class"],
   content: [
@@ -51,13 +50,61 @@ module.exports = {
             transform: "translateY(calc(-100% - var(--gap)))",
           },
         },
+        moveTopToBottom: {
+          "0%, 100%": {
+            top: "-6rem", // -24px
+            left: "-7rem", // -28px
+            right: "auto",
+            bottom: "auto",
+          },
+          "50%": {
+            top: "auto",
+            left: "auto",
+            right: "0",
+            bottom: "0",
+          },
+        },
+        moveBottomToTop: {
+          "0%, 100%": {
+            top: "auto",
+            left: "auto",
+            right: "0",
+            bottom: "0",
+          },
+          "50%": {
+            top: "-6rem", // -24px
+            left: "-7rem", // -28px
+            right: "auto",
+            bottom: "auto",
+          },
+        },
+        moveBlurTop: {
+          "0%": {
+            transform: "translate(-7rem, -6rem)",
+          },
+          "50%": {
+            transform: "translate(40rem, 40rem)",
+          },
+          "100%": {
+            transform: "translate(-7rem, -6rem)",
+          },
+        },
+        moveBlurBottom: {
+          "0%": {
+            transform: "translate(0, 0)",
+          },
+          "50%": {
+            transform: "translate(-47rem, -46rem)",
+          },
+          "100%": {
+            transform: "translate(0, 0)",
+          },
+        },
       },
       animation: {
-        marquee: "marquee var(--duration) infinite linear",
-        "marquee-vertical": "marquee-vertical var(--duration) linear infinite",
-        moveArrow: "moveArrow .5s ease-in-out",
+        moveBlurTop: "moveBlurTop 8s ease-in-out infinite",
+        moveBlurBottom: "moveBlurBottom 8s ease-in-out infinite",
       },
     },
   },
-  plugins: [require("tailwindcss-animate")],
 };
