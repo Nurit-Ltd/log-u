@@ -100,10 +100,26 @@ module.exports = {
             transform: "translate(0, 0)",
           },
         },
+        moveBlurCircle1: {
+          "0%": { top: "0", left: "0" },
+          "25%": { top: "calc(100% - 11rem)", left: "0" },
+          "50%": { top: "calc(100% - 11rem)", left: "calc(100% - 11rem)" },
+          "75%": { top: "0", left: "calc(100% - 11rem)" },
+          "100%": { top: "0", left: "0" },
+        },
+        moveBlurCircle2: {
+          "0%": { top: "calc(100% - 11rem)", left: "calc(100% - 11rem)" },
+          "25%": { top: "0", left: "calc(100% - 11rem)" },
+          "50%": { top: "0", left: "0" },
+          "75%": { top: "calc(100% - 11rem)", left: "0" },
+          "100%": { top: "calc(100% - 11rem)", left: "calc(100% - 11rem)" },
+        }
       },
       animation: {
         moveBlurTop: "moveBlurTop 8s ease-in-out infinite",
         moveBlurBottom: "moveBlurBottom 8s ease-in-out infinite",
+        moveBlurCircle1: "moveBlurCircle1 20s infinite linear",
+        moveBlurCircle2: "moveBlurCircle2 20s infinite linear",
       },
     },
   },

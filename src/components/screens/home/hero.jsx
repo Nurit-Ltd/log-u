@@ -55,8 +55,8 @@ const HeroSection = () => {
                 height={683}
               />
             </div>
-            <div className="bg-primary w-44 h-44 absolute top-0 left-0 lg:animate-moveBlurTop rounded-full blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
-            <div className="bg-secondary w-44 h-44 absolute bottom-0 right-0 lg:animate-moveBlurBottom rounded-full blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
+            <div className="bg-primary w-44 h-44 absolute top-0 left-0 lg:animate-moveBlurCircle1 rounded-full blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
+            <div className="bg-secondary w-44 h-44 absolute bottom-0 right-0 lg:animate-moveBlurCircle2 rounded-full blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
           </div>
         </div>
       </div>
