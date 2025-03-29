@@ -100,55 +100,54 @@ const ProjectSection = () => {
   </button>
 
    </div>
-   <div className=" top-[-90px] left-0 w-full h-[2px] bg-gray-400">
-    <div
-      className="h-[2px] bg-white transition-all duration-[100ms] ease-linear"
-      style={{ width: `${progress}%` }}
-    ></div>
-  </div>
-   <div className="relative overflow-hidden rounded-xl shadow-lg">
-
-
-
-  <div className="grid md:grid-cols-2 gap-8 py-8 relative">
-    <div className="relative">
- 
-      <img
-        src={slides[currentSlide].image}
-        alt="Project Image"
-        className="w-full h-[400px] object-cover rounded-xl"
-      />
-    </div>
-
-    <div className="space-y-4">
-      <div className="flex items-center space-x-2 text-sm text-gray-300 border-b pb-5 border-gray-400">
-        <span className="font-bold text-white">{slides[currentSlide].title}</span>
-        <span>{slides[currentSlide].location}</span>
-      </div>
-      <h2 className="text-2xl font-bold">{slides[currentSlide].headline}</h2>
-      <p className="text-gray-200">
-        <span className="font-bold">Project Description:</span>{" "}
-        {slides[currentSlide].description}
-      </p>
-      <div>
-        <span className="font-bold">Impact:</span>
-        <ul className="list-disc list-inside text-gray-200 space-y-1 mt-2">
-          {slides[currentSlide].impact.map((item, index) => (
-            <li key={index}>{item}</li>
-          ))}
-        </ul>
-      </div>
-      <div >
-        <h4 className="font-bold">Technologies:</h4>
-        <div className="flex flex-wrap gap-2 mt-2">
-          {slides[currentSlide].technologies.map((tech) => (
-            <span
-              key={tech}
-              className="bg-white text-blue-900 px-3 py-1 rounded-full text-sm font-medium shadow-md"
-            >
-              {tech}
-            </span>
-          ))}
+      <div className="relative overflow-hidden rounded-xl shadow-lg">
+      
+        <div className="absolute top-0 left-0 w-full h-1 bg-gray-700">
+          <div
+            className="h-full bg-white transition-all duration-[100ms] ease-linear"
+            style={{ width: `${progress}%` }}
+          ></div>
+        </div>
+        <div className="grid md:grid-cols-2 gap-8 pt-8">
+          <div className="relative">
+            <img
+              src={slides[currentSlide].image}
+              alt="Project Image"
+              className="w-full h-[400px] object-cover rounded-xl"
+            />
+          </div>
+          <div className="space-y-8">
+            <div className="flex items-center space-x-8 text-sm text-gray-300">
+              <span className="font-normal text-[32px] leading-[140%] text-[#F0F7FE]">{slides[currentSlide].title}</span>
+              <span className="font-thin text-[24px] leading-[140%]">{slides[currentSlide].location}</span>
+            </div>
+            <h2 className="text-[40px] font-normal text-[#F0F7FE] leading-[100%]">{slides[currentSlide].headline}</h2>
+            <p className="font-normal text-[20px] leading-[150%] text-[#F0F7FEB8]">
+              <strong className="font-bold text-[#F0F7FE]">Project Description:</strong><br />
+              {slides[currentSlide].description}
+            </p>
+            <div className="pt-5">
+              <span className="font-bold">Impact:</span>
+              <ul className="list-disc list-inside text-gray-200 space-y-1 mt-2">
+                {slides[currentSlide].impact.map((item, index) => (
+                  <li key={index}>{item}</li>
+                ))}
+              </ul>
+            </div>
+            <div className="pt-5">
+              <h4 className="font-bold">Technologies:</h4>
+              <div className="flex flex-wrap gap-2 mt-2">
+                {slides[currentSlide].technologies.map((tech) => (
+                  <span
+                    key={tech}
+                    className="bg-white text-blue-900 px-3 py-1 rounded-full text-sm font-medium shadow-md"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>

@@ -67,7 +67,7 @@
 
 
 .nav_links {
-  @apply inline-block p-2 cursor-pointer hover:text-primary transition-all duration-300 ease-in-out;
+  @apply inline-block p-2 cursor-pointer transition-all duration-300 ease-in-out;
 }
 
 
