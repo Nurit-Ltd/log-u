@@ -1,25 +1,14 @@
 "use client";
+import { executives } from "@/data/home";
 import Image from "next/image";
 import { FaArrowRight } from "react-icons/fa";
 
-const executives = [
-  {
-    name: "Rui Talhadas",
-    role: "CEO",
-    image: "/man1.png",
-  },
-  {
-    name: "Paulo Silva",
-    role: "COO",
-    image: "/man2.png",
-  },
-];
 export default function MeetSection() {
   return (
     <section className="bg-[#0B1120] text-white py-16 px-4 md:px-12 lg:px-24">
       <div className="relative">
         {/* <Image src="/meet-banner.png" alt="Image" width={1664} height={493} /> */}
-        <div className="container">
+        <div className="container mx-auto">
           {/* <div className="w-full h-full bg-[url('/meet-banner.png')] bg-cover opacity-20 z-30"></div> */}
           <div className="w-full h-full rounded-2xl p-10 overflow-hidden bg-[#3276DE] z-30">
             <div className="relative z-10 flex flex-col xl:flex-row items-center gap-8">
@@ -33,11 +22,11 @@ export default function MeetSection() {
                   is by meeting with them in person.
                 </p>
               </div>
-              <div className="md:w-1/2  flex flex-col xl:flex-row gap-6">
+              <div className="md:w-1/2 w-full  flex flex-col xl:flex-row gap-6">
                 {executives.map((exec, index) => (
                   <div
                     key={index}
-                    className="bg-white bg-opacity-10 backdrop-blur-lg p-6 rounded-lg text-start flex flex-col items-start shadow-lg h-[250px] w-[300px]"
+                    className="bg-white bg-opacity-10 backdrop-blur-lg p-6 rounded-lg text-start flex flex-col items-start max-xl:justify-center shadow-lg h-[250px] xl:w-[300px] w-full  "
                   >
                     <Image
                       src={exec.image}

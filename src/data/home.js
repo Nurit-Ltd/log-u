@@ -108,3 +108,15 @@ From the very beginning, I have felt strong support and a warm welcome from the 
 From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses.`,
   },
 ];
+export const executives = [
+  {
+    name: "Rui Talhadas",
+    role: "CEO",
+    image: "/man1.png",
+  },
+  {
+    name: "Paulo Silva",
+    role: "COO",
+    image: "/man2.png",
+  },
+];
