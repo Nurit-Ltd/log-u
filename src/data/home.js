@@ -120,3 +120,35 @@ export const executives = [
     image: "/man2.png",
   },
 ];
+export const reviews = [
+  {
+    img: "/Nodejs.png",
+  },
+  {
+    img: "/python.png",
+  },
+  {
+    img: "/java.png",
+  },
+  {
+    img: "/golang.png",
+  },
+  {
+    img: "/asp.net.png",
+  },
+  {
+    img: "/Nodejs.png",
+  },
+  {
+    img: "/python.png",
+  },
+  {
+    img: "/java.png",
+  },
+  {
+    img: "/golang.png",
+  },
+  {
+    img: "/asp.net.png",
+  },
+];

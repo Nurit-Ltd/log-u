@@ -61,12 +61,22 @@ const TechnologiesSection = () => {
           <div className="ml-4 flex flex-row items-center gap-x-8 md:gap-12">
             <div className=" h-14 relative flex items-center justify-center">
               {activeCategory === "backend" && (
-                <div className="space-x-8 space-y-6 flex flex-wrap">
-                  <Image src={Nodejs} alt="Node.js" width={90} height={70} />
-                  <Image src={python} alt="Node.js" width={90} height={70} />
-                  <Image src={java} alt="Node.js" width={70} height={70} />
-                  <Image src={dotnet} alt="Node.js" width={70} height={70} />
-                  <Image src={golang} alt="Node.js" width={70} height={70} />
+                <div className="space-x-8 space-y-6 flex flex-wrap items-center">
+                  <div className="object-cover">
+                    <Image src={Nodejs} alt="Node.js" width={90} height={70} />
+                  </div>
+                  <div className="object-cover">
+                    <Image src={python} alt="Node.js" width={90} height={70} />
+                  </div>
+                  <div className="object-cover">
+                    <Image src={java} alt="Node.js" width={70} height={70} />
+                  </div>
+                  <div className="object-cover">
+                    <Image src={dotnet} alt="Node.js" width={70} height={70} />
+                  </div>
+                  <div className="object-cover">
+                    <Image src={golang} alt="Node.js" width={70} height={70} />
+                  </div>
                 </div>
               )}
 
