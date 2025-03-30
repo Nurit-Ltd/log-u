@@ -1,4 +1,3 @@
-/** @type {import('tailwindcss').Config} */
 module.exports = {
   darkMode: ["class"],
   content: [
@@ -51,13 +50,29 @@ module.exports = {
             transform: "translateY(calc(-100% - var(--gap)))",
           },
         },
+
+        moveBlurCircle1: {
+          "0%": { top: "0", left: "0" },
+          "25%": { top: "calc(100% - 11rem)", left: "0" },
+          "50%": { top: "calc(100% - 11rem)", left: "calc(100% - 11rem)" },
+          "75%": { top: "0", left: "calc(100% - 11rem)" },
+          "100%": { top: "0", left: "0" },
+        },
+        moveBlurCircle2: {
+          "0%": { top: "calc(100% - 11rem)", left: "calc(100% - 11rem)" },
+          "25%": { top: "0", left: "calc(100% - 11rem)" },
+          "50%": { top: "0", left: "0" },
+          "75%": { top: "calc(100% - 11rem)", left: "0" },
+          "100%": { top: "calc(100% - 11rem)", left: "calc(100% - 11rem)" },
+        },
       },
       animation: {
         marquee: "marquee var(--duration) infinite linear",
         "marquee-vertical": "marquee-vertical var(--duration) linear infinite",
         moveArrow: "moveArrow .5s ease-in-out",
+        moveBlurCircle1: "moveBlurCircle1 20s infinite linear",
+        moveBlurCircle2: "moveBlurCircle2 20s infinite linear",
       },
     },
   },
-  plugins: [require("tailwindcss-animate")],
 };
