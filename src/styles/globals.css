@@ -100,6 +100,10 @@
 .privacyPtag {
   @apply text-[#F0F7FEB8] text-[20px] font-normal leading-[140%]
 }
+
+.bullate_dot{
+  @apply flex items-center gap-x-2
+}
 /* privacy component */
 
 .gradient-text {
