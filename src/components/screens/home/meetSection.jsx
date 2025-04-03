@@ -5,7 +5,7 @@ import { FaArrowRight } from "react-icons/fa";
 
 export default function MeetSection() {
   return (
-    <section className="bg-[#0B1120] text-white py-16 px-4 md:px-12 lg:px-24">
+    <section className=" text-white py-16 px-4 md:px-12 lg:px-24">
       <div className="relative">
         {/* <Image src="/meet-banner.png" alt="Image" width={1664} height={493} /> */}
         <div className="container mx-auto">

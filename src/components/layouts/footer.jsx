@@ -57,6 +57,7 @@ export default function Footer() {
           </div>
         </div>
       </footer>
+      
       <div className=" max-w-[1320px] mx-auto text-center ">
         <p className="text-gray-400 text-sm my-3">
           © Log-U {currentYear}. All rights reserved.

@@ -15,7 +15,7 @@ const PrivacyPolicy = () => {
         </p>
       </div>
 
-      <div className="pb-10">
+      <div className="pb-10  w-full sm:w-full  lg:max-w-[822px] md:max-w-[822px]">
         {/* Introduction Section */}
         <h2 className="privacyHtag">
           Introduction
