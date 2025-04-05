@@ -2,7 +2,7 @@ import Button from "@/components/commoneComponent/Button";
 
 const ServiceHero = () => {
   return (
-    <section className="h-[calc(100vh-100px)] flex items-center justify-center relative">
+    <section className="h-[840px] md:h-[calc(100vh-100px)] flex items-center justify-center relative">
       <div className="space-y-4 lg:space-y-6 px-4 lg:px-0 relative z-30">
         <div className="flex items-center justify-center">
           <Button>Team Extension</Button>
@@ -34,6 +34,21 @@ const ServiceHero = () => {
           src="/s-hero-bottom-line.svg"
           alt="s-hero-bottom"
           className="w-[180px]  xl:w-[300px]  1700:w-[450px] 1850:w-auto"
+        />
+      </div>
+      {/* small large screen */}
+      <div className="absolute left-0 top-0  md:hidden">
+        <img
+          src="/top-line-service-sm.svg"
+          alt="top-line-service-sm"
+          className=""
+        />
+      </div>
+      <div className="absolute right-0 bottom-0  md:hidden">
+        <img
+          src="/bottom-line-service-sm.svg"
+          alt="bottom"
+          className=""
         />
       </div>
     </section>
