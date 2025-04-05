@@ -3,10 +3,10 @@ import ServiceHero from "@/components/screens/services/servicesection/ServiceHer
 
 const ServicesPage = () => {
   return (
-    <section>
+    <>
       <ServiceHero />
       <Aboutservice />
-    </section>
+    </>
   )
 };
 

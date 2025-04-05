@@ -94,15 +94,15 @@
 
 /* privacy component */
 .privacyHtag {
-  @apply text-[#F0F7FE] text-2xl font-normal leading-[140%];
+  @apply text-[#F0F7FE] text-2xl lg:text-[32px] font-normal leading-[140%];
 }
 
 .privacyPtag {
-  @apply text-[#F0F7FEB8] text-[20px] font-normal leading-[140%];
+  @apply text-[#F0F7FEB8] text-base lg:text-[20px] font-normal leading-[140%];
 }
 
-.bullate_dot{
-  @apply flex items-center gap-x-2
+.bullate_dot {
+  @apply flex items-center gap-x-2;
 }
 /* privacy component */
 
