@@ -62,11 +62,12 @@ export default function Configurator() {
 
               {index !== steps.length - 1 && (
                 <span
+                  aria-hidden="true"
                   className={cn(
-                    "max-w-24 w-full min-w-14 h-[2px] ",
-                    step < currentStep
-                      ? "bg-blue-500 border-dashed"
-                      : "bg-gray-600"
+                    "max-w-24 w-full min-w-14 h-[2px] border",
+                    index < currentStep - 1
+                      ? "border-blue-500 border-dashed"
+                      : "border-gray-600"
                   )}
                 />
               )}
