@@ -1,0 +1,12 @@
+<svg width="768" height="1232" viewBox="0 0 768 1232" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_21_2239)">
+<circle cy="464" r="256" fill="#7B2058"/>
+</g>
+<defs>
+<filter id="filter0_f_21_2239" x="-768" y="-304" width="1536" height="1536" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="256" result="effect1_foregroundBlur_21_2239"/>
+</filter>
+</defs>
+</svg>
