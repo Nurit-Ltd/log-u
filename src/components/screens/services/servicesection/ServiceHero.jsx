@@ -2,7 +2,7 @@ import Button from "@/components/commoneComponent/Button";
 
 const ServiceHero = () => {
   return (
-    <section className="h-[840px] md:h-[calc(100vh-100px)] flex items-center justify-center relative">
+    <section className="h-[840px] md:h-[calc(100vh-88px)] flex items-center justify-center relative">
       <div className="space-y-4 lg:space-y-6 px-4 lg:px-0 relative z-30">
         <div className="flex items-center justify-center">
           <Button>Team Extension</Button>
