@@ -4,9 +4,9 @@ import { features } from "@/data/features";
 
 const WhyChooseSection = () => {
   return (
-    <section className="py-24">
+    <section className="py-12 xl:py-24">
       <div className="container_fluid">
-        <div className="flex lg:flex-row flex-col justify-between items-center gap-3">
+        <div className="flex xl:flex-row flex-col justify-between items-center gap-8 xl:gap-4">
           <div>
             <GradientBadge>Why Choose Log-U</GradientBadge>
 
