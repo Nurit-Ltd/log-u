@@ -37,27 +37,40 @@ export default function Configurator() {
     setCurrentStep(2);
   };
 
+  const handleSubmit = () => {
+    setCurrentStep(1);
+    setSelectedOption(null);
+    setProjectDetails("");
+    setSelectedTech([]);
+    setUserInfo({
+      name: "",
+      email: "",
+      message: "",
+    });
+  };
+
   return (
     <div className="py-20">
-      <div className="container mx-auto text-center px-4">
+      <div className="container_fluid text-center">
         <Button>Contact</Button>
         <h1 className="text-[40px] md:text-5xl font-regular text-center my-6">
-          Hi there! Use our configurator & start <br /> building.
+          Hi there! Use our configurator & start{" "}
+          <br className="max-lg:hidden" /> building.
         </h1>
       </div>
 
       <div className="flex items-center mb-6 w-full justify-center">
-        <span className="max-w-full w-full h-[2px] border border-gray-600 text-gray-600" />
+        <span className="max-w-full w-full h-[2px] border-[1px] border-[rgba(50,119,222,0.16)]" />
         {steps.map((step, index) => (
           <div key={step} className="flex items-center">
             <motion.div
               className={cn(
-                "lg:w-16 lg:h-16 h-8 w-8 flex-shrink-0 flex items-center justify-center rounded-full border-2 transition-all duration-300 relative lg:text-[32px] text-xl",
+                "lg:w-16 lg:h-16 h-8 w-8 flex-shrink-0 flex items-center justify-center text-[#3276DE] rounded-full border-2 transition-all duration-300 relative lg:text-[32px] text-xl",
                 step === currentStep
-                  ? "after:content-[''] after:absolute border-blue-500 after:bg-blue-500 after:w-[80%] after:rounded-full after:-z-10 after:h-[80%] text-white"
+                  ? "after:content-[''] after:absolute border-[#3276DE] text-[#F0F7FE] after:bg-[#3276DE] after:w-[80%] after:rounded-full after:-z-10 after:h-[80%]"
                   : step < currentStep
                   ? "bg-[#6faa4c] border-[#6faa4c] text-blue-950"
-                  : "border-gray-600 text-gray-600"
+                  : "border-[#3276DE] text-[#F0F7FE]"
               )}
               initial={{ scale: 1 }}
               animate={{ scale: 1 }}
@@ -69,33 +82,29 @@ export default function Configurator() {
               <span
                 aria-hidden="true"
                 className={cn(
-                  "max-w-24 w-full min-w-11 h-[2px] border",
+                  "xl:w-32 w-full min-w-11 h-[2px] border",
                   index === currentStep - 1
                     ? "border-blue-500 border-dashed"
                     : step < currentStep
                     ? "border-[#6faa4c]"
-                    : "border-gray-600"
+                    : "border-[rgba(50,119,222,0.16)]"
                 )}
               />
             )}
           </div>
         ))}
-        <span className="max-w-full w-full h-[2px] border border-gray-600 text-gray-600" />
+        <span className="max-w-full w-full h-[2px] border-[1px] border-[rgba(50,119,222,0.16)]" />
       </div>
-      <div className="container mx-auto text-center px-4">
+      <div className="container_fluid mx-auto text-center px-4">
         <p className="pb-5 text-2xl mt-20">
           Answer a few quick questions and let’s build something great together
         </p>
 
-        <div className="text-center mx-auto w-fit text-2xl">
+        <div className="text-center mx-auto w-fit sm:text-2xl text-lg">
           {currentStep === 1 && (
             <div className="flex flex-col lg:flex-row w-full gap-4">
               <label
-                className={`flex items-center px-12 h-[80px] rounded-full group transition border text-nowrap cursor-pointer gap-1.5 ${
-                  selectedOption === "talent"
-                    ? " text-white border-gray-800"
-                    : "bg-[#030E21] border-gray-800"
-                }`}
+                className={`flex items-center px-8 h-[80px] rounded-full bg-[rgba(50,119,222,0.08)] group transition text-nowrap cursor-pointer gap-1.5 `}
               >
                 <input
                   type="radio"
@@ -106,15 +115,11 @@ export default function Configurator() {
                   checked={selectedOption === "talent"}
                 />
                 <div
-                  className={`group w-16 h-16 mr-3 flex items-center justify-center border rounded-full flex-shrink-0 group-hover:bg-blue-600 transition-all duration-500 border-gray-950 hover:border-none ${
-                    selectedOption === "talent"
-                      ? "bg-blue-600 "
-                      : "border-gray-800"
-                  }`}
+                  className={`group w-8 h-8 mr-3 flex  items-center justify-center border rounded-full flex-shrink-0 border-[rgba(50,119,222,0.16)] bg-[#030E21] group-hover:bg-blue-600 transition-all duration-500`}
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="w-6 h-6 text-gray-900 "
+                    className="w-6 text-base hidden group-hover:block h-6 text-gray-900 "
                     viewBox="0 0 20 20"
                     fill="currentColor"
                   >
@@ -127,13 +132,8 @@ export default function Configurator() {
                 </div>
                 I want to create a product
               </label>
-
               <label
-                className={`flex items-center px-12 h-[80px] rounded-full group transition border text-nowrap cursor-pointer gap-1.5 ${
-                  selectedOption === "talent"
-                    ? " text-white border-gray-800"
-                    : "bg-[#030E21] border-gray-800"
-                }`}
+                className={`flex items-center px-8 h-[80px] rounded-full bg-[rgba(50,119,222,0.08)] group transition text-nowrap cursor-pointer gap-1.5 `}
               >
                 <input
                   type="radio"
@@ -144,15 +144,11 @@ export default function Configurator() {
                   checked={selectedOption === "talent"}
                 />
                 <div
-                  className={`group w-16 h-16 mr-3 flex items-center justify-center border rounded-full flex-shrink-0 group-hover:bg-blue-600 transition-all duration-500 border-gray-950 hover:border-none ${
-                    selectedOption === "talent"
-                      ? "bg-blue-600 "
-                      : "border-gray-800"
-                  }`}
+                  className={`group w-8 h-8 mr-3 flex  items-center justify-center border rounded-full flex-shrink-0 border-[rgba(50,119,222,0.16)] bg-[#030E21] group-hover:bg-blue-600 transition-all duration-500`}
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="w-5 h-5 text-gray-900"
+                    className="w-6 text-base hidden group-hover:block h-6 text-gray-900 "
                     viewBox="0 0 20 20"
                     fill="currentColor"
                   >
@@ -170,7 +166,7 @@ export default function Configurator() {
 
           {currentStep === 2 && (
             <textarea
-              className="lg:w-[800px] lg:-ml-28 w-full mx-auto p-3 rounded bg-gray-800 text-white border border-gray-600"
+              className="lg:w-[1200px] w-full mx-auto p-5 text-xl rounded-2xl bg-[rgb(9,24,49)] outline-none text-white border border-[rgba(50,119,222,0.16)]"
               rows="4"
               placeholder="Describe your project..."
               value={projectDetails}
@@ -179,11 +175,11 @@ export default function Configurator() {
           )}
 
           {currentStep === 3 && (
-            <div className="flex border-b pb-5 border-gray-800 flex-wrap justify-center items-center gap-1 lg:w-[800px] lg:-ml-28 w-full mx-auto ">
+            <div className="flex border-b pb-5 border-gray-800 flex-wrap justify-center items-center gap-1 lg:w-[1200px] w-full mx-auto ">
               {techOptions.map((tech) => (
                 <label
                   key={tech}
-                  className="flex rounded-full  px-3 py-2 items-center cursor-pointer gap-x-2 shadow-lg bg-[#111e3a] group"
+                  className="flex rounded-full  px-5 py-2 items-center cursor-pointer gap-x-2 shadow-lg bg-[#111e3a] group"
                 >
                   <input
                     type="checkbox"
@@ -192,7 +188,7 @@ export default function Configurator() {
                     className="hidden"
                   />
                   <div
-                    className={`group w-5 h-5  border rounded-full group-hover:bg-blue-600 transition-all duration-500 border-gray-900 hover:border-none flex items-center justify-center  ${
+                    className={`group w-8 h-8  border rounded-full border-[rgba(50,119,222,0.16)] bg-[#030E21] group-hover:bg-blue-600 transition-all duration-500 flex items-center justify-center  ${
                       selectedTech.includes(tech)
                         ? "bg-blue-600 "
                         : "border-gray-700"
@@ -200,7 +196,7 @@ export default function Configurator() {
                   >
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
-                      className="w-5 h-5 text-gray-900"
+                      className="w-5 h-5 hidden group-hover:block text-base text-gray-900"
                       viewBox="0 0 20 20"
                       fill="currentColor"
                     >
@@ -222,7 +218,7 @@ export default function Configurator() {
               {additionalTech.map((tech) => (
                 <label
                   key={tech}
-                  className="flex items-center space-x-2 cursor-pointer pr-2 py-2 rounded-full shadow-md bg-blue-950"
+                  className="flex items-center space-x-2 bg-[rgba(50,119,222,0.08)] cursor-pointer pr-4 py-2 rounded-full shadow-md text-xl"
                 >
                   <input
                     type="checkbox"
@@ -230,87 +226,88 @@ export default function Configurator() {
                     onChange={() => toggleTechSelection(tech)}
                     className="hidden"
                   />
-                  <div
-                    className={
-                      "group w-10 h-10 hover:bg-blue-600 border border-gray-700 rounded-full flex items-center justify-center "
-                    }
-                  >
-                    <div className="group absolute font-regular text-[20px] hover:text-white text-blue-500">
-                      +
-                    </div>
+                  <div className="flex w-10 h-10 justify-center border rounded-full transform duration-300 hover:bg-[#3276DE] border-[rgba(50,119,222,0.16)] items-center font-regular text-[20px] hover:text-[rgba(255,255,255,0.77)] cursor-pointer text-xl text-blue-500">
+                    +
                   </div>
+                  <p>
+                    <span className="block">{tech}</span>
+                    <span>1</span>
+                  </p>
 
-                  <span>{tech}</span>
-
-                  <div
-                    className={
-                      "relative group w-10 h-10 hover:bg-blue-600 border border-gray-700 rounded-full flex items-center justify-center "
-                    }
-                  >
-                    <div className="group absolute font-regular hover:text-white text-[30px] text-blue-500">
-                      -
-                    </div>
+                  <div className="flex w-10 h-10 justify-center border rounded-full transform duration-300 hover:bg-[#3276DE] border-[rgba(50,119,222,0.16)] items-center font-regular text-[20px] hover:text-[rgba(255,255,255,0.77)] cursor-pointer text-xl text-blue-500">
+                    +
                   </div>
                 </label>
               ))}
             </div>
           )}
           {currentStep === 5 && (
-            <div className="lg:-ml-28 w-full mx-auto">
-              <div className="flex lg:flex-row flex-col gap-x-5 font-regular text-[14px]">
-                <label className="font-regular text-[14px] flex justify-between lg:inline-block ">
-                  Full Name
+            <div className="w-full mx-auto">
+              <div className="flex lg:flex-row flex-col gap-x-5 font-regular text-xl">
+                <div className="flex flex-col items-start gap-1">
+                  <label htmlFor="name" className="font-regular text-xl">
+                    Full Name <span className="text-red-900">*</span>
+                  </label>
                   <input
                     type="text"
+                    id="name"
                     placeholder="Your Name"
-                    className="w-[400px] p-3 rounded-lg bg-slate-900 text-white border border-gray-600"
+                    className="w-[400px] outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
                     onChange={(e) =>
                       setUserInfo({ ...userInfo, name: e.target.value })
                     }
                   />
-                </label>
-                <label className="font-regular text-[14px] flex justify-between lg:inline-block max-lg:pt-5 ">
-                  {" "}
-                  Email Address
-                  <input
-                    type="email"
-                    placeholder="Your Email"
-                    className="w-[400px] p-3 rounded-lg bg-slate-900 text-white border border-gray-600"
-                    onChange={(e) =>
-                      setUserInfo({ ...userInfo, email: e.target.value })
-                    }
-                  />
-                </label>
-              </div>
-              <div className="flex lg:flex-row flex-col gap-x-5 font-regular text-[14px] pt-5">
-                <label className="font-regular text-[14px] flex justify-between lg:inline-block ">
-                  Country
+                </div>
+                <div className="flex flex-col items-start gap-1">
+                  <label htmlFor="name" className="font-regular text-xl">
+                    Email Address <span className="text-red-900">*</span>
+                  </label>
                   <input
                     type="text"
+                    id="name"
                     placeholder="Your Name"
-                    className="w-[400px] p-3 rounded-lg bg-slate-900 text-white border border-gray-600"
+                    className="w-[400px] outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
                     onChange={(e) =>
                       setUserInfo({ ...userInfo, name: e.target.value })
                     }
                   />
-                </label>
-                <label className="font-regular text-[14px] flex justify-between lg:inline-block max-lg:pt-5 ">
-                  {" "}
-                  Company
+                </div>
+              </div>
+              <div className="flex lg:flex-row flex-col gap-x-5 font-regular text-xl">
+                <div className="flex flex-col items-start gap-1">
+                  <label htmlFor="name" className="font-regular text-xl">
+                    Full Name <span className="text-red-900">*</span>
+                  </label>
                   <input
-                    type="email"
-                    placeholder="Your Email"
-                    className="w-[400px] p-3 rounded-lg bg-slate-900 text-white border border-gray-600"
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    className="w-[400px] outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
                     onChange={(e) =>
-                      setUserInfo({ ...userInfo, email: e.target.value })
+                      setUserInfo({ ...userInfo, name: e.target.value })
                     }
                   />
-                </label>
+                </div>
+                <div className="flex flex-col items-start gap-1">
+                  <label htmlFor="name" className="font-regular text-xl">
+                    Email Address <span className="text-red-900">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    className="w-[400px] outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
+                    onChange={(e) =>
+                      setUserInfo({ ...userInfo, name: e.target.value })
+                    }
+                  />
+                </div>
               </div>
-              <div className="flex mt-5 gap-x-3">
+
+              <div className="flex items-center text-base mt-5 gap-x-3">
                 <input
                   type="radio"
-                  class="appearance-none w-6 h-6 bg-blue-600 border-2 border-gray-300 rounded-md checked:border-blue-800 checked:bg-blue-800 focus:outline-none "
+                  class="appearance-none w-6 h-6 bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)] rounded-md checked:border-blue-800 checked:bg-blue-800 focus:outline-none "
                 ></input>
                 <p className="font-regular text-[14px]">
                   You agree to our friendly{" "}
@@ -327,13 +324,13 @@ export default function Configurator() {
           {currentStep > 1 && (
             <button
               onClick={handlePrev}
-              className="group hover:text-white flex items-center px-5 py-2 bg-white text-gray-700 rounded-full  transition hover:bg-transparent border hover:border-gray-500"
+              className="group hover:text-white flex items-center px-5 py-2 hover:bg-[rgba(50,119,222,0.08)] bg-[rgba(50,119,222,0.02)] text-white text-base rounded-full  transition"
             >
               <div className="group ml-1 -mt-2 relative inline-flex items-center overflow-hidden">
                 <FiArrowLeft className="relative text-md mt-2 -right-1 group-hover:right-4 transition-all duration-300 ease-out" />
                 <FiArrowLeft className="relative text-md mt-2 -right-4 group-hover:right-2 transition-all duration-300 ease-out" />
               </div>{" "}
-              Previous
+              PrevioushandleNext
             </button>
           )}
           {selectedOption && currentStep < 5 && (
@@ -345,6 +342,17 @@ export default function Configurator() {
               <div className="group ml-1 -mt-2 relative inline-flex items-center overflow-hidden">
                 <FiArrowRight className="relative text-md mt-2 left-2 group-hover:left-8 transition-all duration-300 ease-out" />
                 <FiArrowRight className="relative text-md mt-2 -left-8 group-hover:-left-2 transition-all duration-300 ease-out" />
+              </div>
+            </button>
+          )}
+          {currentStep == 5 && (
+            <button
+              onClick={handleSubmit}
+              className="group hover:text-white flex items-center gap-3 px-5 py-2 ml-4 bg-white text-gray-700 rounded-full hover:bg-transparent border hover:border-gray-500 transition"
+            >
+              Submit
+              <div onClick={handleSubmit}>
+                <AiOutlineCheck className="text-base" />
               </div>
             </button>
           )}

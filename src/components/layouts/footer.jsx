@@ -7,7 +7,7 @@ export default function Footer() {
   return (
     <>
       <footer className="bg-[#0B1120] text-white py-6 px-4 md:px-12 lg:px-24">
-        <div className="max-w-[1320px] mx-auto flex flex-col lg:flex-row justify-between">
+        <div className="container_fluid flex flex-col lg:flex-row justify-between">
           <div className="w-[119px]">
             <Image src="/logo.svg" alt="Log" width={50} height={30} />
           </div>
@@ -30,27 +30,27 @@ export default function Footer() {
             <div className="flex flex-col gap-2">
               <a
                 href="https://linkedin.com/company/log-u"
-                className="items-center justify-between text-gray-400 hover:text-white gap-24 max-lg:gap-4 flex group"
+                className="items-center justify-between text-white text-base gap-24 max-lg:gap-4 flex"
               >
                 <span>
-                  <span className="text-sm">LinkedIn</span>
-                  <p>/company.log-u</p>
+                  <span>LinkedIn</span>
+                  <p className="text-sm text-[#F0F7FE]">/company.log-u</p>
                 </span>
-                <span className="w-[48px] h-[48px] text-gray-400 border border-gray-400 group-hover:border-[#F0F7FE] flex justify-center items-center">
-                  <AiOutlineLinkedin />
+                <span className="w-[48px] h-[48px] text-gray-400 bg-[rgba(50,119,222,0.08)] hover:bg-[#F0F7FE] hover:text-gray-500 flex justify-center items-center">
+                  <AiOutlineLinkedin className="text-xl" />
                 </span>
               </a>
 
               <a
                 href="https://instagram.com/log-u"
-                className=" items-center justify-between text-gray-400 hover:text-white flex group"
+                className="items-center justify-between text-white text-base gap-24 max-lg:gap-4 flex"
               >
                 <span>
                   <span className="text-sm">Instagram</span>
                   <p>/log-u</p>
                 </span>
-                <span className="w-[48px] h-[48px] text-gray-400 border border-gray-400 group-hover:border-[#F0F7FE] flex justify-center items-center">
-                  <FaInstagram />
+                <span className="w-[48px] h-[48px] text-gray-400 bg-[rgba(50,119,222,0.08)] hover:bg-[#F0F7FE] hover:text-gray-500 flex justify-center items-center">
+                  <FaInstagram className="text-xl" />
                 </span>
               </a>
             </div>
@@ -58,10 +58,11 @@ export default function Footer() {
         </div>
       </footer>
 
-      <div className=" max-w-[1320px] mx-auto text-center ">
+      <div className="container_fluid flex flex-col lg:flex-row items-center lg:justify-between bg-[#0B1120] text-white py-6 px-4 md:px-12 lg:px-24">
         <p className="text-gray-400 text-sm my-3">
           © Log-U {currentYear}. All rights reserved.
         </p>
+        <p className="text-gray-400 text-sm my-3">privacy policy</p>
       </div>
     </>
   );

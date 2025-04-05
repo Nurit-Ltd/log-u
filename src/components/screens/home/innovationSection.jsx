@@ -17,13 +17,13 @@ export default function InnovationSection() {
 
   return (
     <section className="text-white py-16 px-4 md:px-8 lg:px-16 xl:px-24 overflow-hidden">
-      <div className="container mx-auto overflow-hidden">
+      <div className="container_fluid mx-auto overflow-hidden">
         <div className="mx-auto flex flex-col lg:flex-row items-center gap-12">
-          <div className="lg:w-[33%] text-center lg:text-left">
+          <div className="lg:w-[40%] lg:text-left">
             <span className="text-sm mb-2 py-1 px-3 bg-gradient-to-r from-blue-600 to-pink-800 bg-clip-text text-transparent">
               Careers
             </span>
-            <h2 className="text-3xl md:text-4xl font-semibold mt-4">
+            <h2 className="text-[40px] xl:text-5xl font-regular mt-3">
               Excellence, Integrity & Innovation
             </h2>
             <p className="mt-4 text-gray-400">
@@ -36,7 +36,7 @@ export default function InnovationSection() {
               strong <strong className="text-white">ethical core</strong>,
               creating a workplace where both our team and our clients thrive.
             </p>
-            <div className="flex items-center xl:ml-44 justify-center xl:justify-start gap-4 mt-4 px-4">
+            <div className="flex items-center lg:ml-44 justify-center xl:justify-start gap-4 mt-4 px-4">
               <button
                 onClick={prevSlide}
                 className="p-3 rounded-full bg-gray-950"
@@ -69,9 +69,9 @@ export default function InnovationSection() {
               {testimonials.map((testimonial, i) => (
                 <div
                   key={i}
-                  className="min-w-[80%] max-lg:min-w-full bg-[#131A2A] p-6 lg:p-12 rounded-3xl lg:rounded-[48px] shadow-lg flex flex-col md:flex-row gap-6"
+                  className="xl:min-w-[80%] lg:min-w-[90%] max-lg:min-w-full bg-[#131A2A] p-6 lg:p-7 xl:p-12 rounded-t-3xl rounded-r-xl rounded-e-xl lg:rounded-t-[48px] lg:rounded-r-[48px] lg:rounded-e-[48px] shadow-lg flex flex-col md:flex-row gap-6"
                 >
-                  <div className="w-[40%]">
+                  <div className="max-w-[360px] lg:w-[150px] xl:w-[260px]">
                     <div className="flex flex-col ">
                       <Image
                         src={testimonial.image}
