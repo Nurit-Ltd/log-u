@@ -1,6 +1,6 @@
+import Footer from "@/components/layouts/footer";
 import Navbar from "@/components/layouts/navbar";
 import "../styles/globals.css";
-import Footer from "@/components/layouts/footer";
 export const metadata = {
   title: "Log-U - Home",
   description:
@@ -10,7 +10,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>
+      <body cz-shortcut-listen="true">
         <header>
           <Navbar />
         </header>
