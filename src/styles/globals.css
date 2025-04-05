@@ -117,3 +117,11 @@
   background: linear-gradient(180deg, rgb(31, 58, 110) 0%, #7b2058 100%);
   filter: blur(120px);
 }
+@media (max-width: 439px) {
+  .text-xs-custom {
+    font-size: 30px;
+  }
+  .hero-xs-sub-text {
+    font-size: 16px;
+  }
+}
