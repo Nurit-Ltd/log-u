@@ -10,7 +10,7 @@ const Aboutservice = () => {
             <div className="flex flex-col lg:flex-row items-start justify-between gap-12 lg:gap-5">
               {/* Left Side */}
 
-              <div className="max-w-[540px] space-y-8 lg:space-y-12">
+              <div className="w-full lg:w-[40%] xl:max-w-[540px] space-y-8 lg:space-y-12">
                 <h2 className="text-[40px] text-[#F0F7FE] lg:text-5xl leading-[100%]">
                   Scale Your Tech Team with Ease
                 </h2>
@@ -20,7 +20,7 @@ const Aboutservice = () => {
               </div>
 
               {/* Right Side */}
-              <div className="max-w-[830px] space-y-8  lg:space-y-12">
+              <div className="w-full lg:w-[60%] xl:max-w-[830px] space-y-8  xl:space-y-12">
                 <p className="text-xl lg:text-[21px] leading-[140%] lg:leading-[150%] text-[#F0F7FE]">
                   Expanding your tech team doesn’t have to be a challenge. With
                   Log-U’s Team Extension service, you gain access to top-tier
