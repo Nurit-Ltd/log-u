@@ -17,7 +17,11 @@ const ReviewCard = ({ img, body }) => {
       )}
     >
       <div className="flex flex-row items-center gap-1 ">
-        <img className="" alt="" src={img} />
+        <img
+          className=""
+          alt=""
+          src={img}
+        />
       </div>
     </figure>
   );
@@ -26,9 +30,16 @@ const ReviewCard = ({ img, body }) => {
 export function Company() {
   return (
     <div className="relative flex w-full flex-col items-center justify-center overflow-hidden">
-      <Marquee pauseOnHover className="[--duration:20s]">
-        {firstRow.map((review,index) => (
-          <ReviewCard key={index} {...review} />
+      <Marquee
+        pauseOnHover
+        reverse={false}
+        className="[--duration:20s]"
+      >
+        {firstRow.map((review, index) => (
+          <ReviewCard
+            key={index}
+            {...review}
+          />
         ))}
       </Marquee>
       <div className=" pointer-events-none absolute inset-y-0 left-0 w-1/4 bg-gradient-to-r from-background "></div>

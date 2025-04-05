@@ -4,12 +4,12 @@ import Link from "next/link";
 
 const ServiceCard = () => {
   return (
-    <div className="mt-20">
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <div className="mt-10 xl:mt-20">
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
         {services.map((service, id) => (
           <div
             key={id}
-            className="w-full max-w-[541px] group bg-gradient-to-b from-[#05142C] to-[#030F22] hover:from-[#afc9f5] hover:to-[#3573E0] p-8  rounded-[32px] shadow-lg border border-[#0B1F42] transition-al ease-in-out duration-500"
+            className="w-full  xl:max-w-[541px] group bg-gradient-to-b from-[#05142C] to-[#030F22] hover:from-[#afc9f5] hover:to-[#3573E0] p-8  rounded-[32px] shadow-lg border border-[#0B1F42] transition-al ease-in-out duration-500"
           >
             <h2 className="text-[32px] md:text-[28px] 2xl:text-[32px]  font-semibold leading-[140%] text-[#F0F7FE] group-hover:text-black">
               {service.title}
