@@ -39,42 +39,46 @@ const ProjectSection = () => {
 
   return (
     <section className="bg-gradient-to-r from-[#1F3A6E] to-[#3276DE] text-white p-6 md:p-12 space-y-8 relative">
-      <div className="space-y-4">
-        <h3 className="text-[16px] font-medium font-seravek text-blue-50 bg-blue-900 inline-block py-2 px-3 rounded-full">
-          Past Projects
-        </h3>
-        <h1 className="text-[48px] font-regular font-seravek text-blue-50">
-          Proven Expertise, Real Impact
-        </h1>
-        <p className="text-blue-50 font-regular font-seravek max-w-2xl">
-          At Log-U, we have a track record of delivering high-quality software
-          solutions for businesses across industries. From fintech to
-          healthcare, our expertise spans a variety of domains, helping
-          companies innovate, scale, and stay ahead in a competitive landscape.
-        </p>
-      </div>
-
-      <div className="flex items-center justify-center space-x-4 absolute top-60 right-[80px] transform -translate-y-1/2 text-white font-seravek">
-        <button onClick={prevSlide}>
-          <div className="group relative inline-flex items-center overflow-hidden">
-            <FaArrowLeft className="relative text-md mt-2 -right-1 group-hover:right-5 transition-all duration-300 ease-out" />
-            <FaArrowLeft className="relative text-md mt-2 -right-4 group-hover:right-4 transition-all duration-300 ease-out" />
-          </div>
-        </button>
-        <div className="w-9">
-          <span className="text-sm font-regular">
-            {currentSlide + 1} / {slides.length}
-          </span>
+      <div className="flex lg:items-center lg:justify-between lg:flex-row flex-col">
+        <div className="lg:w-1/2 w-full">
+          <h3 className="text-[16px] font-medium font-seravek text-blue-50 bg-blue-900 inline-block py-2 px-3 rounded-full">
+            Past Projects
+          </h3>
+          <h1 className="text-[48px] font-regular font-seravek text-blue-50">
+            Proven Expertise, Real Impact
+          </h1>
+          <p className="text-blue-50 font-regular font-seravek max-w-2xl">
+            At Log-U, we have a track record of delivering high-quality software
+            solutions for businesses across industries. From fintech to
+            healthcare, our expertise spans a variety of domains, helping
+            companies innovate, scale, and stay ahead in a competitive
+            landscape.
+          </p>
         </div>
-        <button onClick={nextSlide}>
-          <div className="group relative inline-flex items-center overflow-hidden">
-            <FaArrowRight className="mt-2 relative right-4 group-hover:-right-1 transition-all duration-300 ease-out" />
-            <FaArrowRight className="mt-2 relative right-4 group-hover:-right-4 transition-all duration-300 ease-out" />
+        <div className="w-fit relative mt-4">
+          <div className="flex items-center justify-center space-x-4 text-white font-seravek">
+            <button onClick={prevSlide}>
+              <div className="group relative inline-flex items-center overflow-hidden">
+                <FaArrowLeft className="relative text-md mt-2 -right-1 group-hover:right-5 transition-all duration-300 ease-out" />
+                <FaArrowLeft className="relative text-md mt-2 -right-4 group-hover:right-4 transition-all duration-300 ease-out" />
+              </div>
+            </button>
+            <div className="w-9">
+              <span className="text-sm font-regular">
+                {currentSlide + 1} / {slides.length}
+              </span>
+            </div>
+            <button onClick={nextSlide}>
+              <div className="group relative inline-flex items-center overflow-hidden">
+                <FaArrowRight className="mt-2 relative right-4 group-hover:-right-1 transition-all duration-300 ease-out" />
+                <FaArrowRight className="mt-2 relative right-4 group-hover:-right-4 transition-all duration-300 ease-out" />
+              </div>
+            </button>
           </div>
-        </button>
+        </div>
       </div>
 
-      <div className="relative overflow-hidden rounded-xl shadow-lg">
+      <div className="relative overflow-hidden rounded-xl">
         <div className="absolute top-0 left-0 w-full h-1 bg-gray-700">
           <div
             className="h-full bg-white transition-all duration-[100ms] ease-linear"
@@ -90,11 +94,11 @@ const ProjectSection = () => {
             />
           </div>
           <div className="space-y-8">
-            <div className="flex items-center lg:justify-between gap-2 text-sm text-gray-300">
-              <span className="font-normal text-[32px] leading-[140%] text-[#F0F7FE]">
+            <div className="flex items-center lg:justify-between gap-4 text-sm text-gray-300">
+              <span className="font-normal text-2xl lg:text-[32px] leading-[140%] text-[#F0F7FE]">
                 {slides[currentSlide].title}
               </span>
-              <span className="font-extralight text-[24px] leading-[140%] text-[#F0F7FE]">
+              <span className="font-extralight text-lg lg:text-[24px] leading-[140%] text-[#F0F7FE]">
                 {slides[currentSlide].location}
               </span>
             </div>
@@ -122,7 +126,7 @@ const ProjectSection = () => {
                 {slides[currentSlide].technologies.map((tech) => (
                   <span
                     key={tech}
-                    className="bg-white text-blue-900 px-3 py-1 rounded-full text-sm font-medium shadow-md"
+                    className="bg-none text-[rgba(240,247,254,0.7)] border border-[rgba(240,247,254,0.7)] px-3 py-1 rounded-full text-sm font-medium shadow-md"
                   >
                     {tech}
                   </span>
