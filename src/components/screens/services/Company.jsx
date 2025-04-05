@@ -27,8 +27,8 @@ export function Company() {
   return (
     <div className="relative flex w-full flex-col items-center justify-center overflow-hidden">
       <Marquee pauseOnHover className="[--duration:20s]">
-        {firstRow.map((review) => (
-          <ReviewCard key={review.username} {...review} />
+        {firstRow.map((review,index) => (
+          <ReviewCard key={index} {...review} />
         ))}
       </Marquee>
       <div className=" pointer-events-none absolute inset-y-0 left-0 w-1/4 bg-gradient-to-r from-background "></div>
