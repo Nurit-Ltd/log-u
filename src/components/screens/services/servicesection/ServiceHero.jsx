@@ -28,7 +28,7 @@ const ServiceHero = () => {
         />
       </div>
 
-        <div className="py-28 lg:py-0 flex flex-col items-center justify-center z-50 min-h-screen">
+        <div className=" lg:py-0 flex flex-col items-center justify-center z-50">
             <Button>
             Team Extension
             </Button>
