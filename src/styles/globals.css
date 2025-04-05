@@ -98,7 +98,7 @@
 }
 
 .privacyPtag {
-  @apply text-[#F0F7FEB8] text-[20px] font-normal leading-[140%];
+  @apply text-[#F0F7FEB8] text-base lg:text-[20px] font-normal leading-[140%];
 }
 
 .bullate_dot {
