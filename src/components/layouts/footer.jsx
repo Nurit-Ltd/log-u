@@ -7,14 +7,14 @@ export default function Footer() {
   return (
     <>
       <footer className="bg-[#0B1120] text-white py-6 px-4 md:px-12 lg:px-24">
-        <div className="max-w-[1320px] mx-auto flex flex-col md:flex-row justify-between">
+        <div className="max-w-[1320px] mx-auto flex flex-col lg:flex-row justify-between">
           <div className="w-[119px]">
             <Image src="/logo.svg" alt="Log" width={50} height={30} />
           </div>
 
-          <div className="flex flex-row  md:items-end gap-x-44 mt-6 md:mt-0">
+          <div className="flex flex-row  lg:items-end lg:gap-x-44 justify-between  mt-6 lg:mt-0">
             <div>
-              <h4 className="text-gray-300 font-semibold text-sm">
+              <h4 className="text-gray-300 font-semibold text-sm text-nowrap">
                 OUR OFFICES:
               </h4>
               <div className="flex  gap-2 mt-2">
@@ -30,7 +30,7 @@ export default function Footer() {
             <div className="flex flex-col gap-2">
               <a
                 href="https://linkedin.com/company/log-u"
-                className=" items-center justify-between text-gray-400 hover:text-white flex group"
+                className="items-center justify-between text-gray-400 hover:text-white gap-24 max-lg:gap-4 flex group"
               >
                 <span>
                   <span className="text-sm">LinkedIn</span>
@@ -57,7 +57,7 @@ export default function Footer() {
           </div>
         </div>
       </footer>
-      
+
       <div className=" max-w-[1320px] mx-auto text-center ">
         <p className="text-gray-400 text-sm my-3">
           © Log-U {currentYear}. All rights reserved.

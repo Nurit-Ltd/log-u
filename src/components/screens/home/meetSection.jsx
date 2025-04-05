@@ -10,10 +10,10 @@ export default function MeetSection() {
         {/* <Image src="/meet-banner.png" alt="Image" width={1664} height={493} /> */}
         <div className="container mx-auto">
           {/* <div className="w-full h-full bg-[url('/meet-banner.png')] bg-cover opacity-20 z-30"></div> */}
-          <div className="w-full h-full rounded-2xl p-10 overflow-hidden bg-[#3276DE] z-30">
-            <div className="relative z-10 flex flex-col xl:flex-row items-center gap-8">
-              <div className="md:w-1/2">
-                <h2 className="text-3xl md:text-4xl font-semibold">
+          <div className="w-full h-full p-10 overflow-hidden bg-[#3276DE] lg:rounded-[65px] rounded-[48px] z-30">
+            <div className="relative z-10 flex flex-col lg:flex-row lg:items-center gap-8 lg:max-2xl:gap-16">
+              <div className="xl:w-1/2">
+                <h2 className="text-3xl lg:text-[64px] text-[40px]">
                   Let's Meet Tomorrow
                 </h2>
                 <p className="mt-4 text-gray-200 font-regular">
@@ -22,18 +22,18 @@ export default function MeetSection() {
                   is by meeting with them in person.
                 </p>
               </div>
-              <div className="md:w-1/2 w-full  flex flex-col xl:flex-row gap-6">
+              <div className="lg:w-1/2 w-full mx-auto  flex flex-col xl:flex-row gap-6 lg:justify-end">
                 {executives.map((exec, index) => (
                   <div
                     key={index}
-                    className="bg-white bg-opacity-10 backdrop-blur-lg p-6 rounded-lg text-start flex flex-col items-start max-xl:justify-center shadow-lg h-[250px] xl:w-[300px] w-full  "
+                    className="bg-white bg-opacity-10 backdrop-blur-lg p-[32px]  rounded-[32px] text-start flex flex-col items-start max-xl:justify-center sh-[250px] xl:w-[300px] w-full  "
                   >
                     <Image
                       src={exec.image}
                       alt={exec.name}
-                      width={60}
-                      height={60}
-                      className="rounded-full border-2 border-white"
+                      width={80}
+                      height={80}
+                      className="rounded-full"
                     />
                     <h4 className="text-lg font-semibold mt-4">{exec.name}</h4>
                     <p className="text-sm text-gray-300">{exec.role}</p>
