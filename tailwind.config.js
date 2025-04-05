@@ -10,6 +10,8 @@ module.exports = {
     extend: {
       screens: {
         1664: "1664px",
+        '1700': '1700px',
+        '1850': '1850px',
       },
       colors: {
         background: "#030E21",
