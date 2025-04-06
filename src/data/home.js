@@ -85,8 +85,8 @@ export const testimonials = [
     image: "/testimonial-1.png",
     text: [
       "As a Business Analyst at Log-U, I am assigned to a highly significant project for a prestigious client in Portugal. The project itself is particularly challenging, given the complexity of both the tasks and the client’s requirements.",
-      "From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses."
-    ]
+      "From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses.",
+    ],
   },
   {
     name: "Leonardo",
@@ -94,8 +94,8 @@ export const testimonials = [
     image: "/testimonial-2.png",
     text: [
       "As a Business Analyst at Log-U, I am assigned to a highly significant project for a prestigious client in Portugal. The project itself is particularly challenging, given the complexity of both the tasks and the client’s requirements.",
-      "From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses."
-    ]
+      "From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses.",
+    ],
   },
   {
     name: "Andryev",
@@ -103,8 +103,8 @@ export const testimonials = [
     image: "/man3.png",
     text: [
       "As a Business Analyst at Log-U, I am assigned to a highly significant project for a prestigious client in Portugal. The project itself is particularly challenging, given the complexity of both the tasks and the client’s requirements.",
-      "From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses."
-    ]
+      "From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses.",
+    ],
   },
   {
     name: "Susana",
@@ -112,8 +112,8 @@ export const testimonials = [
     image: "/testimonial-1.png",
     text: [
       "As a Business Analyst at Log-U, I am assigned to a highly significant project for a prestigious client in Portugal. The project itself is particularly challenging, given the complexity of both the tasks and the client’s requirements.",
-      "From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses."
-    ]
+      "From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses.",
+    ],
   },
 ];
 export const executives = [

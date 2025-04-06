@@ -1,22 +1,18 @@
 "use client";
-import { testimonials } from "@/data/home";
-import Image from "next/image";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
-// Import Swiper components and styles
 import { useState } from "react";
-import "swiper/css";
-import { Navigation, Pagination } from "swiper/modules";
-import { Swiper } from "swiper/react";
+import Image from "next/image";
+import { testimonials } from "@/data/home";
 
-function InnovationSection() {
-  const [activeIndex, setActiveIndex] = useState(0);
-  const [isBeginning, setIsBeginning] = useState(true);
-  const [isEnd, setIsEnd] = useState(false);
+export default function InnovationSection() {
+  const [index, setIndex] = useState(0);
 
-  const handleSlideChange = (swiper) => {
-    setActiveIndex(swiper.realIndex);
-    setIsBeginning(swiper.isBeginning);
-    setIsEnd(swiper.isEnd);
+  const prevSlide = () => {
+    setIndex((prev) => (prev === 0 ? testimonials.length - 1 : prev - 1));
+  };
+
+  const nextSlide = () => {
+    setIndex((prev) => (prev === testimonials.length - 1 ? 0 : prev + 1));
   };
 
   return (
@@ -30,45 +26,34 @@ function InnovationSection() {
             <h2 className="text-[40px] lg:[32px] min-[1480px]:text-5xl font-regular mt-3">
               Excellence, Integrity & Innovation
             </h2>
-            <p className="text-[19px] text-[#F0F7FEB8] mt-8 max-w-[517px]">
+            <p className="mt-4 text-gray-400">
               At Log-U, our culture is built on a foundation of{" "}
-              <strong className="text-[#F0F7FE] font-bold">
+              <strong className="text-white">
                 expertise, trust, and forward-thinking innovation.
               </strong>{" "}
               We believe that success comes from combining{" "}
-              <strong className="text-[#F0F7FE] font-bold">
-                technical mastery
-              </strong>{" "}
-              with a strong{" "}
-              <strong className="text-[#F0F7FE] font-bold">ethical core</strong>
-              , creating a workplace where both our team and our clients thrive.
+              <strong className="text-white">technical mastery</strong> with a
+              strong <strong className="text-white">ethical core</strong>,
+              creating a workplace where both our team and our clients thrive.
             </p>
-            <div className="absolute bottom-0 right-6 flex items-center justify-center gap-4 z-40">
-              <button 
-                className={`prev-button p-3 rounded-full ${
-                  isBeginning 
-                    ? 'bg-[#3276DE05] opacity-50' 
-                    : 'bg-[#3276DE05] hover:bg-[#3276DE10]'
-                } backdrop-blur-[64px] group relative`}
-                disabled={isBeginning}
+            <div className="flex items-center lg:ml-44 justify-center xl:justify-start gap-4 mt-4 px-4">
+              <button
+                onClick={prevSlide}
+                className="p-3 rounded-full bg-gray-950"
               >
-                <div className="inline-flex items-center overflow-hidden">
+                <div className="group relative inline-flex items-center overflow-hidden">
                   <FaArrowLeft className="relative text-md mt-2 -right-2 group-hover:right-8 transition-all duration-300 ease-out" />
                   <FaArrowLeft className="relative text-md mt-2 -right-4 group-hover:right-2 transition-all duration-300 ease-out" />
                 </div>
               </button>
               <span className="text-gray-400 text-nowrap">
-                {activeIndex + 1} / {testimonials.length}
+                {index + 1} / {testimonials.length}
               </span>
-              <button 
-                className={`next-button p-3 rounded-full ${
-                  isEnd 
-                    ? 'bg-[#3276DE05] opacity-50 ' 
-                    : 'bg-[#3276DE05] hover:bg-[#3276DE10]'
-                } backdrop-blur-[64px] group relative`}
-                disabled={isEnd}
+              <button
+                onClick={nextSlide}
+                className="p-3 rounded-full bg-gray-950"
               >
-                <div className="inline-flex items-center overflow-hidden">
+                <div className="group relative inline-flex items-center overflow-hidden">
                   <FaArrowRight className="relative text-md mt-2 left-2 group-hover:left-8 transition-all duration-300 ease-out" />
                   <FaArrowRight className="relative text-md mt-2 -left-8 group-hover:-left-2 transition-all duration-300 ease-out" />
                 </div>
@@ -76,27 +61,10 @@ function InnovationSection() {
             </div>
           </div>
 
-          {/* Careers main content */}
           <div className="xl:w-[67%] w-full relative overflow-hidden">
-            <Swiper
-              modules={[Navigation, Pagination]}
-              navigation={{
-                prevEl: ".prev-button",
-                nextEl: ".next-button",
-              }}
-              onSlideChange={handleSlideChange}
-              onSwiper={(swiper) => {
-                setIsBeginning(swiper.isBeginning);
-                setIsEnd(swiper.isEnd);
-              }}
-              slidesPerView={1}
-              breakpoints={{
-                1600: {
-                  slidesPerView: 1.3,
-                  spaceBetween: 20,
-                },
-              }}
-              className="w-full"
+            <div
+              className="flex gap-[3%] transition-transform duration-500 ease-in-out"
+              style={{ transform: `translateX(-${index * 83}%)` }}
             >
               {testimonials.map((testimonial, i) => (
                 <div
@@ -129,12 +97,10 @@ function InnovationSection() {
                   </div>
                 </div>
               ))}
-            </Swiper>
+            </div>
           </div>
         </div>
       </div>
     </section>
   );
 }
-
-export default InnovationSection;
