@@ -44,7 +44,7 @@ export default function Footer() {
                     <p className="text-base leading-[100%] font-semibold text-[#F0F7FE]">
                       LinkedIn
                     </p>
-                    <p className="text-base leading-[100%] text-[#F0F7FE]">
+                    <p className="text-base leading-[100%] text-[#F0F7FEB8]">
                       /company.log-u
                     </p>
                   </div>
@@ -61,7 +61,7 @@ export default function Footer() {
                     <p className="text-base leading-[100%] font-semibold text-[#F0F7FE]">
                       Instagram
                     </p>
-                    <p className="text-base leading-[100%] text-[#F0F7FE]">
+                    <p className="text-base leading-[100%] text-[#F0F7FEB8]">
                       /log-u
                     </p>
                   </div>
