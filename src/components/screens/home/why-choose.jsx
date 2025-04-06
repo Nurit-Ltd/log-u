@@ -49,10 +49,12 @@ const WhyChooseSection = () => {
                 ))}
               </div>
 
-              <FeatureCard
-                title={features[2].title}
-                description={features[2].description}
-              />
+              <div className="mt-4 lg:mt-0 w-full">
+                <FeatureCard
+                  title={features[2].title}
+                  description={features[2].description}
+                />
+              </div>
             </div>
           </div>
         </div>
