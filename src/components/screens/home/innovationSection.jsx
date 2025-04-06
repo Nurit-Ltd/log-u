@@ -100,7 +100,7 @@ function InnovationSection() {
               {testimonials.map((testimonial, i) => (
                 <SwiperSlide key={i}>
                   <div className="xl:min-w-[80%] lg:min-w-[90%] max-lg:min-w-full bg-gradient-to-b from-[rgba(50,118,222,0.08)] to-[rgba(50,118,222,0)] border border-[#3276DE14] p-6 lg:p-7 xl:p-12  rounded-t-[48px] rounded-r-[48px] rounded-e-[48px] shadow-lg flex flex-col md:flex-row gap-6">
-                    <div className="max-w-[360px] lg:w-[150px] xl:w-[260px]">
+                    <div className="max-w-[360px]  xl:w-[260px]">
                       <div className="flex flex-col">
                         <Image
                           src={testimonial.image}
