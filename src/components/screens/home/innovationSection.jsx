@@ -69,7 +69,7 @@ export default function InnovationSection() {
               {testimonials.map((testimonial, i) => (
                 <div
                   key={i}
-                  className="2xl:min-w-[80%] min-w-[80%] lg:min-w-[95%] xl:min-w-[90%] max-md:min-w-full bg-[#131A2A] p-6 lg:p-7 2xl:p-12 rounded-t-3xl rounded-r-xl rounded-e-xl lg:rounded-t-[48px] lg:rounded-r-[48px] lg:rounded-e-[48px] shadow-lg flex flex-col md:flex-row gap-6"
+                  className="2xl:min-w-[80%] min-w-[80%] lg:min-w-[95%] xl:min-w-[90%] max-md:min-w-full bg-[#131A2A] p-6 lg:p-7 2xl:p-12 rounded-t-3xl rounded-r-xl rounded-e-xl lg:rounded-t-[48px] lg:rounded-r-[48px] lg:rounded-e-[48px] shadow-lg flex flex-col lg:flex-row gap-6"
                 >
                   <div className="">
                     <div className="flex flex-col ">
