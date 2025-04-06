@@ -18,14 +18,14 @@ const TechnologiesSection = () => {
   return (
     <div className="w-full py-16 xl:py-32">
       <div className="flex flex-col lg:justify-between lg:flex-row lg:items-start gap-2">
-        <div className="lg:w-1/2 w-full mb-8 lg:mb-0">
+        <div className="lg:w-[35%] xl:w-1/2 w-full mb-8 lg:mb-0">
           <h2 className="xl:text-5xl text-4xl font-normal text-white ">
             Technologies We Work With
           </h2>
         </div>
-        <div className="lg:w-1/2 w-full">
+        <div className="lg:w-[65%] xl:w-1/2 w-full">
           <div className="flex w-full flex-col">
-            <div className="flex max-[553px]:overflow-x-auto max-[553px]:whitespace-nowrap gap-x-4 lg:gap-8 w-full border-b-2 border-[#0B1F3F] mb-12 relative max-[553px]:scrollbar-hide overflow-y-visible">
+            <div className="flex max-[553px]:overflow-x-auto hide-scrollbar max-[553px]:whitespace-nowrap gap-x-4 lg:gap-8 w-full border-b-2 border-[#0B1F3F] mb-12 relative max-[553px]:scrollbar-hide overflow-y-visible">
               {categories.map((category) => (
                 <button
                   key={category.id}
@@ -54,50 +54,45 @@ const TechnologiesSection = () => {
             </div>
 
             {/* Technologies logos */}
-            <div className="w-full overflow-x-auto">
+            <div className="w-full overflow-x-auto hide-scrollbar">
               {activeCategory === "backend" && (
-                <div className="flex items-center gap-8 min-w-max">
-                  <div className="w-[120px] object-center">
+                <div className="flex items-center gap-5 2xl:gap-8 min-w-max">
+                  <div className="w-[100px] 2xl:w-[120px] object-center">
                     <Image
                       src={Nodejs}
                       alt="Node.js"
-                      width={120}
                       height={70}
                       className="object-contain"
                     />
                   </div>
-                  <div className="w-[120px]">
+                  <div className="w-[100px] 2xl:w-[120px]">
                     <Image
                       src={python}
                       alt="Python"
-                      width={120}
                       height={70}
                       className="object-contain"
                     />
                   </div>
-                  <div className="w-[120px]">
+                  <div className="w-[100px] 2xl:w-[120px]">
                     <Image
                       src={java}
                       alt="Java"
-                      width={90}
                       height={70}
                       className="object-contain"
                     />
                   </div>
-                  <div className="w-[120px]">
+                  <div className="w-[100px] 2xl:w-[120px]">
                     <Image
                       src={dotnet}
                       alt=".NET"
-                      width={120}
                       height={70}
                       className="object-contain"
                     />
                   </div>
-                  <div className="w-[120px]">
+                  <div className="w-[100px] 2xl:w-[120px]">
                     <Image
                       src={golang}
                       alt="Golang"
-                      width={120}
                       height={70}
                       className="object-contain"
                     />
@@ -105,21 +100,24 @@ const TechnologiesSection = () => {
                 </div>
               )}
               {activeCategory === "frontend" && (
-                <div className="space-x-8 flex">
-                  <Image
-                    src={Nodejs}
-                    alt="Node.js"
-                    width={120}
-                    height={70}
-                    className="object-contain"
-                  />
-                  <Image
-                    src={python}
-                    alt="Node.js"
-                    width={120}
-                    height={70}
-                    className="object-contain"
-                  />
+                <div className="flex gap-5 2xl:gap-8">
+                  <div className="w-[100px] 2xl:w-[120px]">
+                    <Image
+                      src={Nodejs}
+                      alt="Node.js"
+                      height={70}
+                      className="object-contain"
+                    />
+                  </div>
+                  <div className="w-[100px] 2xl:w-[120px]">
+                    <Image
+                      src={python}
+                      alt="Node.js"
+                      width={120}
+                      height={70}
+                      className="object-contain"
+                    />
+                  </div>
                 </div>
               )}
             </div>
