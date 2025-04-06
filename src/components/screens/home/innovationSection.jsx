@@ -21,7 +21,7 @@ function InnovationSection() {
   };
 
   return (
-    <section className="text-white py-16 px-4 md:px-8 lg:px-16 xl:px-24 overflow-hidden">
+    <section className="py-16 overflow-hidden">
       <div className="container_fluid overflow-hidden">
         <div className="flex flex-col xl:flex-row gap-12 xl:gap-8 w-full">
           <div className="xl:w-[40%] lg:text-left relative pb-[90px] xl:pb-0 ">
