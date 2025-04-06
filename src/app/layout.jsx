@@ -9,7 +9,10 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html
+      lang="en"
+      foxified=""
+    >
       <body cz-shortcut-listen="true">
         <header>
           <Navbar />
