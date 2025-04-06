@@ -1,5 +1,4 @@
 "use client";
-import Button from "@/components/commoneComponent/Button";
 import { testimonials } from "@/data/home";
 import Image from "next/image";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
@@ -7,7 +6,7 @@ import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 import { useState } from "react";
 import "swiper/css";
 import { Navigation, Pagination } from "swiper/modules";
-import { Swiper, SwiperSlide } from "swiper/react";
+import { Swiper } from "swiper/react";
 
 function InnovationSection() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -21,12 +20,14 @@ function InnovationSection() {
   };
 
   return (
-    <section className="py-16 overflow-hidden">
-      <div className="container_fluid overflow-hidden">
-        <div className="flex flex-col xl:flex-row gap-12 xl:gap-8 w-full">
-          <div className="xl:w-[40%] lg:text-left relative pb-[90px] xl:pb-0 ">
-            <Button>Careers</Button>
-            <h2 className="text-[40px] xl:text-5xl text-[#F0F7FE] leading-[100%] mt-4 lg:mt-6">
+    <section className="text-white py-16 px-4 md:px-8 lg:px-16 xl:px-24 overflow-hidden">
+      <div className="container_fluid mx-auto overflow-hidden">
+        <div className="mx-auto flex flex-col lg:flex-row items-center gap-12">
+          <div className="lg:w-[40%] lg:text-left">
+            <span className="text-sm mb-2 py-1 px-3 bg-gradient-to-r from-blue-600 to-pink-800 bg-clip-text text-transparent">
+              Careers
+            </span>
+            <h2 className="text-[40px] lg:[32px] min-[1480px]:text-5xl font-regular mt-3">
               Excellence, Integrity & Innovation
             </h2>
             <p className="text-[19px] text-[#F0F7FEB8] mt-8 max-w-[517px]">
@@ -98,10 +99,13 @@ function InnovationSection() {
               className="w-full"
             >
               {testimonials.map((testimonial, i) => (
-                <SwiperSlide key={i}>
-                  <div className="xl:min-w-[80%] lg:min-w-[90%] max-lg:min-w-full bg-gradient-to-b from-[rgba(50,118,222,0.08)] to-[rgba(50,118,222,0)] border border-[#3276DE14] p-6 lg:p-7 xl:p-12  rounded-t-[48px] rounded-r-[48px] rounded-e-[48px] shadow-lg flex flex-col md:flex-row gap-6">
-                    <div className="max-w-[360px]  xl:w-[260px]">
-                      <div className="flex flex-col">
+                <div
+                  key={i}
+                  className="2xl:min-w-[80%] min-w-[80%] lg:min-w-[95%] xl:min-w-[90%] max-md:min-w-full bg-[#131A2A] p-6 lg:p-7 2xl:p-12 rounded-t-3xl rounded-r-xl rounded-e-xl lg:rounded-t-[48px] lg:rounded-r-[48px] lg:rounded-e-[48px] shadow-lg flex flex-col lg:flex-row gap-6"
+                >
+                  <div className="">
+                    <div className="flex flex-col ">
+                      <div className="max-w-[360px] w-full xl:w-[150px] lg:w-[100px] min-[1920px]:w-[260px]">
                         <Image
                           src={testimonial.image}
                           alt={testimonial.name}
@@ -109,21 +113,21 @@ function InnovationSection() {
                           height={1000}
                           className="object-cover"
                         />
-                        <h4 className="text-[32px] text-[#F0F7FE] font-semibold leading-[140%] mt-6">
-                          {testimonial.name}
-                        </h4>
-                        <p className="text-lg text-[#F0F7FEB8]">
-                          {testimonial.role}
-                        </p>
                       </div>
-                    </div>
-
-                    <div className="md:w-[60%] text-lg lg:text-xl leading-[140%] md:text-left text-[#F0F7FEB8] space-y-8">
-                      <p>{testimonial.text[0]}</p>
-                      <p>{testimonial.text[1]}</p>
+                      <h4 className="text-lg font-semibold mt-1">
+                        {testimonial.name}
+                      </h4>
+                      <p className="text-sm text-gray-400">
+                        {testimonial.role}
+                      </p>
                     </div>
                   </div>
-                </SwiperSlide>
+                  <div className="">
+                    <p className="text-gray-300 min-[1480px]:text-lg lg:text-[13px] min-[1920px]:text-xl md:text-left">
+                      {testimonial.text}
+                    </p>
+                  </div>
+                </div>
               ))}
             </Swiper>
           </div>
