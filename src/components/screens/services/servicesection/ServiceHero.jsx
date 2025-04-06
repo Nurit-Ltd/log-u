@@ -8,12 +8,12 @@ const ServiceHero = () => {
           <Button>Team Extension</Button>
         </div>
         <div className="max-w-[480px] lg:max-w-[520px] xl:max-w-[822px] mx-auto space-y-8 lg:space-y-12">
-          <h2 className="text-[48px] xl:text-[60px] 2xl:text-[80px] font-normal  leading-[100%] text-[#F0F7FE] text-center">
+          <h2 className="text-xs-custom text-[48px] xl:text-[60px] 2xl:text-[80px] font-normal  leading-[100%] text-[#F0F7FE] text-center">
             Talented Software Engineers,{" "}
             <span className="text-[#3276DE]">Top-Notch IT Consulting</span>
           </h2>
 
-          <p className="text-[#F0F7FEB8] text-lg lg:text-[21px] font-normal leading-[140%] lg:leading-[150%] text-center">
+          <p className="text-[#F0F7FEB8] hero-xs-sub-text text-lg lg:text-[21px] font-normal leading-[140%] lg:leading-[150%] text-center">
             We're unlocking businesses' full potential with IT consulting and
             staff augmentation. Our dedicated teams guarantee quality solutions
             that generate results.
