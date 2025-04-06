@@ -2,17 +2,17 @@
 import { executives } from "@/data/home";
 import Image from "next/image";
 import { FaArrowRight } from "react-icons/fa";
-// import meetBanner from "@/assets/images/meet-banner.png";
+
 
 export default function MeetSection() {
   return (
     <section className=" text-white py-16 px-4">
       <div className="relative">
-        {/* <Image src="/meet-banner.png" alt="Image" width={1664} height={493} /> */}
+      
         <div className="container_fluid">
-          {/* <div className="w-full h-full bg-[url('/meet-banner.png')] bg-cover opacity-20 z-30"></div> */}
+          
           <div className="w-full px-6 py-12 lg:py-16 lg:px-16 bg-cover overflow-hidden bg-[url('/meet-banner.jpg')] lg:rounded-[96px] rounded-[48px] z-30">
-            <div className="relative z-10 flex flex-col lg:flex-row lg:items-center gap-8 lg:max-2xl:gap-16">
+            <div className="relative z-10 flex flex-col xl:flex-row lg:items-center gap-8 lg:max-2xl:gap-16">
               <div className="xl:w-1/2 space-y-6 lg:space-y-12">
                 <h2 className="text-[40px] xl:text-[64px] leading-[100%] text-[#F0F7FE]">
                   Let's Meet Tomorrow
@@ -23,11 +23,11 @@ export default function MeetSection() {
                   is by meeting with them in person.
                 </p>
               </div>
-              <div className="lg:w-1/2 w-full mx-auto  flex flex-col xl:flex-row gap-6 lg:justify-end">
+              <div className="xl:w-1/2 w-full mx-auto  flex flex-col lg:flex-row gap-6 lg:justify-end">
                 {executives.map((exec, index) => (
                   <div
                     key={index}
-                    className="bg-white bg-opacity-10 backdrop-blur-lg p-[32px]  rounded-[32px] text-start flex flex-col items-start max-xl:justify-center lg:w-[200px] xl:w-[360px] w-full  "
+                    className="bg-white bg-opacity-10 backdrop-blur-lg p-[32px]  rounded-[32px] text-start flex flex-col items-start max-xl:justify-center lg:w-[50%] xl:w-[360px] w-full  "
                   >
                     <Image
                       src={exec.image}

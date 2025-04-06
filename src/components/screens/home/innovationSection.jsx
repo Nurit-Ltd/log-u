@@ -21,10 +21,10 @@ function InnovationSection() {
   };
 
   return (
-    <section className="text-white py-16 px-4 md:px-8 lg:px-16 xl:px-24 overflow-hidden">
-      <div className="container_fluid mx-auto overflow-hidden">
-        <div className="mx-auto flex flex-col xl:flex-row gap-12 xl:gap-8">
-          <div className="lg:w-[40%] lg:text-left relative pb-[90px] xl:pb-0 ">
+    <section className="py-16 overflow-hidden">
+      <div className="container_fluid overflow-hidden">
+        <div className="flex flex-col xl:flex-row gap-12 xl:gap-8 w-full">
+          <div className="xl:w-[40%] lg:text-left relative pb-[90px] xl:pb-0 ">
             <Button>Careers</Button>
             <h2 className="text-[40px] xl:text-5xl text-[#F0F7FE] leading-[100%] mt-4 lg:mt-6">
               Excellence, Integrity & Innovation
@@ -90,7 +90,7 @@ function InnovationSection() {
               }}
               slidesPerView={1}
               breakpoints={{
-                1024: {
+                1600: {
                   slidesPerView: 1.3,
                   spaceBetween: 20,
                 },
@@ -100,7 +100,7 @@ function InnovationSection() {
               {testimonials.map((testimonial, i) => (
                 <SwiperSlide key={i}>
                   <div className="xl:min-w-[80%] lg:min-w-[90%] max-lg:min-w-full bg-gradient-to-b from-[rgba(50,118,222,0.08)] to-[rgba(50,118,222,0)] border border-[#3276DE14] p-6 lg:p-7 xl:p-12  rounded-t-[48px] rounded-r-[48px] rounded-e-[48px] shadow-lg flex flex-col md:flex-row gap-6">
-                    <div className="max-w-[360px] lg:w-[150px] xl:w-[260px]">
+                    <div className="max-w-[360px]  xl:w-[260px]">
                       <div className="flex flex-col">
                         <Image
                           src={testimonial.image}
