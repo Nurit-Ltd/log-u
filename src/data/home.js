@@ -152,3 +152,26 @@ export const reviews = [
     img: "/asp.net.png",
   },
 ];
+
+export const countryData = [
+  {
+    name: "Portugal",
+    flag: "/portu.jpg",
+    dialCode: "+351",
+  },
+  {
+    name: "United States",
+    flag: "https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/2560px-Flag_of_the_United_States.svg.png",
+    dialCode: "+1",
+  },
+  {
+    name: "United Kingdom",
+    flag: "https://upload.wikimedia.org/wikipedia/commons/4/42/Flag_of_the_United_Kingdom.png",
+    dialCode: "+44",
+  },
+  {
+    name: "Germany",
+    flag: "https://img.freepik.com/free-vector/illustration-german-flag_53876-27101.jpg?semt=ais_hybrid&w=740",
+    dialCode: "+49",
+  },
+];

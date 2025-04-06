@@ -23,7 +23,7 @@ export default function InnovationSection() {
             <span className="text-sm mb-2 py-1 px-3 bg-gradient-to-r from-blue-600 to-pink-800 bg-clip-text text-transparent">
               Careers
             </span>
-            <h2 className="text-[40px] xl:text-5xl font-regular mt-3">
+            <h2 className="text-[40px] lg:[32px] min-[1480px]:text-5xl font-regular mt-3">
               Excellence, Integrity & Innovation
             </h2>
             <p className="mt-4 text-gray-400">
@@ -69,17 +69,19 @@ export default function InnovationSection() {
               {testimonials.map((testimonial, i) => (
                 <div
                   key={i}
-                  className="xl:min-w-[80%] lg:min-w-[90%] max-lg:min-w-full bg-[#131A2A] p-6 lg:p-7 xl:p-12 rounded-t-3xl rounded-r-xl rounded-e-xl lg:rounded-t-[48px] lg:rounded-r-[48px] lg:rounded-e-[48px] shadow-lg flex flex-col md:flex-row gap-6"
+                  className="2xl:min-w-[80%] min-w-[80%] lg:min-w-[95%] xl:min-w-[90%] max-md:min-w-full bg-[#131A2A] p-6 lg:p-7 2xl:p-12 rounded-t-3xl rounded-r-xl rounded-e-xl lg:rounded-t-[48px] lg:rounded-r-[48px] lg:rounded-e-[48px] shadow-lg flex flex-col md:flex-row gap-6"
                 >
-                  <div className="max-w-[360px] lg:w-[150px] xl:w-[260px]">
+                  <div className="">
                     <div className="flex flex-col ">
-                      <Image
-                        src={testimonial.image}
-                        alt={testimonial.name}
-                        width={1000}
-                        height={1000}
-                        className="object-cover"
-                      />
+                      <div className="max-w-[360px] w-full xl:w-[150px] lg:w-[100px] min-[1920px]:w-[260px]">
+                        <Image
+                          src={testimonial.image}
+                          alt={testimonial.name}
+                          width={1000}
+                          height={1000}
+                          className="object-cover"
+                        />
+                      </div>
                       <h4 className="text-lg font-semibold mt-1">
                         {testimonial.name}
                       </h4>
@@ -88,8 +90,8 @@ export default function InnovationSection() {
                       </p>
                     </div>
                   </div>
-                  <div className="md:w-[60%]">
-                    <p className="text-gray-300 md:text-left">
+                  <div className="">
+                    <p className="text-gray-300 min-[1480px]:text-lg lg:text-[13px] min-[1920px]:text-xl md:text-left">
                       {testimonial.text}
                     </p>
                   </div>
