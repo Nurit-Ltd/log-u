@@ -19,7 +19,7 @@ export default function InnovationSection() {
   return (
     <section className="text-white py-16 px-4 md:px-8 lg:px-16 xl:px-24 overflow-hidden">
       <div className="container_fluid mx-auto overflow-hidden">
-        <div className="mx-auto flex flex-col xl:flex-row gap-12">
+        <div className="mx-auto flex flex-col xl:flex-row gap-12 xl:gap-8">
           <div className="lg:w-[40%] lg:text-left relative pb-[90px] xl:pb-0 ">
             <Button>Careers</Button>
             <h2 className="text-[40px] xl:text-5xl text-[#F0F7FE] leading-[100%] mt-4 lg:mt-6">
