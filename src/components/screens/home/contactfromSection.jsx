@@ -16,6 +16,7 @@ export default function Configurator() {
     name: "",
     email: "",
     message: "",
+    number: "+351",
   });
 
   const handleNext = () => {
@@ -34,7 +35,7 @@ export default function Configurator() {
 
   const handleOptionSelect = (option) => {
     setSelectedOption(option);
-    setCurrentStep(2);
+    // setCurrentStep(2);
   };
 
   const handleSubmit = () => {
@@ -46,6 +47,7 @@ export default function Configurator() {
       name: "",
       email: "",
       message: "",
+      number: "+351",
     });
   };
 
@@ -75,7 +77,24 @@ export default function Configurator() {
               initial={{ scale: 1 }}
               animate={{ scale: 1 }}
             >
-              {step < currentStep ? <AiOutlineCheck /> : step}
+              {step < currentStep ? (
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 22 20"
+                  fill="none"
+                  class="w-4 h-4 md:h-6"
+                >
+                  <path
+                    d="M1 11L9 19L21 1"
+                    stroke="#030E21"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              ) : (
+                step
+              )}
             </motion.div>
 
             {index !== steps.length - 1 && (
@@ -96,13 +115,13 @@ export default function Configurator() {
         <span className="max-w-full w-full h-[2px] border-[1px] border-[rgba(50,119,222,0.16)]" />
       </div>
       <div className="container_fluid mx-auto text-center px-4">
-        <p className="pb-5 text-2xl mt-20">
+        <p className="pb-5 text-2xl mt-12">
           Answer a few quick questions and let’s build something great together
         </p>
 
-        <div className="text-center mx-auto w-fit sm:text-2xl text-lg">
+        <div className="text-center mx-auto sm:text-2xl text-lg">
           {currentStep === 1 && (
-            <div className="flex flex-col lg:flex-row w-full gap-4">
+            <div className="flex flex-col lg:flex-row w-full items-center justify-center gap-4">
               <label
                 className={`flex items-center px-8 h-[80px] rounded-full bg-[rgba(50,119,222,0.08)] group transition text-nowrap cursor-pointer gap-1.5 `}
               >
@@ -111,22 +130,32 @@ export default function Configurator() {
                   name="option"
                   value="talent"
                   className="hidden"
-                  onChange={() => handleOptionSelect("talent")}
-                  checked={selectedOption === "talent"}
+                  onChange={() => handleOptionSelect("project")}
+                  checked={selectedOption === "project"}
                 />
                 <div
-                  className={`group w-8 h-8 mr-3 flex  items-center justify-center border rounded-full flex-shrink-0 border-[rgba(50,119,222,0.16)] bg-[#030E21] group-hover:bg-blue-600 transition-all duration-500`}
+                  className={cn(
+                    "group w-8 h-8 mr-3 flex  items-center justify-center border rounded-full flex-shrink-0 border-[rgba(50,119,222,0.16)] bg-[#030E21] group-hover:bg-[#3276DE] transition-all duration-500",
+                    selectedOption === "project" && "bg-[#3276DE]"
+                  )}
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="w-6 text-base hidden group-hover:block h-6 text-gray-900 "
-                    viewBox="0 0 20 20"
-                    fill="currentColor"
+                    width="18"
+                    height="16"
+                    viewBox="0 0 18 16"
+                    fill="none"
+                    className={cn(
+                      "text-base hidden group-hover:block h-6 text-gray-900 ",
+                      selectedOption === "project" && "block"
+                    )}
                   >
                     <path
-                      fillRule="evenodd"
-                      d="M16.293 6.293a1 1 0 011.414 1.414L9 14.414l-4.707-4.707a1 1 0 111.414-1.414L9 11.586l7.293-7.293z"
-                      clipRule="evenodd"
+                      d="M1.5 8.75L7.5 14.75L16.5 1.25"
+                      stroke="#030E21"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
                     />
                   </svg>
                 </div>
@@ -144,18 +173,28 @@ export default function Configurator() {
                   checked={selectedOption === "talent"}
                 />
                 <div
-                  className={`group w-8 h-8 mr-3 flex  items-center justify-center border rounded-full flex-shrink-0 border-[rgba(50,119,222,0.16)] bg-[#030E21] group-hover:bg-blue-600 transition-all duration-500`}
+                  className={cn(
+                    "group w-8 h-8 mr-3 flex  items-center justify-center border rounded-full flex-shrink-0 border-[rgba(50,119,222,0.16)] bg-[#030E21] group-hover:bg-[#3276DE] transition-all duration-500",
+                    selectedOption === "talent" && "bg-[#3276DE]"
+                  )}
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="w-6 text-base hidden group-hover:block h-6 text-gray-900 "
-                    viewBox="0 0 20 20"
-                    fill="currentColor"
+                    width="18"
+                    height="16"
+                    viewBox="0 0 18 16"
+                    fill="none"
+                    className={cn(
+                      "text-base hidden group-hover:block h-6 text-gray-900 ",
+                      selectedOption === "talent" && "block"
+                    )}
                   >
                     <path
-                      fillRule="evenodd"
-                      d="M16.293 6.293a1 1 0 011.414 1.414L9 14.414l-4.707-4.707a1 1 0 111.414-1.414L9 11.586l7.293-7.293z"
-                      clipRule="evenodd"
+                      d="M1.5 8.75L7.5 14.75L16.5 1.25"
+                      stroke="#030E21"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
                     />
                   </svg>
                 </div>
@@ -166,7 +205,7 @@ export default function Configurator() {
 
           {currentStep === 2 && (
             <textarea
-              className="lg:w-[1200px] w-full mx-auto p-5 text-xl rounded-2xl bg-[rgb(9,24,49)] outline-none text-white border border-[rgba(50,119,222,0.16)]"
+              className="lg:max-w-[1102px] lg:min-h-[200px] w-full mx-auto p-5 text-xl rounded-2xl bg-[rgb(9,24,49)] outline-none text-white border border-[rgba(50,119,222,0.16)]"
               rows="4"
               placeholder="Describe your project..."
               value={projectDetails}
@@ -175,11 +214,11 @@ export default function Configurator() {
           )}
 
           {currentStep === 3 && (
-            <div className="flex border-b pb-5 border-gray-800 flex-wrap justify-center items-center gap-1 lg:w-[1200px] w-full mx-auto ">
+            <div className="flex border-b pb-5 border-gray-800 flex-wrap justify-center items-center gap-1 lg:max-w-[1102px] lg:min-h-[200px] w-full mx-auto ">
               {techOptions.map((tech) => (
                 <label
                   key={tech}
-                  className="flex rounded-full  px-5 py-2 items-center cursor-pointer gap-x-2 shadow-lg bg-[#111e3a] group"
+                  className="flex rounded-full  px-5 py-2.5 items-center cursor-pointer gap-x-2 shadow-lg bg-[#111e3a] group"
                 >
                   <input
                     type="checkbox"
@@ -188,26 +227,34 @@ export default function Configurator() {
                     className="hidden"
                   />
                   <div
-                    className={`group w-8 h-8  border rounded-full border-[rgba(50,119,222,0.16)] bg-[#030E21] group-hover:bg-blue-600 transition-all duration-500 flex items-center justify-center  ${
+                    className={cn(
+                      "group w-8 h-8  border rounded-full border-[rgba(50,119,222,0.16)] bg-[#030E21] group-hover:bg-blue-600 transition-all duration-500 flex items-center justify-center",
                       selectedTech.includes(tech)
-                        ? "bg-blue-600 "
-                        : "border-gray-700"
-                    }`}
+                        ? "bg-[#3276DE] "
+                        : "border-[rgba(50,119,222,0.16)] bg-[#030E21]"
+                    )}
                   >
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
-                      className="w-5 h-5 hidden group-hover:block text-base text-gray-900"
-                      viewBox="0 0 20 20"
-                      fill="currentColor"
+                      width="18"
+                      height="16"
+                      viewBox="0 0 18 16"
+                      fill="none"
+                      className={cn(
+                        "text-base hidden group-hover:block h-6 text-gray-900 ",
+                        selectedTech.includes(tech) && "block"
+                      )}
                     >
                       <path
-                        fillRule="evenodd"
-                        d="M16.293 6.293a1 1 0 011.414 1.414L9 14.414l-4.707-4.707a1 1 0 111.414-1.414L9 11.586l7.293-7.293z"
-                        clipRule="evenodd"
+                        d="M1.5 8.75L7.5 14.75L16.5 1.25"
+                        stroke="#030E21"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
                       />
                     </svg>
                   </div>
-                  <span>{tech}</span>
+                  <span className="font-medium">{tech}</span>
                 </label>
               ))}
             </div>
@@ -226,15 +273,15 @@ export default function Configurator() {
                     onChange={() => toggleTechSelection(tech)}
                     className="hidden"
                   />
-                  <div className="flex w-10 h-10 justify-center border rounded-full transform duration-300 hover:bg-[#3276DE] border-[rgba(50,119,222,0.16)] items-center font-regular text-[20px] hover:text-[rgba(255,255,255,0.77)] cursor-pointer text-xl text-blue-500">
+                  <div className="flex w-11 h-11 justify-center border rounded-full transform duration-300 hover:bg-[#3276DE] border-[rgba(50,119,222,0.16)] items-center font-regular text-[20px] hover:text-[rgba(255,255,255,0.77)] cursor-pointer text-xl text-blue-500">
                     +
                   </div>
-                  <p>
+                  <p className="font-medium">
                     <span className="block">{tech}</span>
                     <span>1</span>
                   </p>
 
-                  <div className="flex w-10 h-10 justify-center border rounded-full transform duration-300 hover:bg-[#3276DE] border-[rgba(50,119,222,0.16)] items-center font-regular text-[20px] hover:text-[rgba(255,255,255,0.77)] cursor-pointer text-xl text-blue-500">
+                  <div className="flex w-11 h-11 justify-center border rounded-full transform duration-300 hover:bg-[#3276DE] border-[rgba(50,119,222,0.16)] items-center font-regular text-[20px] hover:text-[rgba(255,255,255,0.77)] cursor-pointer text-xl text-blue-500">
                     +
                   </div>
                 </label>
@@ -242,9 +289,9 @@ export default function Configurator() {
             </div>
           )}
           {currentStep === 5 && (
-            <div className="w-full mx-auto">
-              <div className="flex lg:flex-row flex-col gap-x-5 font-regular text-xl">
-                <div className="flex flex-col items-start gap-1">
+            <div className="w-full mx-auto text-center lg:max-w-[1102px]">
+              <div className="flex lg:flex-row mx-auto flex-col gap-5 mb-5 font-regular text-xl w-[300px] sm:w-[360px] lg:w-full">
+                <div className="flex flex-col items-start gap-1 w-full lg:w-1/2">
                   <label htmlFor="name" className="font-regular text-xl">
                     Full Name <span className="text-red-900">*</span>
                   </label>
@@ -252,13 +299,13 @@ export default function Configurator() {
                     type="text"
                     id="name"
                     placeholder="Your Name"
-                    className="w-[400px] outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
+                    className="w-full outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
                     onChange={(e) =>
                       setUserInfo({ ...userInfo, name: e.target.value })
                     }
                   />
                 </div>
-                <div className="flex flex-col items-start gap-1">
+                <div className="flex flex-col items-start gap-1 w-full lg:w-1/2">
                   <label htmlFor="name" className="font-regular text-xl">
                     Email Address <span className="text-red-900">*</span>
                   </label>
@@ -266,29 +313,34 @@ export default function Configurator() {
                     type="text"
                     id="name"
                     placeholder="Your Name"
-                    className="w-[400px] outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
+                    className="w-full outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
                     onChange={(e) =>
                       setUserInfo({ ...userInfo, name: e.target.value })
                     }
                   />
                 </div>
               </div>
-              <div className="flex lg:flex-row flex-col gap-x-5 font-regular text-xl">
-                <div className="flex flex-col items-start gap-1">
+              <div className="flex lg:flex-row mx-auto flex-col gap-5 mb-5 font-regular text-xl w-[300px] sm:w-[360px] lg:w-full">
+                <div className="flex flex-col items-start gap-1 w-full lg:w-1/2">
                   <label htmlFor="name" className="font-regular text-xl">
                     Full Name <span className="text-red-900">*</span>
                   </label>
-                  <input
-                    type="text"
-                    id="name"
-                    placeholder="Your Name"
-                    className="w-[400px] outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
-                    onChange={(e) =>
-                      setUserInfo({ ...userInfo, name: e.target.value })
-                    }
-                  />
+                  <label className="w-full relative" htmlFor="name">
+                    <div className="w-12 h-8 rounded-full overflow-hidden bg-cover absolute left-5 top-1/2 -translate-y-1/2">
+                      <img className="object-cover" src="/portu.jpg" alt="" />
+                    </div>
+                    <input
+                      type="text"
+                      id="number"
+                      className="w-full pl-20 outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
+                      onChange={(e) =>
+                        setUserInfo({ ...userInfo, number: e.target.value })
+                      }
+                      value={userInfo.number}
+                    />
+                  </label>
                 </div>
-                <div className="flex flex-col items-start gap-1">
+                <div className="flex flex-col items-start gap-1 w-full lg:w-1/2">
                   <label htmlFor="name" className="font-regular text-xl">
                     Email Address <span className="text-red-900">*</span>
                   </label>
@@ -296,66 +348,78 @@ export default function Configurator() {
                     type="text"
                     id="name"
                     placeholder="Your Name"
-                    className="w-[400px] outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
+                    className="w-full outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
                     onChange={(e) =>
                       setUserInfo({ ...userInfo, name: e.target.value })
                     }
                   />
                 </div>
-              </div>
-
-              <div className="flex items-center text-base mt-5 gap-x-3">
-                <input
-                  type="radio"
-                  class="appearance-none w-6 h-6 bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)] rounded-md checked:border-blue-800 checked:bg-blue-800 focus:outline-none "
-                ></input>
-                <p className="font-regular text-[14px]">
-                  You agree to our friendly{" "}
-                  <a href="#" className="text-blue-500 underline text-[18px]">
-                    privacy policy
-                  </a>{" "}
-                </p>
               </div>
             </div>
           )}
         </div>
 
-        <div className="flex justify-end my-3">
-          {currentStep > 1 && (
-            <button
-              onClick={handlePrev}
-              className="group hover:text-white flex items-center px-5 py-2 hover:bg-[rgba(50,119,222,0.08)] bg-[rgba(50,119,222,0.02)] text-white text-base rounded-full  transition"
-            >
-              <div className="group ml-1 -mt-2 relative inline-flex items-center overflow-hidden">
-                <FiArrowLeft className="relative text-md mt-2 -right-1 group-hover:right-4 transition-all duration-300 ease-out" />
-                <FiArrowLeft className="relative text-md mt-2 -right-4 group-hover:right-2 transition-all duration-300 ease-out" />
-              </div>{" "}
-              PrevioushandleNext
-            </button>
+        <div
+          className={cn(
+            "flex lg:justify-between lg:flex-row flex-col  lg:max-w-[1102px] mx-auto",
+            currentStep === 5 ? "items-center" : "items-end"
           )}
-          {selectedOption && currentStep < 5 && (
-            <button
-              onClick={handleNext}
-              className="group hover:text-white flex items-center px-5 py-2 ml-4 bg-white text-gray-700 rounded-full hover:bg-transparent border hover:border-gray-500 transition"
-            >
-              Next
-              <div className="group ml-1 -mt-2 relative inline-flex items-center overflow-hidden">
-                <FiArrowRight className="relative text-md mt-2 left-2 group-hover:left-8 transition-all duration-300 ease-out" />
-                <FiArrowRight className="relative text-md mt-2 -left-8 group-hover:-left-2 transition-all duration-300 ease-out" />
-              </div>
-            </button>
-          )}
+        >
           {currentStep == 5 && (
-            <button
-              onClick={handleSubmit}
-              className="group hover:text-white flex items-center gap-3 px-5 py-2 ml-4 bg-white text-gray-700 rounded-full hover:bg-transparent border hover:border-gray-500 transition"
-            >
-              Submit
-              <div onClick={handleSubmit}>
-                <AiOutlineCheck className="text-base" />
-              </div>
-            </button>
+            <div className="flex items-center text-base gap-x-3 sm:w-[360px] lg:w-full w-1/2 ">
+              <input
+                type="radio"
+                class="appearance-none w-6 h-6 bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)] rounded-md checked:border-blue-800 checked:bg-blue-800 focus:outline-none "
+              ></input>
+              <p className="font-regular text-[14px]">
+                You agree to our friendly{" "}
+                <a
+                  href="#"
+                  className="text-blue-500 underline text-[18px] font-medium"
+                >
+                  privacy policy
+                </a>{" "}
+              </p>
+            </div>
           )}
+
+          <div className="flex justify-end my-3 lg:w-full w-1/2">
+            {currentStep > 1 && (
+              <button
+                onClick={handlePrev}
+                className="group uppercase hover:text-white flex items-center px-5 py-2 hover:bg-[rgba(50,119,222,0.08)] bg-[rgba(50,119,222,0.02)] text-white text-base rounded-full  transition"
+              >
+                <div className="group ml-1 -mt-2 relative inline-flex items-center overflow-hidden">
+                  <FiArrowLeft className="relative text-md mt-2 -right-1 group-hover:right-4 transition-all duration-300 ease-out" />
+                  <FiArrowLeft className="relative text-md mt-2 -right-4 group-hover:right-2 transition-all duration-300 ease-out" />
+                </div>{" "}
+                Previous
+              </button>
+            )}
+            {selectedOption && currentStep < 5 && (
+              <button
+                onClick={handleNext}
+                className="group uppercase hover:text-white flex items-center px-5 py-2 ml-4 bg-white text-gray-700 rounded-full hover:bg-transparent border hover:border-gray-500 transition"
+              >
+                Next
+                <div className="group ml-1 -mt-2 relative inline-flex items-center overflow-hidden">
+                  <FiArrowRight className="relative text-md mt-2 left-2 group-hover:left-8 transition-all duration-300 ease-out" />
+                  <FiArrowRight className="relative text-md mt-2 -left-8 group-hover:-left-2 transition-all duration-300 ease-out" />
+                </div>
+              </button>
+            )}
+            {currentStep == 5 && (
+              <button
+                onClick={handleSubmit}
+                className="group uppercase hover:text-white flex items-center gap-3 px-5 py-2 ml-4 bg-white text-gray-700 rounded-full hover:bg-transparent border hover:border-gray-500 transition"
+              >
+                Submit
+                <div onClick={handleSubmit}>
+                  <AiOutlineCheck className="text-base" />
+                </div>
+              </button>
+            )}
+          </div>
         </div>
       </div>
     </div>
