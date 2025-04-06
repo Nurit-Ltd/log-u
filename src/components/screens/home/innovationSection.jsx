@@ -1,4 +1,5 @@
 "use client";
+import Button from "@/components/commoneComponent/Button";
 import { testimonials } from "@/data/home";
 import Image from "next/image";
 import { useState } from "react";
@@ -19,22 +20,23 @@ export default function InnovationSection() {
     <section className="text-white py-16 px-4 md:px-8 lg:px-16 xl:px-24 overflow-hidden">
       <div className="container_fluid mx-auto overflow-hidden">
         <div className="mx-auto flex flex-col xl:flex-row gap-12">
-          <div className="lg:w-[40%] lg:text-left relative pb-[90px] xl:pb-0">
-            <span className="text-sm mb-2 py-1 px-3 bg-gradient-to-r from-blue-600 to-pink-800 bg-clip-text text-transparent">
-              Careers
-            </span>
-            <h2 className="text-[40px] xl:text-5xl leading-[100%] mt-3">
+          <div className="lg:w-[40%] lg:text-left relative pb-[90px] xl:pb-0 ">
+            <Button>Careers</Button>
+            <h2 className="text-[40px] xl:text-5xl text-[#F0F7FE] leading-[100%] mt-4 lg:mt-6">
               Excellence, Integrity & Innovation
             </h2>
-            <p className="mt-4 text-gray-400">
+            <p className="text-[19px] text-[#F0F7FEB8] mt-8 max-w-[517px]">
               At Log-U, our culture is built on a foundation of{" "}
-              <strong className="text-white">
+              <strong className="text-[#F0F7FE] font-bold">
                 expertise, trust, and forward-thinking innovation.
               </strong>{" "}
               We believe that success comes from combining{" "}
-              <strong className="text-white">technical mastery</strong> with a
-              strong <strong className="text-white">ethical core</strong>,
-              creating a workplace where both our team and our clients thrive.
+              <strong className="text-[#F0F7FE] font-bold">
+                technical mastery
+              </strong>{" "}
+              with a strong{" "}
+              <strong className="text-[#F0F7FE] font-bold">ethical core</strong>
+              , creating a workplace where both our team and our clients thrive.
             </p>
             <div className="absolute bottom-0 right-6 flex items-center justify-center gap-4 z-40">
               <button
@@ -80,18 +82,18 @@ export default function InnovationSection() {
                         height={1000}
                         className="object-cover"
                       />
-                      <h4 className="text-lg font-semibold mt-1">
+                      <h4 className="text-[32px] text-[#F0F7FE] font-semibold leading-[140%] mt-6">
                         {testimonial.name}
                       </h4>
-                      <p className="text-sm text-gray-400">
+                      <p className="text-lg text-[#F0F7FEB8]">
                         {testimonial.role}
                       </p>
                     </div>
                   </div>
-                  <div className="md:w-[60%]">
-                    <p className="text-gray-300 md:text-left">
-                      {testimonial.text}
-                    </p>
+
+                  <div className="md:w-[60%] text-lg lg:text-xl leading-[140%] md:text-left text-[#F0F7FEB8] space-y-8">
+                    <p>{testimonial.text[0]}</p>
+                    <p>{testimonial.text[1]}</p>
                   </div>
                 </div>
               ))}
