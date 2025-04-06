@@ -13,6 +13,7 @@ export default function Configurator() {
   const [projectDetails, setProjectDetails] = useState("");
   const [selectedTech, setSelectedTech] = useState([]);
   const [codeOpen, setCodeOpen] = useState(false);
+  const [agree, setAgree] = useState(false);
   const [selectedCountry, setSelectedCountry] = useState(null);
   const [userInfo, setUserInfo] = useState({
     name: "",
@@ -20,6 +21,35 @@ export default function Configurator() {
     message: "",
     number: "+351",
   });
+  const [techCounts, setTechCounts] = useState(() => {
+    const initial = {};
+    techOptions.forEach((tech) => {
+      initial[tech] = 1;
+    });
+    return initial;
+  });
+
+  const toggleTechSelection = (tech) => {
+    setSelectedTech((prev) =>
+      prev.includes(tech)
+        ? prev.filter((item) => item !== tech)
+        : [...prev, tech]
+    );
+  };
+
+  const increaseCount = (tech) => {
+    setTechCounts((prev) => ({
+      ...prev,
+      [tech]: prev[tech] + 1,
+    }));
+  };
+
+  const decreaseCount = (tech) => {
+    setTechCounts((prev) => ({
+      ...prev,
+      [tech]: Math.max(1, prev[tech] - 1),
+    }));
+  };
 
   const handleNext = () => {
     if (currentStep < steps.length) setCurrentStep(currentStep + 1);
@@ -29,11 +59,11 @@ export default function Configurator() {
     if (currentStep > 1) setCurrentStep(currentStep - 1);
   };
 
-  const toggleTechSelection = (tech) => {
-    setSelectedTech((prev) =>
-      prev.includes(tech) ? prev.filter((t) => t !== tech) : [...prev, tech]
-    );
-  };
+  // const toggleTechSelection = (tech) => {
+  //   setSelectedTech((prev) =>
+  //     prev.includes(tech) ? prev.filter((t) => t !== tech) : [...prev, tech]
+  //   );
+  // };
 
   const handleOptionSelect = (option) => {
     setSelectedOption(option);
@@ -270,7 +300,7 @@ export default function Configurator() {
           )}
 
           {currentStep === 4 && (
-            <div className="border-b pb-5 border-gray-800 flex max-lg:flex-wrap justify-center items-center gap-3 w-full mx-auto ">
+            <div className="border-b pb-5 border-gray-800 flex max-lg:flex-wrap justify-center items-center gap-3 w-full mx-auto">
               {additionalTech.map((tech) => (
                 <label
                   key={tech}
@@ -282,15 +312,23 @@ export default function Configurator() {
                     onChange={() => toggleTechSelection(tech)}
                     className="hidden"
                   />
-                  <div className="flex w-11 h-11 justify-center border rounded-full transform duration-300 hover:bg-[#3276DE] border-[rgba(50,119,222,0.16)] items-center font-regular text-[20px] hover:text-[rgba(255,255,255,0.77)] cursor-pointer text-xl text-blue-500">
-                    +
+
+                  <div
+                    className="flex w-11 h-11 justify-center border rounded-full transform duration-300 hover:bg-[#3276DE] border-[rgba(50,119,222,0.16)] items-center text-[20px] hover:text-white cursor-pointer text-blue-500"
+                    onClick={() => decreaseCount(tech)}
+                  >
+                    -
                   </div>
-                  <p className="font-medium">
+
+                  <p className="font-medium text-center">
                     <span className="block">{tech}</span>
-                    <span>1</span>
+                    <span>{techCounts[tech]}</span>
                   </p>
 
-                  <div className="flex w-11 h-11 justify-center border rounded-full transform duration-300 hover:bg-[#3276DE] border-[rgba(50,119,222,0.16)] items-center font-regular text-[20px] hover:text-[rgba(255,255,255,0.77)] cursor-pointer text-xl text-blue-500">
+                  <div
+                    className="flex w-11 h-11 justify-center border rounded-full transform duration-300 hover:bg-[#3276DE] border-[rgba(50,119,222,0.16)] items-center text-[20px] hover:text-white cursor-pointer text-blue-500"
+                    onClick={() => increaseCount(tech)}
+                  >
                     +
                   </div>
                 </label>
@@ -428,10 +466,50 @@ export default function Configurator() {
         >
           {currentStep == 5 && (
             <div className="flex items-center text-base gap-x-3 sm:w-[360px] lg:w-full w-1/2 ">
-              <input
-                type="radio"
-                class="appearance-none w-6 h-6 bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)] rounded-md checked:border-blue-800 checked:bg-blue-800 focus:outline-none "
-              ></input>
+              <label
+                htmlFor="radio"
+                className={cn(
+                  "appearance-none w-6 h-6 bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)] rounded-md hover:border-blue-800 hover:bg-blue-800 focus:outline-none cursor-pointer",
+                  agree && "bg-blue-800"
+                )}
+              >
+                <input
+                  type="checkbox"
+                  name="option"
+                  value="yes"
+                  id="radio"
+                  checked={agree}
+                  onChange={() => setAgree((prev) => !prev)} // Toggle state
+                  className="hidden"
+                />
+
+                {/* <div
+                  className={cn(
+                    "group w-8 h-8 mr-3 flex  items-center justify-center border rounded-full flex-shrink-0 border-[rgba(50,119,222,0.16)] bg-[#030E21] group-hover:bg-[#3276DE] transition-all duration-500",
+                    selectedOption === "project" && "bg-[#3276DE]"
+                  )}
+                > */}
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="16"
+                  viewBox="0 0 18 16"
+                  fill="none"
+                  className={cn(
+                    "text-base hidden group-hover:block h-6 text-gray-900 ",
+                    agree && "block"
+                  )}
+                >
+                  <path
+                    d="M1.5 8.75L7.5 14.75L16.5 1.25"
+                    stroke="#030E21"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                {/* </div> */}
+              </label>
               <p className="font-regular text-[14px]">
                 You agree to our friendly{" "}
                 <a
