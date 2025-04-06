@@ -2,18 +2,19 @@
 import { executives } from "@/data/home";
 import Image from "next/image";
 import { FaArrowRight } from "react-icons/fa";
+// import meetBanner from "@/assets/images/meet-banner.png";
 
 export default function MeetSection() {
   return (
-    <section className=" text-white py-16 px-4 md:px-12 lg:px-24">
+    <section className=" text-white py-16 px-4">
       <div className="relative">
         {/* <Image src="/meet-banner.png" alt="Image" width={1664} height={493} /> */}
-        <div className="container mx-auto">
+        <div className="container_fluid">
           {/* <div className="w-full h-full bg-[url('/meet-banner.png')] bg-cover opacity-20 z-30"></div> */}
-          <div className="w-full h-full p-10 overflow-hidden bg-[#3276DE] lg:rounded-[65px] rounded-[48px] z-30">
+          <div className="w-full p-16 bg-cover object-cover overflow-hidden bg-[url('/meet-banner.jpg')] lg:rounded-[65px] rounded-[48px] z-30">
             <div className="relative z-10 flex flex-col lg:flex-row lg:items-center gap-8 lg:max-2xl:gap-16">
               <div className="xl:w-1/2">
-                <h2 className="text-3xl lg:text-[64px] text-[40px]">
+                <h2 className="text-[40px] xl:text-5xl font-regular mt-3">
                   Let's Meet Tomorrow
                 </h2>
                 <p className="mt-4 text-gray-200 font-regular">
@@ -26,7 +27,7 @@ export default function MeetSection() {
                 {executives.map((exec, index) => (
                   <div
                     key={index}
-                    className="bg-white bg-opacity-10 backdrop-blur-lg p-[32px]  rounded-[32px] text-start flex flex-col items-start max-xl:justify-center sh-[250px] xl:w-[300px] w-full  "
+                    className="bg-white bg-opacity-10 backdrop-blur-lg p-[32px]  rounded-[32px] text-start flex flex-col items-start max-xl:justify-center sh-[250px] lg:w-[200px] xl:w-[300px] w-full  "
                   >
                     <Image
                       src={exec.image}
