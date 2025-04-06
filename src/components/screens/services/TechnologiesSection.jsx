@@ -16,15 +16,16 @@ const TechnologiesSection = () => {
   const [activeCategory, setActiveCategory] = useState("backend");
 
   return (
-    <section className="w-full py-16 xl:py-32">
-      <div className="flex flex-col xl:flex-row items-center lg:gap-x-56 gap-x-0">
-        <h2 className="text-5xl font-normal text-white mb-10">
-          Technologies We Work With
-        </h2>
-
-        <div className="flex flex-col">
-          <div className="relative w-fit">
-            <div className="flex  flex-wrap gap-4 lg:gap-8 w-full border-b-2 border-[#0B1F3F] mb-12 relative">
+    <div className="w-full py-16 xl:py-32">
+      <div className="flex flex-col lg:justify-between lg:flex-row lg:items-start gap-2">
+        <div className="lg:w-1/2 w-full mb-8 lg:mb-0">
+          <h2 className="xl:text-5xl text-4xl font-normal text-white ">
+            Technologies We Work With
+          </h2>
+        </div>
+        <div className="lg:w-1/2 w-full">
+          <div className="flex w-full flex-col">
+            <div className="flex max-[553px]:overflow-x-auto max-[553px]:whitespace-nowrap gap-x-4 lg:gap-8 w-full border-b-2 border-[#0B1F3F] mb-12 relative max-[553px]:scrollbar-hide overflow-y-visible">
               {categories.map((category) => (
                 <button
                   key={category.id}
@@ -51,71 +52,81 @@ const TechnologiesSection = () => {
                 </button>
               ))}
             </div>
-          </div>
 
-          {/* Technologies logos */}
-          <div className="flex items-center gap-8">
-            {activeCategory === "backend" && (
-              <div className="flex flex-wrap items-center gap-8">
-                <Image
-                  src={Nodejs}
-                  alt="Node.js"
-                  width={120}
-                  height={70}
-                  className="object-contain"
-                />
-                <Image
-                  src={python}
-                  alt="Python"
-                  width={120}
-                  height={70}
-                  className="object-contain"
-                />
-                <Image
-                  src={java}
-                  alt="Java"
-                  width={90}
-                  height={70}
-                  className="object-contain"
-                />
-                <Image
-                  src={dotnet}
-                  alt=".NET"
-                  width={120}
-                  height={70}
-                  className="object-contain"
-                />
-                <Image
-                  src={golang}
-                  alt="Golang"
-                  width={120}
-                  height={70}
-                  className="object-contain"
-                />
-              </div>
-            )}
-            {activeCategory === "frontend" && (
-              <div className="space-x-8 flex">
-                <Image
-                  src={Nodejs}
-                  alt="Node.js"
-                  width={120}
-                  height={70}
-                  className="object-contain"
-                />
-                <Image
-                  src={python}
-                  alt="Node.js"
-                  width={120}
-                  height={70}
-                  className="object-contain"
-                />
-              </div>
-            )}
+            {/* Technologies logos */}
+            <div className="w-full overflow-x-auto">
+              {activeCategory === "backend" && (
+                <div className="flex items-center gap-8 min-w-max">
+                  <div className="w-[120px] object-center">
+                    <Image
+                      src={Nodejs}
+                      alt="Node.js"
+                      width={120}
+                      height={70}
+                      className="object-contain"
+                    />
+                  </div>
+                  <div className="w-[120px]">
+                    <Image
+                      src={python}
+                      alt="Python"
+                      width={120}
+                      height={70}
+                      className="object-contain"
+                    />
+                  </div>
+                  <div className="w-[120px]">
+                    <Image
+                      src={java}
+                      alt="Java"
+                      width={90}
+                      height={70}
+                      className="object-contain"
+                    />
+                  </div>
+                  <div className="w-[120px]">
+                    <Image
+                      src={dotnet}
+                      alt=".NET"
+                      width={120}
+                      height={70}
+                      className="object-contain"
+                    />
+                  </div>
+                  <div className="w-[120px]">
+                    <Image
+                      src={golang}
+                      alt="Golang"
+                      width={120}
+                      height={70}
+                      className="object-contain"
+                    />
+                  </div>
+                </div>
+              )}
+              {activeCategory === "frontend" && (
+                <div className="space-x-8 flex">
+                  <Image
+                    src={Nodejs}
+                    alt="Node.js"
+                    width={120}
+                    height={70}
+                    className="object-contain"
+                  />
+                  <Image
+                    src={python}
+                    alt="Node.js"
+                    width={120}
+                    height={70}
+                    className="object-contain"
+                  />
+                </div>
+              )}
+            </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 
