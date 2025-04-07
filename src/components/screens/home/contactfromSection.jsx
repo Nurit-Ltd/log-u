@@ -3,9 +3,10 @@ import Button from "@/components/commoneComponent/Button";
 import { additionalTech, countryData, steps, techOptions } from "@/data/home";
 import { cn } from "@/lib/utils";
 import { motion } from "framer-motion";
+import Link from "next/link";
 import { useState } from "react";
-import { FiArrowLeft, FiArrowRight } from "react-icons/fi";
 import { AiOutlineCheck } from "react-icons/ai";
+import { FiArrowLeft, FiArrowRight } from "react-icons/fi";
 
 export default function Configurator() {
   const [currentStep, setCurrentStep] = useState(1);
@@ -496,28 +497,32 @@ export default function Configurator() {
                   viewBox="0 0 18 16"
                   fill="none"
                   className={cn(
-                    "text-base hidden group-hover:block h-6 text-gray-900 ",
-                    agree && "block"
+                    "text-base hidden group-hover:block h-4 text-white",
+                    agree && "block ms-[2px] mt-[3px]"
                   )}
                 >
                   <path
                     d="M1.5 8.75L7.5 14.75L16.5 1.25"
-                    stroke="#030E21"
+                    stroke="#ffffff"
                     stroke-width="1.5"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                   />
                 </svg>
-                {/* </div> */}
               </label>
-              <p className="font-regular text-[14px]">
+
+              <p
+                role="button"
+                onClick={() => setAgree((prev) => !prev)}
+                className="font-regular text-[14px]"
+              >
                 You agree to our friendly{" "}
-                <a
-                  href="#"
+                <Link
+                  href="/privacy-policy"
                   className="text-blue-500 underline text-[18px] font-medium"
                 >
                   privacy policy
-                </a>{" "}
+                </Link>{" "}
               </p>
             </div>
           )}
