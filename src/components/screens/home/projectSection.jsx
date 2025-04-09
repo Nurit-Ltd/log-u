@@ -1,6 +1,6 @@
 "use client";
 import { slides } from "@/data/home";
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 
 const ProjectSection = () => {
@@ -41,20 +41,22 @@ const ProjectSection = () => {
     <section className="bg-gradient-to-r from-[#1F3A6E] to-[#3276DE] text-white py-[100px] md:py-[128px] space-y-8 relative">
       <div className="container_fluid">
         <div className="flex lg:items-center lg:justify-between lg:flex-row flex-col">
-          <div className="lg:w-1/2 w-full">
-            <h3 className="text-[16px] font-medium font-seravek text-blue-50 bg-blue-900 inline-block mb-6 px-3 rounded-full">
+          <div className="lg:w-1/2 w-full ">
+            <h3 className="text-[16px] font-medium font-seravek text-[#F0F7FE] bg-blue-900 inline-block mb-6 px-3 rounded-full">
               Past Projects
             </h3>
-            <h1 className="text-[40px] md:text-5xl font-regular font-seravek text-blue-50">
-              Proven Expertise, Real Impact
-            </h1>
-            <p className="text-blue-50 font-regular font-seravek max-w-2xl">
-              At Log-U, we have a track record of delivering high-quality
-              software solutions for businesses across industries. From fintech
-              to healthcare, our expertise spans a variety of domains, helping
-              companies innovate, scale, and stay ahead in a competitive
-              landscape.
-            </p>
+            <div className="space-y-4">
+              <h1 className="text-[40px] md:text-5xl font-regular font-seravek text-[#F0F7FE]">
+                Proven Expertise, Real Impact
+              </h1>
+              <p className="text-[#F0F7FEB8] font-regular font-seravek max-w-2xl">
+                At Log-U, we have a track record of delivering high-quality
+                software solutions for businesses across industries. From
+                fintech to healthcare, our expertise spans a variety of domains,
+                helping companies innovate, scale, and stay ahead in a
+                competitive landscape.
+              </p>
+            </div>
           </div>
           <div className="w-fit relative mt-4">
             <div className="flex items-center justify-center space-x-4 text-white font-seravek">
