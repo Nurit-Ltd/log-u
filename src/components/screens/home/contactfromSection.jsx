@@ -87,7 +87,7 @@ export default function Configurator() {
   };
 
   return (
-    <div className="py-20">
+    <section id="contact" className="py-20">
       <div className="container_fluid text-center">
         <Button>Contact</Button>
         <h1 className="text-[40px] md:text-5xl font-regular text-center my-6">
@@ -119,7 +119,7 @@ export default function Configurator() {
                   fill="none"
                   class="w-4 h-4 md:h-6"
                 >
-                  <path
+                  <pathbutton
                     d="M1 11L9 19L21 1"
                     stroke="#030E21"
                     stroke-width="1.5"
@@ -566,6 +566,6 @@ export default function Configurator() {
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 }

@@ -89,7 +89,7 @@ const ProjectSection = () => {
           <div className="grid lg:grid-cols-2  font-extralight gap-8 pt-8">
             <div className="relative">
               <img
-                src={slides[currentSlide].image}
+                src={slides[currentSlide]?.image}
                 alt="Project Image"
                 className="w-full max-h-[600px] h-full object-cover rounded-xl"
               />
@@ -97,34 +97,37 @@ const ProjectSection = () => {
             <div className="space-y-8">
               <div className="flex items-center lg:gap-12 gap-4 text-gray-300 pb-6 border-b-[1px] border-b-[rgba(240,247,254,0.08)]">
                 <span className="font-normal text-2xl lg:text-[32px] text-[#F0F7FE]">
-                  {slides[currentSlide].title}
+                  {slides[currentSlide]?.title}
                 </span>
                 <span className="font-extralight text-lg lg:text-[24px] leading-[140%] text-[rgba(240,247,254,0.72)]">
-                  {slides[currentSlide].location}
+                  {slides[currentSlide]?.location}
                 </span>
               </div>
               <h2 className="lg:text-[40px] text-[32px] font-normal text-[#F0F7FE]">
-                {slides[currentSlide].headline}
+                {slides[currentSlide]?.headline}
               </h2>
               <p className="font-normal lg:text-xl text-lg text-[#F0F7FEB8]">
                 <strong className="font-bold text-[#F0F7FE]">
                   Project Description:
                 </strong>
                 <br />
-                {slides[currentSlide].description}
+                {slides[currentSlide]?.description}
               </p>
-              <div className="pt-5 font-normal lg:text-xl text-lg text-[#F0F7FEB8]">
-                <span className="font-bold text-[#F0F7FE]">Impact:</span>
-                <ul className="list-disc list-inside text-[#F0F7FEB8] space-y-1 mt-2">
-                  {slides[currentSlide].impact.map((item, index) => (
-                    <li key={index}>{item}</li>
-                  ))}
-                </ul>
-              </div>
+              {slides[currentSlide].impact &&
+                slides[currentSlide]?.impact.length > 0 && (
+                  <div className="pt-5 font-normal lg:text-xl text-lg text-[#F0F7FEB8]">
+                    <span className="font-bold text-[#F0F7FE]">Impact:</span>
+                    <ul className="list-disc list-inside text-[#F0F7FEB8] space-y-1 mt-2">
+                      {slides[currentSlide]?.impact.map((item, index) => (
+                        <li key={index}>{item}</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               <div className="pt-5 lg:text-xl text-lg text-[#F0F7FE]">
                 <h4 className="font-bold ">Technologies:</h4>
                 <div className="flex flex-wrap gap-2 mt-2">
-                  {slides[currentSlide].technologies.map((tech) => (
+                  {slides[currentSlide]?.technologies.map((tech) => (
                     <span
                       key={tech}
                       className="bg-none text-[rgba(240,247,254,0.7)] border border-[rgba(240,247,254,0.7)] px-5 py-1 rounded-full"

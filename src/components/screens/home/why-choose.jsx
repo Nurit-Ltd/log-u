@@ -8,7 +8,7 @@ const WhyChooseSection = () => {
       <div className="container_fluid">
         <div className="flex xl:flex-row flex-col justify-between items-center gap-8 xl:gap-4">
           <div>
-            <GradientBadge>Why Choose Log-U</GradientBadge>
+            <GradientBadge>Why Choose Log-U?</GradientBadge>
 
             <h1 className="mt-6 font-normal text-[40px] md:text-5xl text-foreground w-full max-w-[541px] leading-[100%]">
               Your Strategic Partner in Tech Excellence
@@ -25,7 +25,8 @@ const WhyChooseSection = () => {
             </p>
 
             <p className="mt-24 font-normal text-[28px] lg:text-[32px] leading-[140%] text-[#F0F7FEB8] w-full lg:max-w-[699px]">
-              At Log-U, our team isn’t just technically proficient—we bring{" "}
+              At <strong className="font-bold px-1 text-primary">Log-U</strong>,
+              our team isn’t just technically proficient—we bring{" "}
               <span className="font-bold px-1 text-secondary">
                 senior-level expertise across both business and technology.
               </span>{" "}

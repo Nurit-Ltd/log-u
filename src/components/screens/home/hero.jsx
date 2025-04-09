@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { HiOutlineArrowRight } from "react-icons/hi2";
 
 const HeroSection = () => {
@@ -10,7 +11,7 @@ const HeroSection = () => {
         <div className=" flex lg:flex-row flex-col items-center justify-start gap-x-16">
           <div className="text-white">
             <h1 className="text-[46px] sm:text-[56px] 2xl:text-[80px] font-normal leading-[100%] w-full lg:max-w-[822px]">
-              From Vision to Reality,
+              From Vision to Reality
               <br className="max-xl:hidden" />
               <strong className="gradient-text font-normal">
                 We Make It Happen
@@ -29,23 +30,29 @@ const HeroSection = () => {
 
             {/* button part */}
             <div className="mt-8 flex flex-col sm:flex-row gap-4 ">
-              <button className="group relative py-3 px-6 w-[256px] text-lg font-medium bg-[#F0F7FE] hover:bg-[#030E21] hover:text-[#F0F7FE] text-[#030E21] border hover:border-[#F0F7FE] rounded-full flex items-center justify-between transition ease-in-out duration-300 uppercase">
+              <Link
+                href="#contact"
+                className="group relative py-3 px-6 w-[256px] text-lg font-medium bg-[#F0F7FE] hover:bg-[#030E21] hover:text-[#F0F7FE] text-[#030E21] border hover:border-[#F0F7FE] rounded-full flex items-center justify-between transition ease-in-out duration-300 uppercase"
+              >
                 SCALE YOUR TEAM
                 <div className="relative w-6 h-6 overflow-hidden">
                   <HiOutlineArrowRight className="text-2xl absolute left-0 transition-transform duration-300 group-hover:translate-x-8  " />
 
                   <HiOutlineArrowRight className="text-2xl absolute -left-6 transition-transform duration-300 group-hover:translate-x-6  " />
                 </div>
-              </button>
+              </Link>
 
-              <button className="group relative py-3 px-6 w-[256px] text-lg font-medium bg-[#3276DE05] text-[#F0F7FE] rounded-full flex items-center hover:bg-[#05142D] transition uppercase">
+              <Link
+                href="#contact"
+                className="group relative py-3 px-6 w-[256px] text-lg font-medium bg-[#3276DE05] text-[#F0F7FE] rounded-full flex items-center hover:bg-[#05142D] transition uppercase"
+              >
                 SCALE YOUR TEAM
                 <div className="relative w-6 h-6 overflow-hidden ml-6">
                   <HiOutlineArrowRight className="text-2xl absolute left-0 transition-transform duration-300 group-hover:translate-x-8  " />
 
                   <HiOutlineArrowRight className="text-2xl absolute -left-6 transition-transform duration-300 group-hover:translate-x-6  " />
                 </div>
-              </button>
+              </Link>
             </div>
           </div>
 

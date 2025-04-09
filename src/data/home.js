@@ -3,19 +3,19 @@ export const services = [
     id: 1,
     title: "Team Extension",
     description:
-      "Minimize overhead, cut costs, and stay focused on innovation by outsourcing your tech needs to us.",
+      "Headache-free tech. Outsource tasks to us for minimizing overhead, cost savings, and more time to focus on what truly matters: growth and innovation!",
   },
   {
     id: 2,
     title: "Team-as-a-Service",
     description:
-      "Your dedicated, on-demand tech team, ready to tackle any project.",
+      "Your dream team...as-a-service! Access a dynamic team for your project needs!",
   },
   {
     id: 3,
     title: "Turnkey Projects",
     description:
-      "Custom-built software solutions tailored to your business requirements.",
+      "Tailored Tech Magic. Custom software solutions crafted for your needs!",
   },
 ];
 export const slides = [
@@ -25,7 +25,7 @@ export const slides = [
     location: "United States, Portugal",
     headline: "Revolutionizing digital healthcare",
     description:
-      "We helped develop a support ticket management platform aimed at improving communication between clients and healthcare professionals. The system allows healthcare providers to efficiently manage support requests, optimizing their workflow and response times",
+      "We helped develop a support ticket management platform aimed at improving communication between clients and healthcare professionals. The system allows healthcare providers to efficiently manage support requests, optimizing their workflow and response times.",
     impact: [
       "Faster ticket management, allowing professionals to focus on patient care.",
       "Organized and structured communication, reducing delays in responses.",
@@ -42,15 +42,84 @@ export const slides = [
   {
     image: "/projects-2.png",
     title: "Emerson",
-    location: "United States, United Kingdom",
-    headline: "Global Automation Solutions",
+    location: "United States/United Kingdom",
+    headline: "Global automation solutions",
     description:
-      "We were engaged in critical infrastructure projects for the European Commission, focusing on cloud automation, scalability, and DevOps best practices. This played a key role in optimizing container orchestration, deployment automation, and infrastructure management to ensure efficient and reliable operations.",
+      "We were engaged in critical infrastructure projects for the European Commission, focusing on cloud automation, scalability, and DevOps best practices.This played a key role in optimizing container orchestration, deployment automation, and infrastructure management to ensure efficient and reliable operations.",
     impact: [
-      "Increased Automation & Efficiency – Reduced manual intervention & improved system reliability",
+      "Increased Automation & Efficiency – Reduced manual intervention and improved system reliability.",
+      "Scalable Infrastructure – Enabled flexible and secure cloud environments aligned with EU regulatory standards.",
+    ],
+    technologies: ["Typescript", "Node js", "React", "AWS"],
+  },
+  {
+    image: "/projects-2.png",
+    title: "Emerson",
+    location: "United Kingdom/Romania",
+    headline: "Global automation solutions",
+    description:
+      "We were engaged in critical infrastructure projects for the European Commission, focusing on cloud automation, scalability, and DevOps best practices.This played a key role in optimizing container orchestration, deployment automation, and infrastructure management to ensure efficient and reliable operations.",
+    impact: [
+      "Increased Automation & Efficiency – Reduced manual intervention and improved system reliability.",
       "Scalable Infrastructure – Enabled flexible and secure cloud environments aligned with EU regulatory standards.",
     ],
     technologies: ["Python", "SamModbus", "Pycharm", "Plotly"],
+  },
+  {
+    image: "/projects-2.png",
+    title: "IONOS",
+    location: "Germany/Belgium",
+    headline: "Scalable Cloud Infrastructure & DevOps Automation",
+    description:
+      "We were engaged in critical infrastructure projects for the European Commission, focusing on cloud automation, scalability, and DevOps best practices.This played a key role in optimizing container orchestration, deployment automation, and infrastructure management to ensure efficient and reliable operations.",
+    impact: [
+      "Increased Automation & Efficiency – Reduced manual intervention and improved system reliability.",
+      "Scalable Infrastructure – Enabled flexible and secure cloud environments aligned with EU regulatory standards.",
+    ],
+    technologies: ["Kubernetes", "Terraform", "Rancher", "ArgoCD"],
+  },
+  {
+    image: "/projects-2.png",
+    title: "European Commission",
+    location: "Belgium",
+    headline: "Cloud Data Sharing Platform",
+    description:
+      "We have been responsible for both maintaining and developing cloud-based software from the ground up, ensuring secure and efficient data sharing in the cloud. My work focuses on building scalable, high-performance solutions that enhance data accessibility while maintaining robust security standards.",
+    impact: [
+      "Increased System Reliability – Ensured smooth operation and uptime for cloud-based data exchange.",
+      "Scalable & Future-Proof Architecture – Built a foundation that supports future growth and adaptability.",
+    ],
+    technologies: [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "React",
+      "Vue.js",
+      "Python",
+    ],
+  },
+  {
+    image: "/projects-2.png",
+    title: "Banco de Portugal",
+    location: "Portugal",
+    headline: "Portugal’s Central Bank",
+    description:
+      "We contributed to the development of a centralized platform for registration requests and consultation of regulatory information related to financial institutions. This system ensures that institutions seeking to operate under Banco de Portugal's supervision can efficiently submit and manage their registration.",
+
+    technologies: ["SQL"],
+  },
+  {
+    image: "/projects-2.png",
+    title: "AMA",
+    location: "Portugal",
+    headline: "Government digital services",
+    description:
+      "We were engaged in critical infrastructure projects for the European Commission, focusing on cloud automation, scalability, and DevOps best practices.This played a key role in optimizing container orchestration, deployment automation, and infrastructure management to ensure efficient and reliable operations.",
+    impact: [
+      "Increased Automation & Efficiency – Reduced manual intervention and improved system reliability.",
+      "Scalable Infrastructure – Enabled flexible and secure cloud environments aligned with EU regulatory standards.",
+    ],
+    technologies: ["SQL"],
   },
 ];
 export const categories = [
@@ -93,8 +162,7 @@ export const testimonials = [
     role: "Executive",
     image: "/testimonial-2.png",
     text: [
-      "As a Business Analyst at Log-U, I am assigned to a highly significant project for a prestigious client in Portugal. The project itself is particularly challenging, given the complexity of both the tasks and the client’s requirements.",
-      "From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses.",
+      "Working at Log-U has been a rewarding journey, where I can apply my passion for technology to innovative projects. The collaborative team culture and the strong focus on delivering value inspire me to constantly grow and improve.",
     ],
   },
   {
@@ -102,8 +170,7 @@ export const testimonials = [
     role: "Executive",
     image: "/man3.png",
     text: [
-      "As a Business Analyst at Log-U, I am assigned to a highly significant project for a prestigious client in Portugal. The project itself is particularly challenging, given the complexity of both the tasks and the client’s requirements.",
-      "From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses.",
+      "Throughout my journey at Log-U, I have been dedicated to developing innovative solutions, actively contributing to the company’s growth. This process has been crucial for my professional development, and it is incredibly rewarding to see my own progress aligned with Log-U’s success.",
     ],
   },
   {
