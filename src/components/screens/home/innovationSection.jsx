@@ -24,10 +24,11 @@ export default function InnovationSection() {
               Careers
             </span>
             <h2 className="text-[40px] lg:[32px] min-[1480px]:text-5xl font-regular mt-3">
-              Excellence, Integrity & Innovation
+              Log-U: Excellence, Integrity & Innovation
             </h2>
             <p className="mt-4 text-gray-400">
-              At Log-U, our culture is built on a foundation of{" "}
+              At <strong className="text-white">Log-U</strong>, our culture is
+              built on a foundation of{" "}
               <strong className="text-white">
                 expertise, trust, and forward-thinking innovation.
               </strong>{" "}
@@ -92,7 +93,14 @@ export default function InnovationSection() {
                   </div>
                   <div className="">
                     <p className="text-gray-300 min-[1480px]:text-lg lg:text-[13px] min-[1920px]:text-xl md:text-left">
-                      {testimonial.text}
+                      {testimonial.text.map((text, index) => (
+                        <>
+                          <span key={index} className="block">
+                            {text}
+                          </span>
+                          <br />
+                        </>
+                      ))}
                     </p>
                   </div>
                 </div>
