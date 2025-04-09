@@ -1,8 +1,8 @@
 "use client";
-import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
-import { useState } from "react";
-import Image from "next/image";
 import { testimonials } from "@/data/home";
+import Image from "next/image";
+import { useState } from "react";
+import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 
 export default function InnovationSection() {
   const [index, setIndex] = useState(0);
@@ -92,16 +92,19 @@ export default function InnovationSection() {
                     </div>
                   </div>
                   <div className="">
-                    <p className="text-gray-300 min-[1480px]:text-lg lg:text-[13px] min-[1920px]:text-xl md:text-left">
+                    <div className="text-gray-300 min-[1480px]:text-lg lg:text-[13px] min-[1920px]:text-xl md:text-left">
                       {testimonial.text.map((text, index) => (
-                        <>
-                          <span key={index} className="block">
+                        <p key={index}>
+                          <span
+                            key={index}
+                            className="block"
+                          >
                             {text}
                           </span>
                           <br />
-                        </>
+                        </p>
                       ))}
-                    </p>
+                    </div>
                   </div>
                 </div>
               ))}

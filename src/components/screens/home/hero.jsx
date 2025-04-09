@@ -6,14 +6,15 @@ import { HiOutlineArrowRight } from "react-icons/hi2";
 
 const HeroSection = () => {
   return (
-    <section className="py-24 relative">
+    <section className="py-12 2xl:py-24 relative">
       <div className="container_fluid">
-        <div className=" flex lg:flex-row flex-col items-center justify-start gap-x-16">
-          <div className="text-white">
+        <div className="flex lg:flex-row flex-col items-center justify-start gap-16">
+          <div className="text-white xl:w-1/2 2xl:w-2/3">
             <h1 className="text-[46px] sm:text-[56px] 2xl:text-[80px] font-normal leading-[100%] w-full lg:max-w-[822px]">
               From Vision to Reality
               <br className="max-xl:hidden" />
               <strong className="gradient-text font-normal">
+                {" "}
                 We Make It Happen
               </strong>
             </h1>
@@ -63,6 +64,7 @@ const HeroSection = () => {
                 alt="banner-logo"
                 width={677}
                 height={683}
+                className=" object-contain"
               />
             </div>
             <div className="bg-primary w-44 h-44 absolute top-0 left-0 lg:animate-moveBlurCircle1 rounded-full blur-[150px]  lg:blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
