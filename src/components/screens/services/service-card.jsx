@@ -9,25 +9,25 @@ const ServiceCard = () => {
         {services.map((service, id) => (
           <div
             key={id}
-            className="w-full  xl:max-w-[541px] group bg-gradient-to-b from-[#05142C] to-[#030F22] hover:from-[#afc9f5] hover:to-[#3573E0] p-8  rounded-[32px] shadow-lg border border-[#0B1F42] transition-al ease-in-out duration-500 cursor-pointer"
+            className="w-full xl:max-w-[541px] group bg-gradient-to-b from-[#05142C] to-[#030F22] hover:from-[#afc9f5] hover:to-[#3573E0] p-8 rounded-[32px] shadow-lg border border-[#0B1F42] transition-all ease-in-out duration-1000 cursor-pointer"
           >
-            <h2 className="text-[32px] md:text-[28px] 2xl:text-[32px]  font-semibold leading-[140%] text-[#F0F7FE] group-hover:text-black">
+            <h2 className="text-[32px] md:text-[28px] 2xl:text-[32px] font-semibold leading-[140%] text-[#F0F7FE] group-hover:text-black transition-colors duration-300 ease-in-out">
               {service.title}
             </h2>
-            <p className="text-[#F0F7FEB8] group-hover:text-black mt-4 text-2xl md:text-xl 2xl:text-2xl leading-[140%] font-normal h-32">
+            <p className="text-[#F0F7FEB8] group-hover:text-black mt-4 text-2xl md:text-xl 2xl:text-2xl leading-[140%] font-normal h-32 transition-colors duration-300 ease-in-out">
               {service.description}
             </p>
 
             <div className="mt-12 flex items-center">
               <div
-                className="h-[90px] 2xl:h-[114px] w-full rounded-full relative overflow-hidden box-border border border-[#0B1F42] bg-[#030E21] group-hover:bg-[url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc9APxkj0xClmrU3PpMZglHQkx446nQPG6lA&s')] group-hover:border-transparent transition-all ease-in-out duration-500 cursor-pointer"
+                className="h-[90px] 2xl:h-[114px] w-full rounded-full relative overflow-hidden box-border border border-[#0B1F42] bg-[#030E21] group-hover:bg-[url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc9APxkj0xClmrU3PpMZglHQkx446nQPG6lA&s')] group-hover:border-transparent transition-all ease-in-out duration-1000 cursor-pointer"
                 style={{
                   backgroundRepeat: "no-repeat",
                   backgroundPosition: "center",
                   backgroundSize: "cover",
                 }}
               >
-                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-in-out z-10">
+                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-1000 ease-in-out z-10">
                   <Link
                     href="#"
                     className="text-white text-lg uppercase font-medium"
@@ -36,10 +36,8 @@ const ServiceCard = () => {
                   </Link>
                 </div>
                 <Link
-                  href={`/services/${service.title
-                    .toLowerCase()
-                    .replace(/\s+/g, "-")}`}
-                  className="w-14 h-14 cursor-pointer flex items-center justify-center rounded-full border backdrop-blur-xl border-[#0B1F42] text-[#F0F7FE] absolute top-1/2 -translate-y-1/2 left-[5%] z-10 transition-all duration-300 ease-in-out group-hover:animate-moveArrow group-hover:left-[95%] group-hover:-translate-x-full group-hover:border-transparent"
+                  href={`/services/${service.title.toLowerCase().replace(/\s+/g, "-")}`}
+                  className="w-14 h-14 cursor-pointer flex items-center justify-center rounded-full border backdrop-blur-xl border-[#0B1F42] text-[#F0F7FE] absolute top-1/2 -translate-y-1/2 left-[5%] z-10 transition-all duration-1000 ease-in-out group-hover:animate-moveArrow group-hover:left-[95%] group-hover:-translate-x-full group-hover:border-transparent"
                 >
                   <ArrowRight />
                 </Link>

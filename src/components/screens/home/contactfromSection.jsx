@@ -87,7 +87,10 @@ export default function Configurator() {
   };
 
   return (
-    <section id="contact" className="py-20">
+    <section
+      id="contact"
+      className="py-20"
+    >
       <div className="container_fluid text-center">
         <Button>Contact</Button>
         <h1 className="text-[40px] md:text-5xl font-regular text-center my-6">
@@ -99,7 +102,10 @@ export default function Configurator() {
       <div className="flex items-center mb-6 w-full justify-center">
         <span className="max-w-full w-full h-[2px] border-[1px] border-[rgba(50,119,222,0.16)]" />
         {steps.map((step, index) => (
-          <div key={step} className="flex items-center">
+          <div
+            key={step}
+            className="flex items-center"
+          >
             <motion.div
               className={cn(
                 "lg:w-16 lg:h-16 h-8 w-8 flex-shrink-0 flex items-center justify-center text-[#3276DE] rounded-full border-2 transition-all duration-300 relative lg:text-[32px] text-xl",
@@ -117,14 +123,14 @@ export default function Configurator() {
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 22 20"
                   fill="none"
-                  class="w-4 h-4 md:h-6"
+                  className="w-4 h-4 md:h-6"
                 >
-                  <pathbutton
+                  <path
                     d="M1 11L9 19L21 1"
                     stroke="#030E21"
-                    stroke-width="1.5"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
                   />
                 </svg>
               ) : (
@@ -188,9 +194,9 @@ export default function Configurator() {
                     <path
                       d="M1.5 8.75L7.5 14.75L16.5 1.25"
                       stroke="#030E21"
-                      stroke-width="1.5"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
+                      strokeWidth="1.5"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
                     />
                   </svg>
                 </div>
@@ -227,9 +233,9 @@ export default function Configurator() {
                     <path
                       d="M1.5 8.75L7.5 14.75L16.5 1.25"
                       stroke="#030E21"
-                      stroke-width="1.5"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
+                      strokeWidth="1.5"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
                     />
                   </svg>
                 </div>
@@ -288,9 +294,9 @@ export default function Configurator() {
                       <path
                         d="M1.5 8.75L7.5 14.75L16.5 1.25"
                         stroke="#030E21"
-                        stroke-width="1.5"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
+                        strokeWidth="1.5"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
                       />
                     </svg>
                   </div>
@@ -340,7 +346,10 @@ export default function Configurator() {
             <div className="w-full mx-auto text-center lg:max-w-[1102px]">
               <div className="flex lg:flex-row mx-auto flex-col gap-5 mb-5 font-regular text-xl w-[300px] sm:w-[360px] lg:w-full">
                 <div className="flex flex-col items-start gap-1 w-full lg:w-1/2">
-                  <label htmlFor="name" className="font-regular text-xl">
+                  <label
+                    htmlFor="name"
+                    className="font-regular text-xl"
+                  >
                     Full Name <span className="text-red-900">*</span>
                   </label>
                   <input
@@ -354,7 +363,10 @@ export default function Configurator() {
                   />
                 </div>
                 <div className="flex flex-col items-start gap-1 w-full lg:w-1/2">
-                  <label htmlFor="email" className="font-regular text-xl">
+                  <label
+                    htmlFor="email"
+                    className="font-regular text-xl"
+                  >
                     Email Address <span className="text-red-900">*</span>
                   </label>
                   <input
@@ -370,11 +382,17 @@ export default function Configurator() {
               </div>
               <div className="flex lg:flex-row mx-auto flex-col gap-5 mb-5 font-regular text-xl w-[300px] sm:w-[360px] lg:w-full">
                 <div className="flex flex-col items-start gap-1 w-full lg:w-1/2 relative">
-                  <label htmlFor="number" className="font-regular text-xl">
+                  <label
+                    htmlFor="number"
+                    className="font-regular text-xl"
+                  >
                     Number <span className="text-red-900">*</span>
                   </label>
 
-                  <label className="w-full relative" htmlFor="number">
+                  <label
+                    className="w-full relative"
+                    htmlFor="number"
+                  >
                     <div
                       className="w-12 h-8 overflow-hidden bg-cover absolute left-5 top-1/2 -translate-y-1/2 cursor-pointer"
                       onClick={() => setCodeOpen(!codeOpen)}
@@ -441,7 +459,10 @@ export default function Configurator() {
                 </div>
 
                 <div className="flex flex-col items-start gap-1 w-full lg:w-1/2">
-                  <label htmlFor="companyName" className="font-regular text-xl">
+                  <label
+                    htmlFor="companyName"
+                    className="font-regular text-xl"
+                  >
                     Conpany Name <span className="text-red-900">*</span>
                   </label>
                   <input
@@ -504,9 +525,9 @@ export default function Configurator() {
                   <path
                     d="M1.5 8.75L7.5 14.75L16.5 1.25"
                     stroke="#ffffff"
-                    stroke-width="1.5"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
                   />
                 </svg>
               </label>

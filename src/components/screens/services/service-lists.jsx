@@ -5,7 +5,7 @@ import TechnologiesSection from "./TechnologiesSection";
 
 const ServiceLists = () => {
   return (
-    <section className="py-12 xl:py-24">
+    <section className="py-12 xl:pt-24">
       <div className="container_fluid">
         <div className=" flex flex-col items-center justify-center">
           <GradientBadge>Our Services</GradientBadge>

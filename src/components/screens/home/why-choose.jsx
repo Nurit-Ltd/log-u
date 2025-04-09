@@ -6,7 +6,7 @@ const WhyChooseSection = () => {
   return (
     <section className="py-12 xl:py-24">
       <div className="container_fluid">
-        <div className="flex xl:flex-row flex-col justify-between items-center gap-8 xl:gap-4">
+        <div className="flex xl:flex-row flex-col justify-between xl:items-center gap-8 xl:gap-4">
           <div>
             <GradientBadge>Why Choose Log-U?</GradientBadge>
 
