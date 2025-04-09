@@ -18,6 +18,7 @@ export const services = [
       "Tailored Tech Magic. Custom software solutions crafted for your needs!",
   },
 ];
+
 export const slides = [
   {
     image: "/projects-1.png",
@@ -122,6 +123,7 @@ export const slides = [
     technologies: ["SQL"],
   },
 ];
+
 export const categories = [
   { id: "backend", label: "BACKEND" },
   { id: "frontend", label: "FRONTEND" },
@@ -129,6 +131,7 @@ export const categories = [
   { id: "devops", label: "DEVOPS" },
   { id: "qa", label: "QA & TESTING" },
 ];
+
 export const techOptions = [
   "HTML",
   "CSS",
@@ -145,8 +148,11 @@ export const techOptions = [
   "Node.js",
   "Python",
 ];
+
 export const additionalTech = ["HTML", "CSS", "JavaScript"];
+
 export const steps = [1, 2, 3, 4, 5];
+
 export const testimonials = [
   {
     name: "Susana",
@@ -183,6 +189,7 @@ export const testimonials = [
     ],
   },
 ];
+
 export const executives = [
   {
     name: "Rui Talhadas",
@@ -195,36 +202,43 @@ export const executives = [
     image: "/man2.png",
   },
 ];
+
 export const reviews = [
   {
-    img: "/Nodejs.png",
+    img: "/c-logo/emerson.svg",
   },
   {
-    img: "/python.png",
+    img: "/c-logo/novobanco.svg",
   },
   {
-    img: "/java.png",
+    img: "/c-logo/sowrd.svg",
   },
   {
-    img: "/golang.png",
+    img: "/c-logo/glinttlogoresize.svg",
   },
   {
-    img: "/asp.net.png",
+    img: "/c-logo/lonoslogo.svg",
   },
   {
-    img: "/Nodejs.png",
+    img: "/c-logo/commission.svg",
   },
   {
-    img: "/python.png",
+    img: "/c-logo/emerson.svg",
   },
   {
-    img: "/java.png",
+    img: "/c-logo/novobanco.svg",
   },
   {
-    img: "/golang.png",
+    img: "/c-logo/sowrd.svg",
   },
   {
-    img: "/asp.net.png",
+    img: "/c-logo/glinttlogoresize.svg",
+  },
+  {
+    img: "/c-logo/lonoslogo.svg",
+  },
+  {
+    img: "/c-logo/commission.svg",
   },
 ];
 
