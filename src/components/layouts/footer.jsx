@@ -1,7 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { AiOutlineLinkedin } from "react-icons/ai";
-import { FaInstagram } from "react-icons/fa";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -11,7 +9,10 @@ export default function Footer() {
         <div className="container_fluid">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-16 lg:gap-1 lg:mt-16 mb-12">
             <div>
-              <img src="/footer-logo.svg" alt="footer-logo" />
+              <img
+                src="/footer-logo.svg"
+                alt="footer-logo"
+              />
             </div>
 
             <div className="flex gap-4 lg:gap-5 w-full lg:w-[540px] justify-between">
@@ -20,7 +21,12 @@ export default function Footer() {
                   OUR OFFICES :
                 </h4>
                 <div className="flex items-center gap-3">
-                  <Image src="/flag1.png" alt="Lisbon" width={50} height={44} />
+                  <Image
+                    src="/flag1.png"
+                    alt="Lisbon"
+                    width={50}
+                    height={44}
+                  />
                   <span className="text-base leading-[100%] uppercase text-white tracking-[0]">
                     LISBON
                   </span>
@@ -45,11 +51,12 @@ export default function Footer() {
                       LinkedIn
                     </p>
                     <p className="text-base leading-[100%] text-[rgba(240,247,254,0.64)]">
-                      /company.log-u
+                      /log-u-software
                     </p>
                   </div>
                   <Link
-                    href={"#"}
+                    href={"https://pt.linkedin.com/company/log-u-software"}
+                    target="_blank"
                     className="w-12 h-12 group rounded-lg bg-[rgba(50,119,222,0.08)] flex items-center justify-center text-[#F0F7FE] hover:text-[#030E21] hover:bg-[#F0F7FE] duration-300"
                   >
                     <svg
@@ -73,12 +80,13 @@ export default function Footer() {
                     <p className="text-base leading-[100%] font-semibold text-[#F0F7FE]">
                       Instagram
                     </p>
-                    <p className="text-base leading-[100%] text-[rgba(75, 91, 107, 0.64)]">
-                      /log-u
+                    <p className="text-base leading-[100%] text-[rgba(240,247,254,0.64)]">
+                      /loguconsulting
                     </p>
                   </div>
                   <Link
-                    href={"#"}
+                    href={"https://www.instagram.com/loguconsulting/"}
+                    target="_blank"
                     className="w-12 h-12 group rounded-lg bg-[#3276DE14] flex items-center justify-center text-[#F0F7FE] hover:text-[#030E21] hover:bg-[#F0F7FE] duration-300"
                   >
                     <svg
