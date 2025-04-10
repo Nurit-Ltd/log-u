@@ -1,6 +1,6 @@
 "use client";
 import Button from "@/components/commoneComponent/Button";
-import { additionalTech, countryData, steps, techOptions } from "@/data/home";
+import { countryData, steps, techOptions } from "@/data/home";
 import { cn } from "@/lib/utils";
 import { motion } from "framer-motion";
 import Link from "next/link";
@@ -13,6 +13,7 @@ export default function Configurator() {
   const [selectedOption, setSelectedOption] = useState(null);
   const [projectDetails, setProjectDetails] = useState("");
   const [selectedTech, setSelectedTech] = useState([]);
+  const [additionalTech, setAdditionalTech] = useState([]);
   const [codeOpen, setCodeOpen] = useState(false);
   const [agree, setAgree] = useState(false);
   const [selectedCountry, setSelectedCountry] = useState(null);
@@ -263,7 +264,14 @@ export default function Configurator() {
                   <input
                     type="checkbox"
                     checked={selectedTech.includes(tech)}
-                    onChange={() => toggleTechSelection(tech)}
+                    onChange={() => {
+                      toggleTechSelection(tech);
+                      setAdditionalTech((prev) =>
+                        prev.includes(tech)
+                          ? prev.filter((item) => item !== tech)
+                          : [...prev, tech]
+                      );
+                    }}
                     className="hidden"
                   />
                   <div
