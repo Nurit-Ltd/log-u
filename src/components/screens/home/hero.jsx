@@ -33,7 +33,7 @@ const HeroSection = () => {
             <div className="mt-8 flex flex-col sm:flex-row gap-4 ">
               <Link
                 href="#contact"
-                className="group relative py-3 px-6 text-lg min-[950px]:text-[13px] max-md:w-[256px] min-[1031px]:text-sm min-[1342px]:text-lg font-medium bg-[#F0F7FE] hover:bg-[#030E21] hover:text-[#F0F7FE] text-[#030E21] border hover:border-[#F0F7FE] rounded-full flex items-center justify-between transition ease-in-out duration-300 uppercase"
+                className="group relative py-3 px-6 text-lg min-[950px]:text-[13px] max-md:w-[256px] min-[1056px]:text-sm min-[1353px]:text-lg font-medium bg-[#F0F7FE] hover:bg-[#030E21] hover:text-[#F0F7FE] text-[#030E21] border hover:border-[#F0F7FE] rounded-full flex items-center justify-between gap-4 transition ease-in-out duration-300 uppercase"
               >
                 SCALE YOUR TEAM
                 <div className="relative w-6 h-6 overflow-hidden">
@@ -45,9 +45,9 @@ const HeroSection = () => {
 
               <Link
                 href="#contact"
-                className="group relative py-3 px-6 text-lg lg:text-sm min-[1342px]:text-lg font-medium bg-[#3276DE05] text-[#F0F7FE] rounded-full flex items-center hover:bg-[#05142D] transition uppercase"
+                className="group relative py-3 px-6 min-[950px]:text-[13px] text-lg min-[1056px]:text-sm min-[1353px]:text-lg font-medium bg-[#3276DE05] text-[#F0F7FE] rounded-full flex items-center hover:bg-[#05142D] transition uppercase"
               >
-                Build your tech
+                Build your software
                 <div className="relative w-6 h-6 overflow-hidden ml-6">
                   <HiOutlineArrowRight className="text-2xl absolute left-0 transition-transform duration-300 group-hover:translate-x-8  " />
 
