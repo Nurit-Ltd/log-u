@@ -53,6 +53,75 @@ export const slides = [
     ],
     technologies: ["Typescript", "Node js", "React", "AWS"],
   },
+  {
+    image: "/projects-2.png",
+    title: "Emerson",
+    location: "United Kingdom/Romania",
+    headline: "Global automation solutions",
+    description:
+      "We were engaged in critical infrastructure projects for the European Commission, focusing on cloud automation, scalability, and DevOps best practices.This played a key role in optimizing container orchestration, deployment automation, and infrastructure management to ensure efficient and reliable operations.",
+    impact: [
+      "Increased Automation & Efficiency – Reduced manual intervention and improved system reliability.",
+      "Scalable Infrastructure – Enabled flexible and secure cloud environments aligned with EU regulatory standards.",
+    ],
+    technologies: ["Python", "SamModbus", "Pycharm", "Plotly"],
+  },
+  {
+    image: "/projects-2.png",
+    title: "IONOS",
+    location: "Germany/Belgium",
+    headline: "Scalable Cloud Infrastructure & DevOps Automation",
+    description:
+      "We were engaged in critical infrastructure projects for the European Commission, focusing on cloud automation, scalability, and DevOps best practices.This played a key role in optimizing container orchestration, deployment automation, and infrastructure management to ensure efficient and reliable operations.",
+    impact: [
+      "Increased Automation & Efficiency – Reduced manual intervention and improved system reliability.",
+      "Scalable Infrastructure – Enabled flexible and secure cloud environments aligned with EU regulatory standards.",
+    ],
+    technologies: ["Kubernetes", "Terraform", "Rancher", "ArgoCD"],
+  },
+  {
+    image: "/projects-2.png",
+    title: "European Commission",
+    location: "Belgium",
+    headline: "Cloud Data Sharing Platform",
+    description:
+      "We have been responsible for both maintaining and developing cloud-based software from the ground up, ensuring secure and efficient data sharing in the cloud. My work focuses on building scalable, high-performance solutions that enhance data accessibility while maintaining robust security standards.",
+    impact: [
+      "Increased System Reliability – Ensured smooth operation and uptime for cloud-based data exchange.",
+      "Scalable & Future-Proof Architecture – Built a foundation that supports future growth and adaptability.",
+    ],
+    technologies: [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "React",
+      "Vue.js",
+      "Python",
+    ],
+  },
+  {
+    image: "/projects-2.png",
+    title: "Banco de Portugal",
+    location: "Portugal",
+    headline: "Portugal’s Central Bank",
+    description:
+      "We contributed to the development of a centralized platform for registration requests and consultation of regulatory information related to financial institutions. This system ensures that institutions seeking to operate under Banco de Portugal's supervision can efficiently submit and manage their registration.",
+
+    technologies: ["SQL"],
+  },
+  {
+    image: "/projects-2.png",
+    title: "AMA",
+    location: "Portugal",
+    headline: "Government digital services",
+    description:
+      "We were engaged in critical infrastructure projects for the European Commission, focusing on cloud automation, scalability, and DevOps best practices.This played a key role in optimizing container orchestration, deployment automation, and infrastructure management to ensure efficient and reliable operations.",
+    impact: [
+      "Increased Automation & Efficiency – Reduced manual intervention and improved system reliability.",
+      "Scalable Infrastructure – Enabled flexible and secure cloud environments aligned with EU regulatory standards.",
+    ],
+    technologies: ["SQL"],
+  },
 ];
 
 export const categories = [
