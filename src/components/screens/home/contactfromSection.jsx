@@ -87,10 +87,7 @@ export default function Configurator() {
   };
 
   return (
-    <section
-      id="contact"
-      className="py-20"
-    >
+    <section id="contact" className="py-20">
       <div className="container_fluid text-center">
         <Button>Contact</Button>
         <h1 className="text-[40px] md:text-5xl font-regular text-center my-6">
@@ -102,10 +99,7 @@ export default function Configurator() {
       <div className="flex items-center mb-6 w-full justify-center">
         <span className="max-w-full w-full h-[2px] border-[1px] border-[rgba(50,119,222,0.16)]" />
         {steps.map((step, index) => (
-          <div
-            key={step}
-            className="flex items-center"
-          >
+          <div key={step} className="flex items-center">
             <motion.div
               className={cn(
                 "lg:w-16 lg:h-16 h-8 w-8 flex-shrink-0 flex items-center justify-center text-[#3276DE] rounded-full border-2 transition-all duration-300 relative lg:text-[32px] text-xl",
@@ -346,10 +340,7 @@ export default function Configurator() {
             <div className="w-full mx-auto text-center lg:max-w-[1102px]">
               <div className="flex lg:flex-row mx-auto flex-col gap-5 mb-5 font-regular text-xl w-[300px] sm:w-[360px] lg:w-full">
                 <div className="flex flex-col items-start gap-1 w-full lg:w-1/2">
-                  <label
-                    htmlFor="name"
-                    className="font-regular text-xl"
-                  >
+                  <label htmlFor="name" className="font-regular text-xl">
                     Full Name <span className="text-red-900">*</span>
                   </label>
                   <input
@@ -363,10 +354,7 @@ export default function Configurator() {
                   />
                 </div>
                 <div className="flex flex-col items-start gap-1 w-full lg:w-1/2">
-                  <label
-                    htmlFor="email"
-                    className="font-regular text-xl"
-                  >
+                  <label htmlFor="email" className="font-regular text-xl">
                     Email Address <span className="text-red-900">*</span>
                   </label>
                   <input
@@ -382,17 +370,11 @@ export default function Configurator() {
               </div>
               <div className="flex lg:flex-row mx-auto flex-col gap-5 mb-5 font-regular text-xl w-[300px] sm:w-[360px] lg:w-full">
                 <div className="flex flex-col items-start gap-1 w-full lg:w-1/2 relative">
-                  <label
-                    htmlFor="number"
-                    className="font-regular text-xl"
-                  >
+                  <label htmlFor="number" className="font-regular text-xl">
                     Number <span className="text-red-900">*</span>
                   </label>
 
-                  <label
-                    className="w-full relative"
-                    htmlFor="number"
-                  >
+                  <label className="w-full relative" htmlFor="number">
                     <div
                       className="w-12 h-8 overflow-hidden bg-cover absolute left-5 top-1/2 -translate-y-1/2 cursor-pointer"
                       onClick={() => setCodeOpen(!codeOpen)}
@@ -459,10 +441,7 @@ export default function Configurator() {
                 </div>
 
                 <div className="flex flex-col items-start gap-1 w-full lg:w-1/2">
-                  <label
-                    htmlFor="companyName"
-                    className="font-regular text-xl"
-                  >
+                  <label htmlFor="companyName" className="font-regular text-xl">
                     Conpany Name <span className="text-red-900">*</span>
                   </label>
                   <input
@@ -491,7 +470,7 @@ export default function Configurator() {
               <label
                 htmlFor="radio"
                 className={cn(
-                  "appearance-none w-6 h-6 bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)] rounded-md hover:border-blue-800 hover:bg-blue-800 focus:outline-none cursor-pointer",
+                  "appearance-none w-6 h-6 bg-[rgba(50,119,222,0.08)] flex-shrink-0 text-white border border-[rgba(50,119,222,0.16)] rounded-md hover:border-blue-800 hover:bg-blue-800 focus:outline-none cursor-pointer",
                   agree && "bg-blue-800"
                 )}
               >

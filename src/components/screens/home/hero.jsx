@@ -45,9 +45,9 @@ const HeroSection = () => {
 
               <Link
                 href="#contact"
-                className="group relative py-3 px-6 w-[256px] text-lg font-medium bg-[#3276DE05] text-[#F0F7FE] rounded-full flex items-center hover:bg-[#05142D] transition uppercase"
+                className="group relative py-3 px-6 text-lg font-medium bg-[#3276DE05] text-[#F0F7FE] rounded-full flex items-center hover:bg-[#05142D] transition uppercase"
               >
-                SCALE YOUR TEAM
+                Build your software
                 <div className="relative w-6 h-6 overflow-hidden ml-6">
                   <HiOutlineArrowRight className="text-2xl absolute left-0 transition-transform duration-300 group-hover:translate-x-8  " />
 
