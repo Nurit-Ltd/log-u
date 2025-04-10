@@ -204,11 +204,13 @@ export const executives = [
     name: "Rui Talhadas",
     role: "CEO",
     image: "/man1.png",
+    meet_link: "https://calendar.app.google/Yyn7j8pQNyD43upJ9",
   },
   {
     name: "Paulo Silva",
     role: "COO",
     image: "/man2.png",
+    meet_link: "https://calendar.app.google/Hhsc7y3Jghb7smdQ7",
   },
 ];
 
