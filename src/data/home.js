@@ -4,18 +4,27 @@ export const services = [
     title: "Team Extension",
     description:
       "Headache-free tech. Outsource tasks to us for minimizing overhead, cost savings, and more time to focus on what truly matters: growth and innovation!",
+    image:
+      "/service1.png" ||
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc9APxkj0xClmrU3PpMZglHQkx446nQPG6lA&s",
   },
   {
     id: 2,
     title: "Team-as-a-Service",
     description:
       "Your dream team...as-a-service! Access a dynamic team for your project needs!",
+    image:
+      "/service2.png" ||
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc9APxkj0xClmrU3PpMZglHQkx446nQPG6lA&s",
   },
   {
     id: 3,
     title: "Turnkey Projects",
     description:
       "Tailored Tech Magic. Custom software solutions crafted for your needs!",
+    image:
+      "/service3.png" ||
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc9APxkj0xClmrU3PpMZglHQkx446nQPG6lA&s",
   },
 ];
 

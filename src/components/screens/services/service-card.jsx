@@ -19,14 +19,16 @@ const ServiceCard = () => {
             </p>
 
             <div className="mt-12 flex items-center">
-              <div
-                className="h-[90px] 2xl:h-[114px] w-full rounded-full relative overflow-hidden box-border border border-[#0B1F42] bg-[#030E21] group-hover:bg-[url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc9APxkj0xClmrU3PpMZglHQkx446nQPG6lA&s')] group-hover:border-transparent transition-all ease-in-out duration-1000 cursor-pointer"
-                style={{
-                  backgroundRepeat: "no-repeat",
-                  backgroundPosition: "center",
-                  backgroundSize: "cover",
-                }}
-              >
+              <div className="h-[90px] 2xl:h-[114px] w-full rounded-full relative bg-[#030E21] overflow-hidden box-border border border-[#0B1F42] group-hover:border-transparent transition-all ease-in-out duration-1000 cursor-pointer">
+                <div
+                  className="w-full h-full opacity-0 group-hover:opacity-100 transition-opacity duration-1000 ease-in-out"
+                  style={{
+                    backgroundImage: `url(${service.image})`,
+                    backgroundRepeat: "no-repeat",
+                    backgroundPosition: "center",
+                    backgroundSize: "cover",
+                  }}
+                />
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-1000 ease-in-out z-10">
                   <Link
                     href="#"
@@ -36,7 +38,9 @@ const ServiceCard = () => {
                   </Link>
                 </div>
                 <Link
-                  href={`/services/${service.title.toLowerCase().replace(/\s+/g, "-")}`}
+                  href={`/services/${service.title
+                    .toLowerCase()
+                    .replace(/\s+/g, "-")}`}
                   className="w-14 h-14 cursor-pointer flex items-center justify-center rounded-full border backdrop-blur-xl border-[#0B1F42] text-[#F0F7FE] absolute top-1/2 -translate-y-1/2 left-[5%] z-10 transition-all duration-1000 ease-in-out group-hover:animate-moveArrow group-hover:left-[95%] group-hover:-translate-x-full group-hover:border-transparent"
                 >
                   <ArrowRight />
