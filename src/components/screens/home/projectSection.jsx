@@ -66,11 +66,11 @@ const ProjectSection = () => {
                   <FaArrowLeft className="relative text-md mt-2 -right-4 group-hover:right-4 transition-all duration-300 ease-out" />
                 </div>
               </button>
-              <div className="w-9">
+              {/* <div className="w-9">
                 <span className="text-sm font-regular">
                   {currentSlide + 1} / {slides.length}
                 </span>
-              </div>
+              </div> */}
               <button onClick={nextSlide}>
                 <div className="group relative inline-flex items-center overflow-hidden">
                   <FaArrowRight className="mt-2 relative right-4 group-hover:-right-1 transition-all duration-300 ease-out" />
@@ -81,7 +81,7 @@ const ProjectSection = () => {
           </div>
         </div>
 
-        <div className="relative overflow-hidden rounded-xl mt-16">
+        <div className="relative overflow-hidden mt-12">
           <div className="absolute top-0 left-0 w-full h-[1px] bg-[rgba(240,247,254,0.08)]">
             <div
               className="h-1 bg-white transition-all duration-[100ms] text-[32px] max-lg:text-[24px] ease-linear"
