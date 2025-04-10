@@ -25,7 +25,7 @@ const TechnologiesSection = () => {
         </div>
         <div className="lg:w-[65%] xl:w-1/2 w-full">
           <div className="flex w-full flex-col">
-            <div className="flex max-[553px]:overflow-x-auto hide-scrollbar max-[553px]:whitespace-nowrap gap-x-4 lg:gap-8 w-full border-b-2 border-[#0B1F3F] mb-12 relative max-[553px]:scrollbar-hide overflow-y-visible">
+            <div className="flex max-[535px]:overflow-x-auto max-[553px]:whitespace-nowrap gap-x-4 lg:gap-8 w-full border-b-2 border-[#0B1F3F] mb-12 relative max-[553px]:scrollbar-hide overflow-y-visible">
               {categories.map((category) => (
                 <button
                   key={category.id}
@@ -54,10 +54,10 @@ const TechnologiesSection = () => {
             </div>
 
             {/* Technologies logos */}
-            <div className="w-full overflow-x-auto hide-scrollbar">
+            <div className="w-full">
               {activeCategory === "backend" && (
-                <div className="flex items-center gap-5 2xl:gap-8 min-w-max">
-                  <div className="w-[100px] 2xl:w-[120px] object-center">
+                <div className="grid grid-cols-3 items-center md:grid-cols-4 lg:grid-cols-5 gap-5 2xl:gap-8 w-full">
+                  <div className="w-[100px] 2xl:w-[120px] justify-self-center">
                     <Image
                       src={Nodejs}
                       alt="Node.js"
@@ -65,7 +65,7 @@ const TechnologiesSection = () => {
                       className="object-contain"
                     />
                   </div>
-                  <div className="w-[100px] 2xl:w-[120px]">
+                  <div className="w-[100px] 2xl:w-[120px] justify-self-center">
                     <Image
                       src={python}
                       alt="Python"
@@ -73,7 +73,7 @@ const TechnologiesSection = () => {
                       className="object-contain"
                     />
                   </div>
-                  <div className="w-[100px] 2xl:w-[120px]">
+                  <div className="w-[100px] 2xl:w-[120px] justify-self-center">
                     <Image
                       src={java}
                       alt="Java"
@@ -81,7 +81,7 @@ const TechnologiesSection = () => {
                       className="object-contain"
                     />
                   </div>
-                  <div className="w-[100px] 2xl:w-[120px]">
+                  <div className="w-[100px] 2xl:w-[120px] justify-self-center">
                     <Image
                       src={dotnet}
                       alt=".NET"
@@ -89,7 +89,7 @@ const TechnologiesSection = () => {
                       className="object-contain"
                     />
                   </div>
-                  <div className="w-[100px] 2xl:w-[120px]">
+                  <div className="w-[100px] 2xl:w-[120px] justify-self-center">
                     <Image
                       src={golang}
                       alt="Golang"

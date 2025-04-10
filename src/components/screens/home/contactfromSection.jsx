@@ -466,7 +466,7 @@ export default function Configurator() {
           )}
         >
           {currentStep == 5 && (
-            <div className="flex items-center text-base gap-x-3 sm:w-[360px] lg:w-full w-1/2 ">
+            <div className="flex items-start gap-1 sm:w-[360px] w-[320px] lg:w-1/2 max-lg:mx-auto">
               <label
                 htmlFor="radio"
                 className={cn(
@@ -514,12 +514,12 @@ export default function Configurator() {
               <p
                 role="button"
                 onClick={() => setAgree((prev) => !prev)}
-                className="font-regular text-[14px]"
+                className="font-regular text-[14px] max-sm:text-[12px] whitespace-nowrap"
               >
                 You agree to our friendly{" "}
                 <Link
                   href="/privacy-policy"
-                  className="text-blue-500 underline text-[18px] font-medium"
+                  className="text-blue-500 underline text-[14px] max-sm:text-[12px] font-medium"
                 >
                   privacy policy
                 </Link>{" "}
@@ -527,7 +527,12 @@ export default function Configurator() {
             </div>
           )}
 
-          <div className="flex justify-end my-3 lg:w-full w-1/2">
+          <div
+            className={cn(
+              "flex justify-end my-3 w-full",
+              currentStep === 5 && "sm:w-[360px] max-lg:justify-between"
+            )}
+          >
             {currentStep > 1 && (
               <button
                 onClick={handlePrev}
