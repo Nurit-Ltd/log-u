@@ -37,7 +37,7 @@ export default function InnovationSection() {
               strong <strong className="text-white">ethical core</strong>,
               creating a workplace where both our team and our clients thrive.
             </p>
-            <div className="flex items-center lg:ml-44 justify-center xl:justify-start gap-4 mt-4 px-4">
+            <div className="flex items-center lg:ml-44 justify-center xl:justify-start mt-4 px-4">
               <button
                 onClick={prevSlide}
                 className="p-3 rounded-full bg-gray-950"
@@ -47,9 +47,9 @@ export default function InnovationSection() {
                   <FaArrowLeft className="relative text-md mt-2 -right-4 group-hover:right-2 transition-all duration-300 ease-out" />
                 </div>
               </button>
-              <span className="text-gray-400 text-nowrap">
+              {/*   <span className="text-gray-400 text-nowrap">
                 {index + 1} / {testimonials.length}
-              </span>
+              </span> */}
               <button
                 onClick={nextSlide}
                 className="p-3 rounded-full bg-gray-950"
@@ -83,12 +83,12 @@ export default function InnovationSection() {
                           className="object-cover"
                         />
                       </div>
-                      <h4 className="text-lg font-semibold mt-1">
+                      <h4 className="text-lg xl:text-3xl font-semibold mt-4">
                         {testimonial.name}
                       </h4>
-                      <p className="text-sm text-gray-400">
+                      {/*  <p className="text-sm text-gray-400">
                         {testimonial.role}
-                      </p>
+                      </p> */}
                     </div>
                   </div>
                   <div className="">
