@@ -188,15 +188,6 @@ export const testimonials = [
       "Throughout my journey at Log-U, I have been dedicated to developing innovative solutions, actively contributing to the company’s growth. This process has been crucial for my professional development, and it is incredibly rewarding to see my own progress aligned with Log-U’s success.",
     ],
   },
-  {
-    name: "Susana",
-    role: "Executive",
-    image: "/testimonial-1.png",
-    text: [
-      "As a Business Analyst at Log-U, I am assigned to a highly significant project for a prestigious client in Portugal. The project itself is particularly challenging, given the complexity of both the tasks and the client’s requirements.",
-      "From the very beginning, I have felt strong support and a warm welcome from the entire Log-U team, who consistently make an effort to track my expectations and celebrate my achievements as the project progresses.",
-    ],
-  },
 ];
 
 export const executives = [
@@ -204,11 +195,13 @@ export const executives = [
     name: "Rui Talhadas",
     role: "CEO",
     image: "/man1.png",
+    meet_link: "https://calendar.app.google/Yyn7j8pQNyD43upJ9",
   },
   {
     name: "Paulo Silva",
     role: "COO",
     image: "/man2.png",
+    meet_link: "https://calendar.app.google/Hhsc7y3Jghb7smdQ7",
   },
 ];
 
