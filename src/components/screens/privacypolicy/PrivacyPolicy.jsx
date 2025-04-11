@@ -180,7 +180,10 @@ const PrivacyPolicy = () => {
         </div>
       </div>
       <div className="absolute top-[0px] left-0">
-        <img src="/round-blur-big.svg" alt="round-blur-big" />
+        <img
+          src="/round-blur-big.svg"
+          alt="round-blur-big"
+        />
       </div>
     </section>
   );
