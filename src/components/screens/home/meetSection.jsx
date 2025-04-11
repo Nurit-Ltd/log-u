@@ -10,9 +10,9 @@ export default function MeetSection() {
       <div className="relative">
         <div className="container_fluid">
           <div className="w-full px-6 py-12 lg:py-16 lg:px-16 bg-cover overflow-hidden bg-[url('/meet-banner.jpg')] lg:rounded-[96px] rounded-[48px] z-30">
-            <div className="relative z-10 flex flex-col xl:flex-row lg:items-center gap-8 lg:max-2xl:gap-16">
-              <div className="xl:w-1/2 space-y-6 lg:space-y-12">
-                <h2 className="text-[40px] xl:text-[64px] leading-[100%] text-[#F0F7FE]">
+            <div className="relative z-10 flex flex-col xl:flex-row lg:items-center gap-8 2xl:gap-16">
+              <div className="2xl:w-1/2 space-y-6 lg:space-y-12">
+                <h2 className="text-[40px] 2xl:text-[64px] leading-[100%] text-[#F0F7FE]">
                   Let's Meet Tomorrow
                 </h2>
                 <p className="text-xl lg:text-2xl leading-[140%] text-[#F0F7FEB8] max-w-[736px]">
@@ -21,11 +21,11 @@ export default function MeetSection() {
                   is by meeting with them in person.
                 </p>
               </div>
-              <div className="xl:w-1/2 w-full mx-auto  flex flex-col lg:flex-row gap-6 lg:justify-end">
+              <div className="2xl:w-1/2 w-full mx-auto  flex flex-col lg:flex-row gap-6 lg:justify-end">
                 {executives.map((exec, index) => (
                   <div
                     key={index}
-                    className="bg-white bg-opacity-10 backdrop-blur-lg p-[32px]  rounded-[32px] text-start flex flex-col items-start max-xl:justify-center lg:w-[50%] xl:w-[360px] w-full  "
+                    className="bg-white bg-opacity-10 backdrop-blur-lg p-6 2xl:p-8  rounded-[32px] text-start flex flex-col items-start max-xl:justify-center w-full 2xl:w-[360px]"
                   >
                     <Image
                       src={exec.image}
@@ -43,12 +43,12 @@ export default function MeetSection() {
                     <Link
                       href={exec?.meet_link}
                       target="_blank"
-                      className="group mt-8 lg:mt-[70px] w-full h-[56px] py-1 px-2 lg:px-4 lg:py-2 bg-white text-gray-800 font-regular rounded-full flex items-center justify-center hover:bg-transparent hover:text-white border border-transparent hover:border-white hover:duration-500"
+                      className="group mt-8 lg:mt-[70px] text-sm lg:text-base w-full h-[56px] py-1 px-2 lg:px-4 lg:py-2 bg-white text-gray-800 rounded-full inline-flex items-center justify-center hover:bg-transparent hover:text-white border border-transparent hover:border-white hover:duration-500"
                     >
-                      REQUEST A MEETING
-                      <div className="group ml-1 -mt-2 relative inline-flex items-center overflow-hidden">
-                        <FaArrowRight className="relative text-md mt-2 left-2 group-hover:left-8 transition-all duration-300 ease-out" />
-                        <FaArrowRight className="relative text-md mt-2 -left-8 group-hover:-left-2 transition-all duration-300 ease-out" />
+                      <span>REQUEST A MEETING</span>
+                      <div className="group ml-1 relative inline-flex items-center overflow-hidden">
+                        <FaArrowRight className="relative text-md left-2 group-hover:left-8 transition-all duration-300 ease-out" />
+                        <FaArrowRight className="relative text-md  -left-8 group-hover:-left-2 transition-all duration-300 ease-out" />
                       </div>
                     </Link>
                   </div>
