@@ -123,9 +123,14 @@ const ProjectSection = () => {
                 slides[currentSlide]?.impact.length > 0 && (
                   <div className="pt-4 font-normal lg:text-xl text-lg text-[#F0F7FEB8]">
                     <span className="font-bold text-[#F0F7FE]">Impact:</span>
-                    <ul className="list-disc list-inside text-[#F0F7FEB8] space-y-1 mt-2">
+                    <ul className="list-disc list-outside text-[#F0F7FEB8] space-y-1 mt-2">
                       {slides[currentSlide]?.impact.map((item, index) => (
-                        <li key={index}>{item}</li>
+                        <li
+                          className="ml-4"
+                          key={index}
+                        >
+                          {item}
+                        </li>
                       ))}
                     </ul>
                   </div>
