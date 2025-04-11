@@ -67,8 +67,8 @@ const HeroSection = () => {
                 className=" object-contain ml-auto xl:w-[85%] 2xl:w-full "
               />
             </div>
-            <div className="bg-primary w-44 h-44 absolute top-0 left-0 lg:animate-moveBlurCircle1 rounded-full blur-[150px]  lg:blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
-            <div className="bg-secondary w-44 h-44 absolute bottom-0 right-0 lg:animate-moveBlurCircle2 lg:rounded-full blur-[64px]  lg:blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
+            <div className="bg-primary w-44 h-44 absolute top-0 left-0 animate-moveBlurCircle1 rounded-full blur-[120px]  lg:blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
+            <div className="bg-secondary w-44 h-44 absolute bottom-0 right-0 animate-moveBlurCircle2 rounded-full blur-[90px]  lg:blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />
           </div>
         </div>
       </div>
