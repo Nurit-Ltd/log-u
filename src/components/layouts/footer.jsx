@@ -8,12 +8,15 @@ export default function Footer() {
       <footer>
         <div className="container_fluid">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-16 lg:gap-1 lg:mt-16 mb-12">
-            <div>
+            <Link
+              href="/"
+              className="block"
+            >
               <img
                 src="/footer-logo.svg"
                 alt="footer-logo"
               />
-            </div>
+            </Link>
 
             <div className="flex gap-4 lg:gap-5 w-full lg:w-[540px] justify-between">
               <div className="space-y-4">
