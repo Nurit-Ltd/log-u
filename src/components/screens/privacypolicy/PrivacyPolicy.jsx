@@ -38,7 +38,7 @@ const PrivacyPolicy = () => {
             <p className="text-base lg:text-xl font-bold text-[#F0F7FE] leading-[140%] mt-6 lg:mt-8">
               Personal Information
             </p>
-            <ul className="privacyPtag space-y-2 list-disc list-inside pl-3">
+            <ul className="privacyPtag space-y-2 list-disc list-outside ml-8">
               <li>
                 Contact Information: Your name, email address, phone number, and
                 other contact details.
@@ -51,7 +51,7 @@ const PrivacyPolicy = () => {
 
             {/* Usage Data */}
             <h3 className="privacyPtag py-1">Usage Data</h3>
-            <ul className="privacyPtag list-disc list-inside space-y-2 pl-3">
+            <ul className="privacyPtag list-disc list-outside space-y-2 ml-8">
               <li>
                 Analytics Data: Information about your use of our website,
                 collected via Google Analytics and similar tracking tools.
@@ -72,7 +72,7 @@ const PrivacyPolicy = () => {
               use include:
             </p>
 
-            <ul className="privacyPtag list-disc list-inside space-y-2 mt-8 pl-3">
+            <ul className="privacyPtag list-disc list-outside space-y-2 mt-8 ml-8">
               <li>
                 Cookies: Small files stored on your device. You can instruct
                 your browser to refuse all cookies or to indicate when a cookie
@@ -92,7 +92,7 @@ const PrivacyPolicy = () => {
             <p className="privacyPtag mt-6 lg:mt-8">
               We use the information we collect in the following ways:
             </p>
-            <ul className="privacyPtag space-y-2 list-disc list-inside pl-3">
+            <ul className="privacyPtag space-y-2 list-disc list-outside ml-8">
               <li>
                 To provide and maintain our services, including monitoring
                 usage.
@@ -117,7 +117,7 @@ const PrivacyPolicy = () => {
               We may share your information with third parties only as described
               in this Privacy Policy, including:
             </p>
-            <ul className="privacyPtag space-y-2 list-disc list-inside pl-3">
+            <ul className="privacyPtag space-y-2 list-disc list-outside ml-8">
               <li>
                 Service Providers: Third-party providers that assist in
                 analytics, advertising, and hosting services.
@@ -136,7 +136,7 @@ const PrivacyPolicy = () => {
               We use third-party services to enhance our website's
               functionality, including:
             </p>
-            <ul className="privacyPtag space-y-2 list-disc list-inside pl-3">
+            <ul className="privacyPtag space-y-2 list-disc list-outside ml-8">
               <li>Google Analytics: For website traffic analysis.</li>
               <li>
                 Facebook Pixel: For tracking conversions and user
@@ -158,7 +158,7 @@ const PrivacyPolicy = () => {
               Depending on your location, you may have the following rights
               regarding your personal information:
             </p>
-            <ul className="privacyPtag space-y-2 list-disc list-inside pl-3">
+            <ul className="privacyPtag space-y-2 list-disc list-outside ml-8">
               <li>
                 Right to Access: You have the right to request copies of your
                 personal data.
