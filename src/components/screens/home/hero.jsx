@@ -6,11 +6,11 @@ import { HiOutlineArrowRight } from "react-icons/hi2";
 
 const HeroSection = () => {
   return (
-    <section className="py-12 2xl:py-24 relative">
+    <section className="py-6 2xl:py-16 relative">
       <div className="container_fluid">
         <div className="flex lg:flex-row flex-col items-center justify-start gap-16">
           <div className="text-white xl:w-1/2 2xl:w-2/3">
-            <h1 className="text-[46px] sm:text-[56px] 2xl:text-[80px] font-normal leading-[100%] w-full lg:max-w-[822px]">
+            <h1 className="text-[46px]  2xl:text-[80px] font-normal leading-[100%] w-full lg:max-w-[822px]">
               From Vision to Reality
               <br className="max-xl:hidden" />
               <strong className="gradient-text font-normal">
@@ -30,10 +30,10 @@ const HeroSection = () => {
             </p>
 
             {/* button part */}
-            <div className="mt-8 flex flex-col sm:flex-row gap-4 ">
+            <div className="mt-8 inline-flex flex-col sm:flex-row gap-4 ">
               <Link
                 href="#contact"
-                className="group relative py-3 px-6 text-lg min-[950px]:text-[13px] max-md:w-[256px] min-[1056px]:text-sm min-[1353px]:text-lg font-medium bg-[#F0F7FE] hover:bg-[#030E21] hover:text-[#F0F7FE] text-[#030E21] border hover:border-[#F0F7FE] rounded-full flex items-center justify-between gap-4 transition ease-in-out duration-300 uppercase"
+                className="group relative py-3 px-6 text-lg min-[950px]:text-[13px] max-md:w-[256px] min-[1056px]:text-sm min-[1353px]:text-lg font-medium bg-[#F0F7FE] hover:bg-[#030E21] hover:text-[#F0F7FE] text-[#030E21] border hover:border-[#F0F7FE] rounded-full inline-flex items-center justify-between gap-4 transition ease-in-out duration-300 uppercase"
               >
                 SCALE YOUR TEAM
                 <div className="relative w-6 h-6 overflow-hidden">
@@ -45,7 +45,7 @@ const HeroSection = () => {
 
               <Link
                 href="#contact"
-                className="group relative py-3 px-6 min-[950px]:text-[13px] text-lg min-[1056px]:text-sm min-[1353px]:text-lg font-medium bg-[#3276DE05] text-[#F0F7FE] rounded-full flex items-center hover:bg-[#05142D] transition uppercase"
+                className="group relative py-3 px-6 min-[950px]:text-[13px] text-lg min-[1056px]:text-sm min-[1353px]:text-lg font-medium bg-[#3276DE05] text-[#F0F7FE] rounded-full inline-flex items-center hover:bg-[#05142D] transition uppercase"
               >
                 Build your tech
                 <div className="relative w-6 h-6 overflow-hidden ml-6">
@@ -64,7 +64,7 @@ const HeroSection = () => {
                 alt="banner-logo"
                 width={677}
                 height={683}
-                className=" object-contain"
+                className=" object-contain ml-auto xl:w-[85%] 2xl:w-full "
               />
             </div>
             <div className="bg-primary w-44 h-44 absolute top-0 left-0 lg:animate-moveBlurCircle1 rounded-full blur-[150px]  lg:blur-[96px] transition-all duration-1000 -z-[1] lg:z-0" />

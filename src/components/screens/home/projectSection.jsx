@@ -38,7 +38,7 @@ const ProjectSection = () => {
   };
 
   return (
-    <section className="bg-gradient-to-r from-[#1F3A6E] to-[#3276DE] text-white  space-y-4 relative py-12 xl:py-24">
+    <section className="bg-gradient-to-r from-[#1F3A6E] to-[#3276DE] text-white  space-y-4 relative py-12 xl:pt-24">
       <div className="container_fluid">
         <div className="flex lg:items-center lg:justify-between lg:flex-row flex-col">
           <div className="lg:w-1/2 w-full ">
@@ -50,11 +50,9 @@ const ProjectSection = () => {
                 Proven Expertise, Real Impact
               </h1>
               <p className="text-[#F0F7FEB8] font-regular font-seravek max-w-2xl">
-                At Log-U, we have a track record of delivering high-quality
-                software solutions for businesses across industries. From
-                fintech to healthcare, our expertise spans a variety of domains,
-                helping companies innovate, scale, and stay ahead in a
-                competitive landscape.
+                At Log-U, we deliver high-quality software solutions across
+                industries—from fintech to healthcare—helping businesses
+                innovate, scale, and stay competitive.
               </p>
             </div>
           </div>
@@ -87,7 +85,7 @@ const ProjectSection = () => {
           </div>
         </div>
 
-        <div className="relative overflow-hidden mt-8">
+        <div className="relative overflow-hidden mt-8 min-h-[620px]">
           <div className="absolute top-0 left-0 w-full h-[1px] bg-[rgba(240,247,254,0.08)]">
             <div
               className="h-1 bg-white transition-all duration-[100ms] text-[32px] max-lg:text-[24px] ease-linear"
