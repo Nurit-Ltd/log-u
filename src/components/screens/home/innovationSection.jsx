@@ -17,7 +17,7 @@ export default function InnovationSection() {
             <h2 className="text-[40px] lg:text-[32px] min-[1480px]:text-5xl font-regular mt-3">
               Log-U: Excellence, Integrity & Innovation
             </h2>
-            <p className="mt-4 text-gray-400 xl:text-lg">
+            <p className="mt-6 text-gray-400 xl:text-lg 2xl:text-xl">
               At <strong className="text-white">Log-U</strong>, our culture is
               built on a foundation of{" "}
               <strong className="text-white">
