@@ -30,7 +30,7 @@ export const services = [
 
 export const slides = [
   {
-    image: "/projects-1.png",
+    image: "/projects/projects-1.webp",
     title: "Sword Health",
     location: "United States, Portugal",
     headline: "Revolutionizing digital healthcare",
@@ -50,7 +50,7 @@ export const slides = [
     ],
   },
   {
-    image: "/projects-2.png",
+    image: "/projects/projects-2.webp",
     title: "Emerson",
     location: "United States/United Kingdom",
     headline: "Global automation solutions",
@@ -63,7 +63,7 @@ export const slides = [
     technologies: ["Typescript", "Node js", "React", "AWS"],
   },
   {
-    image: "/projects-2.png",
+    image: "/projects/projects-3.webp",
     title: "Emerson",
     location: "United Kingdom/Romania",
     headline: "Global automation solutions",
@@ -76,7 +76,7 @@ export const slides = [
     technologies: ["Python", "SamModbus", "Pycharm", "Plotly"],
   },
   {
-    image: "/projects-2.png",
+    image: "/projects/projects-4.webp",
     title: "IONOS",
     location: "Germany/Belgium",
     headline: "Scalable Cloud Infrastructure & DevOps Automation",
@@ -89,7 +89,7 @@ export const slides = [
     technologies: ["Kubernetes", "Terraform", "Rancher", "ArgoCD"],
   },
   {
-    image: "/projects-2.png",
+    image: "/projects/projects-5.webp",
     title: "European Commission",
     location: "Belgium",
     headline: "Cloud Data Sharing Platform",
@@ -109,7 +109,7 @@ export const slides = [
     ],
   },
   {
-    image: "/projects-2.png",
+    image: "/projects/projects-6.webp",
     title: "Banco de Portugal",
     location: "Portugal",
     headline: "Portugal’s Central Bank",
@@ -119,7 +119,7 @@ export const slides = [
     technologies: ["SQL"],
   },
   {
-    image: "/projects-2.png",
+    image: "/projects/projects-7.webp",
     title: "AMA",
     location: "Portugal",
     headline: "Government digital services",
