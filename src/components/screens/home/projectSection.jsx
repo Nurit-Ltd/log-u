@@ -38,14 +38,14 @@ const ProjectSection = () => {
   };
 
   return (
-    <section className="bg-gradient-to-r from-[#1F3A6E] to-[#3276DE] text-white py-[100px] md:py-[128px] space-y-8 relative">
+    <section className="bg-gradient-to-r from-[#1F3A6E] to-[#3276DE] text-white py-[100px] md:py-[40px] space-y-4 relative">
       <div className="container_fluid">
         <div className="flex lg:items-center lg:justify-between lg:flex-row flex-col">
           <div className="lg:w-1/2 w-full ">
-            <h3 className="text-[16px] font-medium font-seravek text-[#F0F7FE] bg-blue-900 inline-block mb-6 px-3 rounded-full">
+            <h3 className="text-[16px] font-medium font-seravek text-[#F0F7FE] bg-blue-900 inline-block mb-3 px-3 rounded-full">
               Past Projects
             </h3>
-            <div className="space-y-4">
+            <div className="space-y-2">
               <h1 className="text-[40px] md:text-5xl font-regular font-seravek text-[#F0F7FE]">
                 Proven Expertise, Real Impact
               </h1>
@@ -81,23 +81,23 @@ const ProjectSection = () => {
           </div>
         </div>
 
-        <div className="relative overflow-hidden mt-12">
+        <div className="relative overflow-hidden mt-8">
           <div className="absolute top-0 left-0 w-full h-[1px] bg-[rgba(240,247,254,0.08)]">
             <div
               className="h-1 bg-white transition-all duration-[100ms] text-[32px] max-lg:text-[24px] ease-linear"
               style={{ width: `${progress}%` }}
             ></div>
           </div>
-          <div className="grid lg:grid-cols-2  font-extralight gap-8 pt-8">
-            <div className="relative">
+          <div className="grid lg:grid-cols-2 font-extralight gap-8 pt-8">
+            <div className="relative w-full h-full lg:h-[500px] max-lg:h-[550px] rounded-xl overflow-hidden bg-cover bg-center flex-shrink-0">
               <img
                 src={slides[currentSlide]?.image}
                 alt="Project Image"
-                className="w-full max-h-[600px] h-full object-cover rounded-xl"
+                className="w-full h-full object-cover"
               />
             </div>
-            <div className="space-y-8">
-              <div className="flex items-center lg:gap-12 gap-4 text-gray-300 pb-6 border-b-[1px] border-b-[rgba(240,247,254,0.08)]">
+            <div className="space-y-1">
+              <div className="flex items-center lg:gap-12 gap-4 text-gray-300 pb-4 border-b-[1px] border-b-[rgba(240,247,254,0.08)]">
                 <span className="font-normal text-2xl lg:text-[32px] text-[#F0F7FE]">
                   {slides[currentSlide]?.title}
                 </span>
@@ -117,7 +117,7 @@ const ProjectSection = () => {
               </p>
               {slides[currentSlide].impact &&
                 slides[currentSlide]?.impact.length > 0 && (
-                  <div className="pt-5 font-normal lg:text-xl text-lg text-[#F0F7FEB8]">
+                  <div className="pt-4 font-normal lg:text-xl text-lg text-[#F0F7FEB8]">
                     <span className="font-bold text-[#F0F7FE]">Impact:</span>
                     <ul className="list-disc list-inside text-[#F0F7FEB8] space-y-1 mt-2">
                       {slides[currentSlide]?.impact.map((item, index) => (
