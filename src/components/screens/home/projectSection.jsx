@@ -38,11 +38,11 @@ const ProjectSection = () => {
   };
 
   return (
-    <section className="bg-gradient-to-r from-[#1F3A6E] to-[#3276DE] text-white py-[100px] md:py-[40px] space-y-4 relative">
+    <section className="bg-gradient-to-r from-[#1F3A6E] to-[#3276DE] text-white  space-y-4 relative py-12 xl:py-24">
       <div className="container_fluid">
         <div className="flex lg:items-center lg:justify-between lg:flex-row flex-col">
           <div className="lg:w-1/2 w-full ">
-            <h3 className="text-[16px] font-medium font-seravek text-[#F0F7FE] bg-blue-900 inline-block mb-3 px-3 rounded-full">
+            <h3 className=" font-medium font-seravek text-[#F0F7FE] bg-[#3276DE14] inline-block mb-3 py-2 px-5 rounded-full">
               Past Projects
             </h3>
             <div className="space-y-2">
