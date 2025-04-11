@@ -60,10 +60,13 @@ const ProjectSection = () => {
           </div>
           <div className="w-fit relative mt-4">
             <div className="flex items-center justify-center space-x-4 text-white font-seravek">
-              <button onClick={prevSlide}>
+              <button
+                onClick={prevSlide}
+                className="rounded-full p-2 bg-primary/75 border border-blue-500"
+              >
                 <div className="group relative inline-flex items-center overflow-hidden">
-                  <FaArrowLeft className="relative text-md mt-2 -right-1 group-hover:right-5 transition-all duration-300 ease-out" />
-                  <FaArrowLeft className="relative text-md mt-2 -right-4 group-hover:right-4 transition-all duration-300 ease-out" />
+                  <FaArrowLeft className="mt-2 relative right-4 group-hover:-right-2 transition-all duration-300 ease-out" />
+                  <FaArrowLeft className="mt-2 relative right-2 group-hover:-right-4 transition-all duration-300 ease-out" />
                 </div>
               </button>
               {/* <div className="w-9">
@@ -71,10 +74,13 @@ const ProjectSection = () => {
                   {currentSlide + 1} / {slides.length}
                 </span>
               </div> */}
-              <button onClick={nextSlide}>
-                <div className="group relative inline-flex items-center overflow-hidden">
-                  <FaArrowRight className="mt-2 relative right-4 group-hover:-right-1 transition-all duration-300 ease-out" />
-                  <FaArrowRight className="mt-2 relative right-4 group-hover:-right-4 transition-all duration-300 ease-out" />
+              <button
+                onClick={nextSlide}
+                className="rounded-full p-2 bg-primary/75 border border-blue-500 "
+              >
+                <div className="group relative  inline-flex items-center overflow-hidden">
+                  <FaArrowRight className="mt-2 relative right-4 group-hover:-right-2 transition-all duration-300 ease-out" />
+                  <FaArrowRight className="mt-2 relative right-2 group-hover:-right-4 transition-all duration-300 ease-out" />
                 </div>
               </button>
             </div>
