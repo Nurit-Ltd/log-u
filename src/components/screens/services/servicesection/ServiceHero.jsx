@@ -1,11 +1,11 @@
-import Button from "@/components/commoneComponent/Button";
+import GradientBadge from "@/components/ui/gradient-badge";
 
 const ServiceHero = () => {
   return (
     <section className="h-[840px] md:h-[calc(100vh-88px)] flex items-center justify-center relative">
       <div className="space-y-4 lg:space-y-6 px-4 lg:px-0 relative z-30">
         <div className="flex items-center justify-center">
-          <Button>Team Extension</Button>
+          <GradientBadge>Team Extension</GradientBadge>
         </div>
         <div className="max-w-[480px] lg:max-w-[520px] xl:max-w-[822px] mx-auto space-y-8 lg:space-y-12">
           <h2 className="text-xs-custom text-[48px] xl:text-[60px] 2xl:text-[80px] font-normal  leading-[100%] text-[#F0F7FE] text-center">

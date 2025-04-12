@@ -1,5 +1,5 @@
 "use client";
-import Button from "@/components/commoneComponent/Button";
+import GradientBadge from "@/components/ui/gradient-badge";
 import { countryData, steps, techOptions } from "@/data/home";
 import { cn } from "@/lib/utils";
 import { motion } from "framer-motion";
@@ -93,7 +93,7 @@ export default function Configurator() {
       className="py-20"
     >
       <div className="container_fluid text-center">
-        <Button>Contact</Button>
+        <GradientBadge>Contact</GradientBadge>
         <h1 className="text-[40px] md:text-5xl font-regular text-center my-6">
           Hi there! Use our configurator & start{" "}
           <br className="max-lg:hidden" /> building.
