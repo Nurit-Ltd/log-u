@@ -1,14 +1,9 @@
 "use client";
 
-import { categories } from "@/data/home";
+import { categories, technologiesLogo } from "@/data/home";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 import { useState } from "react";
-import dotnet from "../../../../public/asp.net.png";
-import golang from "../../../../public/golang.png";
-import java from "../../../../public/java.png";
-import Nodejs from "../../../../public/Nodejs.png";
-import python from "../../../../public/python.png";
 
 // Technology category tabs
 
@@ -55,71 +50,22 @@ const TechnologiesSection = () => {
 
             {/* Technologies logos */}
             <div className="w-full">
-              {activeCategory === "backend" && (
-                <div className="grid grid-cols-3 items-center md:grid-cols-4 lg:grid-cols-5 gap-5 2xl:gap-8 w-full">
-                  <div className="w-[100px] 2xl:w-[120px] justify-self-center">
+              <div className="grid grid-cols-3 items-center md:grid-cols-4 lg:grid-cols-5 gap-5 2xl:gap-8 w-full">
+                {technologiesLogo[activeCategory].map((item, index) => (
+                  <div
+                    key={index}
+                    className="w-24 h-16 2xl:w-28 2xl:h-16 justify-self-center"
+                  >
                     <Image
-                      src={Nodejs}
-                      alt="Node.js"
-                      height={70}
-                      className="object-contain"
-                    />
-                  </div>
-                  <div className="w-[100px] 2xl:w-[120px] justify-self-center">
-                    <Image
-                      src={python}
-                      alt="Python"
-                      height={70}
-                      className="object-contain"
-                    />
-                  </div>
-                  <div className="w-[100px] 2xl:w-[120px] justify-self-center">
-                    <Image
-                      src={java}
-                      alt="Java"
-                      height={70}
-                      className="object-contain"
-                    />
-                  </div>
-                  <div className="w-[100px] 2xl:w-[120px] justify-self-center">
-                    <Image
-                      src={dotnet}
-                      alt=".NET"
-                      height={70}
-                      className="object-contain"
-                    />
-                  </div>
-                  <div className="w-[100px] 2xl:w-[120px] justify-self-center">
-                    <Image
-                      src={golang}
-                      alt="Golang"
-                      height={70}
-                      className="object-contain"
-                    />
-                  </div>
-                </div>
-              )}
-              {activeCategory === "frontend" && (
-                <div className="flex gap-5 2xl:gap-8">
-                  <div className="w-[100px] 2xl:w-[120px]">
-                    <Image
-                      src={Nodejs}
-                      alt="Node.js"
-                      height={70}
-                      className="object-contain"
-                    />
-                  </div>
-                  <div className="w-[100px] 2xl:w-[120px]">
-                    <Image
-                      src={python}
-                      alt="Node.js"
+                      src={item?.logo || "/placeholder-image.png"}
+                      alt={item?.name || "Technology logo"}
                       width={120}
                       height={70}
-                      className="object-contain"
+                      className="object-contain w-full h-full"
                     />
                   </div>
-                </div>
-              )}
+                ))}
+              </div>
             </div>
           </div>
         </div>

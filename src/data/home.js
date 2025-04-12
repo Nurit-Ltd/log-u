@@ -266,3 +266,131 @@ export const countryData = [
     dialCode: "+49",
   },
 ];
+
+export const technologiesLogo = {
+  backend: [
+    {
+      id: 1,
+      name: "Node.js",
+      logo: "/service/nodejs.png",
+    },
+    {
+      id: 2,
+      name: "Python",
+      logo: "/service/python.png",
+    },
+    {
+      id: 3,
+      name: "Java",
+      logo: "/service/java.png",
+    },
+    {
+      id: 4,
+      name: ".NET",
+      logo: "/service/asp.net.png",
+    },
+    {
+      id: 5,
+      name: "Golang",
+      logo: "/service/golang.png",
+    },
+  ],
+  frontend: [
+    {
+      id: 1,
+      name: "React",
+      logo: "/service/react.png",
+    },
+    {
+      id: 2,
+      name: "Angular",
+      logo: "/service/angular.png",
+    },
+    {
+      id: 3,
+      name: "Vue.js",
+      logo: "/service/vue.png",
+    },
+    {
+      id: 4,
+      name: "Typescript",
+      logo: "/service/typescript.png",
+    },
+    {
+      id: 5,
+      name: "JavaScript",
+      logo: "/service/javascript.png",
+    },
+  ],
+  cloud: [
+    {
+      id: 1,
+      name: "AWS",
+      logo: "/service/aws.png",
+    },
+    {
+      id: 2,
+      name: "Azure",
+      logo: "/service/azure.png",
+    },
+    {
+      id: 3,
+      name: "Google Cloud",
+      logo: "/service/google-cloud.png",
+    },
+  ],
+  devops: [
+    {
+      id: 1,
+      name: "Kubernetes",
+      logo: "/service/kubernetes.png",
+    },
+    {
+      id: 2,
+      name: "Terraform",
+      logo: "/service/terraform.png",
+    },
+    {
+      id: 3,
+      name: "ArgoCD",
+      logo: "/service/argo.png",
+    },
+    {
+      id: 4,
+      name: "Ansible",
+      logo: "/service/ansible.png",
+    },
+    {
+      id: 5,
+      name: "Jenkins",
+      logo: "/service/jenkins.png",
+    },
+  ],
+  qa: [
+    {
+      id: 1,
+      name: "Selenium",
+      logo: "/service/selenium.png",
+    },
+    {
+      id: 2,
+      name: "Cucumber",
+      logo: "/service/cucumber.png",
+    },
+    {
+      id: 3,
+      name: "Cypress",
+      logo: "/service/cypress.png",
+    },
+    {
+      id: 4,
+      name: "SoapUI",
+      logo: "/service/soapUI.png",
+    },
+    {
+      id: 5,
+      name: "Postman",
+      logo: "/service/postman.png",
+    },
+  ],
+};
