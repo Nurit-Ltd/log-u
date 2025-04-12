@@ -3,12 +3,13 @@ import { navLinks } from "@/data/nav.links";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import Sidebar from "./sidebar";
 
 const Navbar = () => {
   const pathname = usePathname();
+  const router = useRouter();
   const [isVisible, setIsVisible] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
 
@@ -37,40 +38,67 @@ const Navbar = () => {
       >
         <div className="container_fluid flex items-center justify-between">
           <div>
-            <Link href="/" className="logo">
-              <Image src="/logo.svg" alt="logo" width={48} height={48} />
+            <Link
+              href="/"
+              className="logo"
+            >
+              <Image
+                src="/logo.svg"
+                alt="logo"
+                width={48}
+                height={48}
+              />
             </Link>
           </div>
           <ul className="hidden lg:flex items-center gap-4 xl:gap-8 uppercase relative">
             {navLinks.map((item, index) => (
               <li key={index}>
-                <Link
-                  href={item?.href}
-                  className={cn(
-                    "nav_links group",
-                    pathname === item.href ? "text-primary" : "text-foreground"
-                  )}
-                >
-                  <span className="link_label_wrapper">
-                    <span className="link_label">{item?.label}</span>
-                    <span className="link_label">{item?.label}</span>
-                  </span>
+                {item.subLinks ? (
+                  <button
+                    className={cn(
+                      "nav_links group uppercase",
+                      pathname === item.href
+                        ? "text-primary"
+                        : "text-foreground"
+                    )}
+                  >
+                    <span className="link_label_wrapper">
+                      <span className="link_label">{item?.label}</span>
+                      <span className="link_label">{item?.label}</span>
+                    </span>
 
-                  {item.subLinks && (
-                    <ul className="hidden absolute bottom-0 translate-y-full group-hover:block z-10 mt-2 bg-background shadow-md rounded-md min-w-40 transition-all duration-500 ease-in-out">
+                    <ul className="hidden absolute bottom-0 translate-y-full group-hover:block z-10 mt-2 bg-background/90 shadow-md rounded-md min-w-40 transition-all duration-500 ease-in-out border border-primary/60">
                       {item.subLinks.map((subLink, idx) => (
-                        <li key={idx} className="hover:bg-accent">
+                        <li
+                          key={idx}
+                          className="hover:bg-accent"
+                        >
                           <Link
-                            href={subLink.href || "#"}
-                            className="py-2 px-4"
+                            href={subLink?.href}
+                            className="py-2 px-4 hover:text-primary hover:bg-background capitalize block w-full text-left transition-all duration-300 ease-in-out"
                           >
                             {subLink.label || subLink}
                           </Link>
                         </li>
                       ))}
                     </ul>
-                  )}
-                </Link>
+                  </button>
+                ) : (
+                  <Link
+                    href={item?.href}
+                    className={cn(
+                      "nav_links group",
+                      pathname === item.href
+                        ? "text-primary"
+                        : "text-foreground"
+                    )}
+                  >
+                    <span className="link_label_wrapper">
+                      <span className="link_label">{item?.label}</span>
+                      <span className="link_label">{item?.label}</span>
+                    </span>
+                  </Link>
+                )}
               </li>
             ))}
           </ul>
