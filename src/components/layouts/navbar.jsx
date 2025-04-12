@@ -56,7 +56,7 @@ const Navbar = () => {
                 {item.subLinks ? (
                   <button
                     className={cn(
-                      "nav_links group uppercase",
+                      "nav_links group uppercase peer flex items-center gap-1",
                       pathname === item.href
                         ? "text-primary"
                         : "text-foreground"
@@ -66,8 +66,21 @@ const Navbar = () => {
                       <span className="link_label">{item?.label}</span>
                       <span className="link_label">{item?.label}</span>
                     </span>
+                    <svg
+                      className="w-4 h-4 transition-transform duration-200 group-hover:rotate-180"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M19 9l-7 7-7-7"
+                      />
+                    </svg>
 
-                    <ul className="hidden absolute bottom-0 translate-y-full group-hover:block z-10 mt-2 bg-background/90 shadow-md rounded-md min-w-40 transition-all duration-500 ease-in-out border border-primary/60">
+                    <ul className="hidden absolute bottom-0 translate-y-full peer-hover:block group-hover:block z-10 mt-2 bg-background/90 shadow-md rounded-md min-w-40 transition-all duration-500 ease-in-out border border-primary/60 overflow-hidden">
                       {item.subLinks.map((subLink, idx) => (
                         <li
                           key={idx}
