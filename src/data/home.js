@@ -272,125 +272,125 @@ export const technologiesLogo = {
     {
       id: 1,
       name: "Node.js",
-      logo: "/service/nodejs.png",
+      logo: "/service/nodejs.svg",
     },
     {
       id: 2,
       name: "Python",
-      logo: "/service/python.png",
+      logo: "/service/python.svg",
     },
     {
       id: 3,
       name: "Java",
-      logo: "/service/java.png",
+      logo: "/service/java.svg",
     },
     {
       id: 4,
       name: ".NET",
-      logo: "/service/asp.net.png",
+      logo: "/service/asp.net.svg",
     },
     {
       id: 5,
       name: "Golang",
-      logo: "/service/golang.png",
+      logo: "/service/golang.svg",
     },
   ],
   frontend: [
     {
       id: 1,
       name: "React",
-      logo: "/service/react.png",
+      logo: "/service/react.svg",
     },
     {
       id: 2,
       name: "Angular",
-      logo: "/service/angular.png",
+      logo: "/service/angular.svg",
     },
     {
       id: 3,
       name: "Vue.js",
-      logo: "/service/vue.png",
+      logo: "/service/vue.svg",
     },
     {
       id: 4,
       name: "Typescript",
-      logo: "/service/typescript.png",
+      logo: "/service/typescript.svg",
     },
     {
       id: 5,
       name: "JavaScript",
-      logo: "/service/javascript.png",
+      logo: "/service/javascript.svg",
     },
   ],
   cloud: [
     {
       id: 1,
       name: "AWS",
-      logo: "/service/aws.png",
+      logo: "/service/aws.svg",
     },
     {
       id: 2,
       name: "Azure",
-      logo: "/service/azure.png",
+      logo: "/service/azure.svg",
     },
     {
       id: 3,
       name: "Google Cloud",
-      logo: "/service/google-cloud.png",
+      logo: "/service/google-cloud.svg",
     },
   ],
   devops: [
     {
       id: 1,
       name: "Kubernetes",
-      logo: "/service/kubernetes.png",
+      logo: "/service/kubernetes.svg",
     },
     {
       id: 2,
       name: "Terraform",
-      logo: "/service/terraform.png",
+      logo: "/service/terraform.svg",
     },
     {
       id: 3,
       name: "ArgoCD",
-      logo: "/service/argo.png",
+      logo: "/service/argo.svg",
     },
     {
       id: 4,
       name: "Ansible",
-      logo: "/service/ansible.png",
+      logo: "/service/ansible.svg",
     },
     {
       id: 5,
       name: "Jenkins",
-      logo: "/service/jenkins.png",
+      logo: "/service/jenkins.svg",
     },
   ],
   qa: [
     {
       id: 1,
       name: "Selenium",
-      logo: "/service/selenium.png",
+      logo: "/service/selenium.svg",
     },
     {
       id: 2,
       name: "Cucumber",
-      logo: "/service/cucumber.png",
+      logo: "/service/cucumber.svg",
     },
     {
       id: 3,
       name: "Cypress",
-      logo: "/service/cypress.png",
+      logo: "/service/cypress.svg",
     },
     {
       id: 4,
       name: "SoapUI",
-      logo: "/service/soapUI.png",
+      logo: "/service/soapUI.svg",
     },
     {
       id: 5,
       name: "Postman",
-      logo: "/service/postman.png",
+      logo: "/service/postman.svg",
     },
   ],
 };
