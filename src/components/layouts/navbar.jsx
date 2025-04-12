@@ -37,33 +37,41 @@ const Navbar = () => {
       >
         <div className="container_fluid flex items-center justify-between">
           <div>
-            <Link
-              href="/"
-              className="logo"
-            >
-              <Image
-                src="/logo.svg"
-                alt="logo"
-                width={48}
-                height={48}
-              />
+            <Link href="/" className="logo">
+              <Image src="/logo.svg" alt="logo" width={48} height={48} />
             </Link>
           </div>
-          <ul className="hidden lg:flex items-center gap-4 xl:gap-8 uppercase">
-            {navLinks.map(({ href, label }) => (
-              <Link
-                key={href}
-                href={href}
-                className={cn(
-                  "nav_links",
-                  pathname === href ? "text-primary" : "text-foreground"
-                )}
-              >
-                <span className="link_label_wrapper">
-                  <span className="link_label">{label}</span>
-                  <span className="link_label">{label}</span>
-                </span>
-              </Link>
+          <ul className="hidden lg:flex items-center gap-4 xl:gap-8 uppercase relative">
+            {navLinks.map((item, index) => (
+              <li key={index}>
+                <Link
+                  href={item?.href}
+                  className={cn(
+                    "nav_links group",
+                    pathname === item.href ? "text-primary" : "text-foreground"
+                  )}
+                >
+                  <span className="link_label_wrapper">
+                    <span className="link_label">{item?.label}</span>
+                    <span className="link_label">{item?.label}</span>
+                  </span>
+
+                  {item.subLinks && (
+                    <ul className="hidden absolute bottom-0 translate-y-full group-hover:block z-10 mt-2 bg-background shadow-md rounded-md min-w-40 transition-all duration-500 ease-in-out">
+                      {item.subLinks.map((subLink, idx) => (
+                        <li key={idx} className="hover:bg-accent">
+                          <Link
+                            href={subLink.href || "#"}
+                            className="py-2 px-4"
+                          >
+                            {subLink.label || subLink}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </Link>
+              </li>
             ))}
           </ul>
 
