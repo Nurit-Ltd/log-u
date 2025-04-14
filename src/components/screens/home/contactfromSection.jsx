@@ -330,8 +330,7 @@ export default function Configurator() {
           {currentStep === 4 && (
             <>
               <p className="pb-5 text-2xl mt-12">
-                It was the option where you had to select how many members for
-                each technology.
+                How many Engineers do you need for each technology?
               </p>
               <div className="border-b pb-5 border-gray-800 flex max-lg:flex-wrap justify-center items-center gap-3 w-full mx-auto">
                 {additionalTech.map((tech) => (
