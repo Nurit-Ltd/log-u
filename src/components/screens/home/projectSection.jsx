@@ -93,7 +93,12 @@ const ProjectSection = () => {
             ></div>
           </div>
           <div className="grid lg:grid-cols-2 font-extralight gap-8 pt-8">
-            <div className="relative w-full h-full lg:h-[500px] max-lg:h-[550px] rounded-xl overflow-hidden bg-cover bg-center flex-shrink-0">
+            <img
+              src={slides[currentSlide]?.image}
+              alt="Project Image"
+              className="w-full h-full object-cover rounded-xl overflow-hidden block lg:hidden"
+            />
+            <div className="relative w-full h-full lg:h-[500px] max-lg:h-[550px] rounded-xl overflow-hidden bg-cover bg-center flex-shrink-0 hidden lg:block">
               <img
                 src={slides[currentSlide]?.image}
                 alt="Project Image"
