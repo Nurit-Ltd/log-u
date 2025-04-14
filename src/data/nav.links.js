@@ -1,5 +1,5 @@
 export const navLinks = [
-  { href: "/about-us", label: "About us" },
+  // { href: "/about-us", label: "About us" },
   {
     href: "/services",
     label: "Services",
@@ -9,7 +9,7 @@ export const navLinks = [
       { href: "/services/turnkey-projects", label: "Turnkey Projects" },
     ],
   },
-  { href: "/projects", label: "Projects" },
+  /* { href: "/projects", label: "Projects" },
   { href: "/insights", label: "Insights" },
-  { href: "/foundation", label: "Foundation" },
+  { href: "/foundation", label: "Foundation" }, */
 ];

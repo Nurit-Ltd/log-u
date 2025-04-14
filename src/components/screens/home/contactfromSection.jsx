@@ -330,7 +330,8 @@ export default function Configurator() {
           {currentStep === 4 && (
             <>
               <p className="pb-5 text-2xl mt-12">
-                Sounds cool! What skills will you need on the team?
+                It was the option where you had to select how many members for
+                each technology.
               </p>
               <div className="border-b pb-5 border-gray-800 flex max-lg:flex-wrap justify-center items-center gap-3 w-full mx-auto">
                 {additionalTech.map((tech) => (
@@ -370,9 +371,8 @@ export default function Configurator() {
           )}
           {currentStep === 5 && (
             <>
-              {" "}
               <p className="pb-5 text-2xl mt-12">
-                Sounds cool! What skills will you need on the team?
+                Let's meet to discuss your needs in depth!
               </p>
               <div className="w-full mx-auto text-center lg:max-w-[1102px]">
                 <div className="flex lg:flex-row mx-auto flex-col gap-5 mb-5 font-regular text-xl w-[300px] sm:w-[360px] lg:w-full">

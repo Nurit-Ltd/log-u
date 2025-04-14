@@ -80,7 +80,7 @@ const Navbar = () => {
                       />
                     </svg>
 
-                    <ul className="hidden absolute bottom-0 translate-y-full peer-hover:block group-hover:block z-10 mt-2 bg-background/90 shadow-md rounded-md min-w-40 transition-all duration-500 ease-in-out border border-primary/60 overflow-hidden">
+                    <ul className="hidden absolute bottom-0 translate-y-full peer-hover:block group-hover:block z-10 mt-2 bg-background/90 shadow-md rounded-md min-w-44 transition-all duration-500 ease-in-out border border-primary/60 overflow-hidden">
                       {item.subLinks.map((subLink, idx) => (
                         <li
                           key={idx}
