@@ -7,6 +7,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { AiOutlineCheck } from "react-icons/ai";
 import { FiArrowLeft, FiArrowRight } from "react-icons/fi";
+import Swal from "sweetalert2";
 
 export default function Configurator() {
   const [currentStep, setCurrentStep] = useState(1);
@@ -73,6 +74,12 @@ export default function Configurator() {
   };
 
   const handleSubmit = () => {
+    Swal.fire({
+      position: "center",
+      title: "Thank you for your contact!",
+      text: "We will get back to you shortly!",
+      icon: "success",
+    });
     setCurrentStep(1);
     setSelectedOption(null);
     setProjectDetails("");
@@ -495,7 +502,7 @@ export default function Configurator() {
                       htmlFor="companyName"
                       className="font-regular text-xl"
                     >
-                      Conpany Name <span className="text-red-900">*</span>
+                      Company Name <span className="text-red-900">*</span>
                     </label>
                     <input
                       type="text"
@@ -613,13 +620,12 @@ export default function Configurator() {
             )}
             {currentStep == 5 && (
               <button
+                type="submit"
                 onClick={handleSubmit}
                 className="group uppercase font-medium hover:text-white flex items-center gap-3 px-5 py-2 ml-4 bg-white text-gray-700 rounded-full hover:bg-transparent border hover:border-gray-500 transition"
               >
                 Submit
-                <div onClick={handleSubmit}>
-                  <AiOutlineCheck className="text-base" />
-                </div>
+                <AiOutlineCheck className="text-base" />
               </button>
             )}
           </div>

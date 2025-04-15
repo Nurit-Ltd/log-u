@@ -14,7 +14,9 @@ import Link from "next/link";
 import { useState } from "react";
 
 const Sidebar = ({ pathname }) => {
-  const [openSubmenu, setOpenSubmenu] = useState(null);
+  // Initialize with 0 to show the first submenu by default
+  // You can set it to another index if you want a different submenu to be open
+  const [openSubmenu, setOpenSubmenu] = useState(0);
 
   const toggleSubmenu = (index) => {
     setOpenSubmenu(openSubmenu === index ? null : index);
