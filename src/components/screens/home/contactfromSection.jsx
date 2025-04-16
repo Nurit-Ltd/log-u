@@ -18,11 +18,13 @@ export default function Configurator() {
   const [codeOpen, setCodeOpen] = useState(false);
   const [agree, setAgree] = useState(false);
   const [selectedCountry, setSelectedCountry] = useState(null);
+  // Update the userInfo initial state to include all fields
   const [userInfo, setUserInfo] = useState({
     name: "",
     email: "",
     message: "",
     number: "+351",
+    company: "", // Add company field with empty string initial value
   });
   const [techCounts, setTechCounts] = useState(() => {
     const initial = {};
@@ -150,6 +152,7 @@ export default function Configurator() {
       email: "",
       message: "",
       number: "+351",
+      company: "", // Add this line
     });
     setCodeOpen(false);
     setSelectedCountry(null);
@@ -799,5 +802,15 @@ const handleSubmit = () => {
 
   if (!agree) errors.privacy = "Please agree to our privacy policy";
 
-  // Rest of the validation code...
+  // Reset form with all fields
+  setUserInfo({
+    name: "",
+    email: "",
+    message: "",
+    number: "+351",
+    company: "", // Add this line
+  });
+  setCodeOpen(false);
+  setSelectedCountry(null);
+  setFormErrors({});
 };
