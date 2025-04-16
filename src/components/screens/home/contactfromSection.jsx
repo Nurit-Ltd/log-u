@@ -54,7 +54,50 @@ export default function Configurator() {
     }));
   };
 
+  // Add this state near other state declarations
+  const [projectError, setProjectError] = useState("");
+  const [techError, setTechError] = useState("");
+
+  // Add these states for form validation
+  const [formErrors, setFormErrors] = useState({
+    name: "",
+    email: "",
+    number: "",
+    company: "",
+    privacy: "",
+  });
+
+  // Update handleNext function
   const handleNext = () => {
+    if (currentStep === 2 && !projectDetails.trim()) {
+      setProjectError(
+        "Project description is required. Please describe your project."
+      );
+      return;
+    }
+    if (currentStep === 3 && selectedTech.length === 0) {
+      setTechError("Please select at least one technology.");
+      return;
+    }
+    if (currentStep === 5) {
+      const errors = {};
+      if (!userInfo.name.trim()) errors.name = "Full name is required";
+      if (!userInfo.email.trim()) errors.email = "Email address is required";
+      if (!userInfo.number.trim()) errors.number = "Phone number is required";
+      if (!userInfo.company?.trim())
+        errors.company = "Company name is required";
+      if (!agree) errors.privacy = "Please agree to our privacy policy";
+
+      // Basic email validation
+      if (userInfo.email && !/\S+@\S+\.\S+/.test(userInfo.email)) {
+        errors.email = "Please enter a valid email address";
+      }
+
+      setFormErrors(errors);
+      if (Object.keys(errors).length > 0) return;
+    }
+    setProjectError("");
+    setTechError("");
     if (currentStep < steps.length) setCurrentStep(currentStep + 1);
   };
 
@@ -62,24 +105,42 @@ export default function Configurator() {
     if (currentStep > 1) setCurrentStep(currentStep - 1);
   };
 
-  // const toggleTechSelection = (tech) => {
-  //   setSelectedTech((prev) =>
-  //     prev.includes(tech) ? prev.filter((t) => t !== tech) : [...prev, tech]
-  //   );
-  // };
-
   const handleOptionSelect = (option) => {
     setSelectedOption(option);
     // setCurrentStep(2);
   };
 
   const handleSubmit = () => {
+    // Validate all required fields
+    const errors = {};
+    if (!userInfo.name.trim()) errors.name = "Full name is required";
+    if (!userInfo.email.trim()) errors.email = "Email address is required";
+    if (!userInfo.number.trim()) errors.number = "Phone number is required";
+    if (!userInfo.company?.trim()) errors.company = "Company name is required";
+    if (!agree) errors.privacy = "Please agree to our privacy policy";
+
+    // Basic email validation
+    if (userInfo.email && !/\S+@\S+\.\S+/.test(userInfo.email)) {
+      errors.email = "Please enter a valid email address";
+    }
+
+    // Update form errors
+    setFormErrors(errors);
+
+    // If there are errors, don't submit
+    if (Object.keys(errors).length > 0) {
+      return;
+    }
+
+    // If validation passes, proceed with submission
     Swal.fire({
       position: "center",
       title: "Thank you for your contact!",
       text: "We will get back to you shortly!",
       icon: "success",
     });
+
+    // Reset form
     setCurrentStep(1);
     setSelectedOption(null);
     setProjectDetails("");
@@ -92,6 +153,7 @@ export default function Configurator() {
     });
     setCodeOpen(false);
     setSelectedCountry(null);
+    setFormErrors({});
   };
 
   return (
@@ -261,12 +323,24 @@ export default function Configurator() {
                 development solution.
               </p>
               <textarea
-                className="lg:max-w-[1102px] lg:min-h-[200px] w-full mx-auto p-5 text-xl rounded-2xl bg-[rgb(9,24,49)] outline-none text-white border border-[rgba(50,119,222,0.16)]"
+                className={`lg:max-w-[1102px] lg:min-h-[200px] w-full mx-auto p-5 text-xl rounded-2xl bg-[rgb(9,24,49)] outline-none text-white border resize-none ${
+                  projectError
+                    ? "border-red-500"
+                    : "border-[rgba(50,119,222,0.16)]"
+                }`}
                 rows="4"
                 placeholder="Describe your project..."
                 value={projectDetails}
-                onChange={(e) => setProjectDetails(e.target.value)}
+                onChange={(e) => {
+                  setProjectDetails(e.target.value);
+                  if (e.target.value.trim()) setProjectError("");
+                }}
               />
+              {projectError && (
+                <p className="text-red-500 text-base text-left mt-2 lg:max-w-[1102px] mx-auto">
+                  {projectError}
+                </p>
+              )}
             </>
           )}
 
@@ -331,6 +405,11 @@ export default function Configurator() {
                   </label>
                 ))}
               </div>
+              {techError && (
+                <p className="text-red-500 text-base text-left mt-2 lg:max-w-[1102px] mx-auto">
+                  {techError}
+                </p>
+              )}
             </>
           )}
 
@@ -393,11 +472,24 @@ export default function Configurator() {
                       type="text"
                       id="name"
                       placeholder="Enter your full name"
-                      className="w-full outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
-                      onChange={(e) =>
-                        setUserInfo({ ...userInfo, name: e.target.value })
-                      }
+                      className={`w-full outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border ${
+                        formErrors.name
+                          ? "border-red-500"
+                          : "border-[rgba(50,119,222,0.16)]"
+                      }`}
+                      value={userInfo.name}
+                      onChange={(e) => {
+                        setUserInfo({ ...userInfo, name: e.target.value });
+                        if (e.target.value.trim()) {
+                          setFormErrors({ ...formErrors, name: "" });
+                        }
+                      }}
                     />
+                    {formErrors.name && (
+                      <p className="text-red-500 text-base text-left mt-1">
+                        {formErrors.name}
+                      </p>
+                    )}
                   </div>
                   <div className="flex flex-col items-start gap-1 w-full lg:w-1/2">
                     <label
@@ -410,11 +502,24 @@ export default function Configurator() {
                       type="text"
                       id="email"
                       placeholder="Enter your email address"
-                      className="w-full outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
-                      onChange={(e) =>
-                        setUserInfo({ ...userInfo, email: e.target.value })
-                      }
+                      className={`w-full outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border ${
+                        formErrors.email
+                          ? "border-red-500"
+                          : "border-[rgba(50,119,222,0.16)]"
+                      }`}
+                      value={userInfo.email}
+                      onChange={(e) => {
+                        setUserInfo({ ...userInfo, email: e.target.value });
+                        if (e.target.value.trim()) {
+                          setFormErrors({ ...formErrors, email: "" });
+                        }
+                      }}
                     />
+                    {formErrors.email && (
+                      <p className="text-red-500 text-base text-left mt-1">
+                        {formErrors.email}
+                      </p>
+                    )}
                   </div>
                 </div>
                 <div className="flex lg:flex-row mx-auto flex-col gap-5 mb-5 font-regular text-xl w-[300px] sm:w-[360px] lg:w-full">
@@ -442,13 +547,35 @@ export default function Configurator() {
                       </div>
 
                       <input
-                        type="text"
+                        type="tel"
                         id="number"
-                        className="w-full pl-20 outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
-                        onChange={(e) =>
-                          setUserInfo({ ...userInfo, number: e.target.value })
-                        }
+                        className={`w-full pl-20 outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border ${
+                          formErrors.number
+                            ? "border-red-500"
+                            : "border-[rgba(50,119,222,0.16)]"
+                        }`}
+                        onChange={(e) => {
+                          const value = e.target.value;
+                          const countryCode =
+                            selectedCountry?.dialCode || "+351";
+                          if (value.startsWith(countryCode)) {
+                            const numbers = value
+                              .slice(countryCode.length)
+                              .replace(/[^\d]/g, "");
+                            setUserInfo({
+                              ...userInfo,
+                              number: countryCode + numbers,
+                            });
+                            // Only clear error if there are actual numbers after country code
+                            if (numbers.length > 0) {
+                              setFormErrors({ ...formErrors, number: "" });
+                            }
+                          } else {
+                            setUserInfo({ ...userInfo, number: countryCode });
+                          }
+                        }}
                         value={userInfo.number}
+                        placeholder={selectedCountry?.dialCode || "+351"}
                       />
                     </label>
 
@@ -495,6 +622,11 @@ export default function Configurator() {
                         </table>
                       </div>
                     )}
+                    {formErrors.number && (
+                      <p className="text-red-500 text-base text-left mt-1">
+                        {formErrors.number}
+                      </p>
+                    )}
                   </div>
 
                   <div className="flex flex-col items-start gap-1 w-full lg:w-1/2">
@@ -508,11 +640,24 @@ export default function Configurator() {
                       type="text"
                       id="companyName"
                       placeholder="Enter your business name"
-                      className="w-full outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border border-[rgba(50,119,222,0.16)]"
-                      onChange={(e) =>
-                        setUserInfo({ ...userInfo, company: e.target.value })
-                      }
+                      className={`w-full outline-none p-3 rounded-lg bg-[rgba(50,119,222,0.08)] text-white border ${
+                        formErrors.company
+                          ? "border-red-500"
+                          : "border-[rgba(50,119,222,0.16)]"
+                      }`}
+                      value={userInfo.company}
+                      onChange={(e) => {
+                        setUserInfo({ ...userInfo, company: e.target.value });
+                        if (e.target.value.trim()) {
+                          setFormErrors({ ...formErrors, company: "" });
+                        }
+                      }}
                     />
+                    {formErrors.company && (
+                      <p className="text-red-500 text-base text-left mt-1">
+                        {formErrors.company}
+                      </p>
+                    )}
                   </div>
                 </div>
               </div>
@@ -527,12 +672,17 @@ export default function Configurator() {
           )}
         >
           {currentStep == 5 && (
-            <div className="flex items-start gap-1 sm:w-[360px] w-[320px] lg:w-1/2 max-lg:mx-auto">
+            <div className="flex items-start lg:items-center gap-1 sm:w-[360px] w-[320px] lg:w-1/2 max-lg:mx-auto">
               <label
                 htmlFor="radio"
                 className={cn(
-                  "appearance-none w-6 h-6 bg-[rgba(50,119,222,0.08)] flex-shrink-0 text-white border border-[rgba(50,119,222,0.16)] rounded-md hover:border-blue-800 hover:bg-blue-800 focus:outline-none cursor-pointer",
-                  agree && "bg-blue-800"
+                  "appearance-none w-6 h-6 bg-[rgba(50,119,222,0.08)] inline-flex items-center justify-center flex-shrink-0 text-white border rounded ",
+                  agree && "bg-blue-800 border-blue-800",
+                  agree
+                    ? "bg-blue-800"
+                    : formErrors.privacy
+                    ? "border-red-500"
+                    : "border-[rgba(50,119,222,0.16)]"
                 )}
               >
                 <input
@@ -545,21 +695,15 @@ export default function Configurator() {
                   className="hidden"
                 />
 
-                {/* <div
-                  className={cn(
-                    "group w-8 h-8 mr-3 flex  items-center justify-center border rounded-full flex-shrink-0 border-[rgba(50,119,222,0.16)] bg-[#030E21] group-hover:bg-[#3276DE] transition-all duration-500",
-                    selectedOption === "project" && "bg-[#3276DE]"
-                  )}
-                > */}
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
-                  width="18"
+                  width="16"
                   height="16"
                   viewBox="0 0 18 16"
                   fill="none"
                   className={cn(
                     "text-base hidden group-hover:block h-4 text-white",
-                    agree && "block ms-[2px] mt-[3px]"
+                    agree && "block "
                   )}
                 >
                   <path
@@ -618,11 +762,13 @@ export default function Configurator() {
                 </div>
               </button>
             )}
-            {currentStep == 5 && (
+            {currentStep === 5 && (
               <button
                 type="submit"
                 onClick={handleSubmit}
-                className="group uppercase font-medium hover:text-white flex items-center gap-3 px-5 py-2 ml-4 bg-white text-gray-700 rounded-full hover:bg-transparent border hover:border-gray-500 transition"
+                className={cn(
+                  "group uppercase font-medium flex items-center gap-3 px-5 py-2 ml-4 rounded-full border transition bg-white text-gray-700 hover:bg-transparent hover:border-gray-500 hover:text-white"
+                )}
               >
                 Submit
                 <AiOutlineCheck className="text-base" />
@@ -634,3 +780,24 @@ export default function Configurator() {
     </section>
   );
 }
+
+// Update in the handleSubmit function
+const handleSubmit = () => {
+  const errors = {};
+  if (!userInfo.name.trim()) errors.name = "Full name is required";
+  if (!userInfo.email.trim()) errors.email = "Email address is required";
+  if (!userInfo.company?.trim()) errors.company = "Company name is required";
+
+  // Better phone number validation
+  const countryCode = selectedCountry?.dialCode || "+351";
+  const phoneWithoutCode = userInfo.number
+    .slice(countryCode.length)
+    .replace(/[^\d]/g, "");
+  if (!phoneWithoutCode || phoneWithoutCode.length === 0) {
+    errors.number = "Phone number is required";
+  }
+
+  if (!agree) errors.privacy = "Please agree to our privacy policy";
+
+  // Rest of the validation code...
+};
