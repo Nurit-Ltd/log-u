@@ -88,6 +88,7 @@ const ProjectSection = () => {
               disableOnInteraction: false,
             }}
             className="h-full"
+            spaceBetween={20}
           >
             {slides.map((slide, index) => (
               <SwiperSlide key={index}>
